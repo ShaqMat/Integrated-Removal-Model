@@ -1,0 +1,15 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.DS_Store
+Rplots.pdf
+
+# Local field records and the separately distributed posterior
+/data/raw/
+/data/published/chains/
+/data/published/provenance/
+/turtle-removal-posterior.zip
+
+# Rebuilt fits, figures, tables and temporary output
+/outputs/
