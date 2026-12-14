@@ -1,0 +1,8 @@
+"observed","replicated","dataset","component","level","label","n","p_B","all_zero"
+"rem_overall_1","rep_rem_overall_1","Removal","Total removals","Overall","Removal: Total removals",999,0,FALSE
+"rem_overall_2","rep_rem_overall_2","Removal","Temporal allocation","Overall","Removal: Temporal allocation",999,0,FALSE
+"rem_overall_3","rep_rem_overall_3","Removal","Trap allocation","Overall","Removal: Trap allocation",999,0,FALSE
+"sp_overall_1","rep_sp_overall_1","Spain","Total removals","Overall","Spain: Total removals",999,0,FALSE
+"sp_overall_2","rep_sp_overall_2","Spain","Temporal allocation","Overall","Spain: Temporal allocation",999,0,FALSE
+"sp_overall_3","rep_sp_overall_3","Spain","Trap allocation","Overall","Spain: Trap allocation",999,0,FALSE
+"visual_overall","rep_visual_overall","CMR visual","Visual counts","Overall","CMR visual: Visual counts",999,0.01001001001001,FALSE

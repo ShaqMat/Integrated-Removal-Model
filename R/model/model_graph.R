@@ -1,7 +1,7 @@
 # The fitted NIMBLE model
 
-#Here I'm fitting the Sintra capture histories and visual counts together with
-#the original removal series (.rem) and the Spanish series (.sp).
+#Sintra capture histories and visual counts +
+#the removal data (.rem) and the Spanish data (.sp).
 Count_model <- nimbleCode({
   #These are the five reference capture logits. The fitted priors have mean -5 and SD 2.
   a.pm ~ dnorm(-5, sd = 2)
@@ -9,15 +9,18 @@ Count_model <- nimbleCode({
   a.pb ~ dnorm(-5, sd = 2)
   a.ph ~ dnorm(-5, sd = 2)
   a.ph.sp ~ dnorm(-5, sd = 2)
-  beta.m ~ dnorm(0, sd = 1)
+  #recapture effects
+  beta.m ~ dnorm(0, sd = 1) 
   beta.f ~ dnorm(0, sd = 1)
   beta.b ~ dnorm(0, sd = 1)
   beta.h ~ dnorm(0, sd = 1)
+  #number of traps
   btr ~ T(dnorm(btr_prior_mean, sd = btr_prior_sd), 0,)
+  #Area effect
   bAbait ~ dnorm(bA_prior_mean, sd = bA_prior_sd)
   bAbask ~ dnorm(bA_prior_mean, sd = bA_prior_sd)
 
-  #Here I convert the reference logits into daily probabilities before and after a capture.
+  #convert the reference logits into daily probabilities before and after a capture.
   logit(pm) <- a.pm
   logit(pf) <- a.pf
   logit(pb) <- a.pb
@@ -34,11 +37,13 @@ Count_model <- nimbleCode({
   #The last day in the pond represents each turtle's presence over the Sintra visits.
   phi <- 0.999
   psi ~ dbeta(1, 1)
+  #Reference Capture probabilities for first capture (per method) or recapture
   for (g in 1:n_cmr_groups) {
     q.m[g] <- (1 - group_recp.m[g]) * pm + group_recp.m[g] * pm.recp
     q.f[g] <- (1 - group_recp.f[g]) * pf + group_recp.f[g] * pf.recp
     q.b[g] <- (1 - group_recp.b[g]) * pb + group_recp.b[g] * pb.recp
     q.h[g] <- (1 - group_recp.h[g]) * ph + group_recp.h[g] * ph.recp
+    #Capture probabilites scales per method specific area and number of traps
     for (d in 1:n_days_cjs) {
       pcapcat[g, ((d - 1) * 5 + 1):(d * 5)] <- cmr_capture_probabilities(
         q.m[g], q.f[g], q.b[g], q.h[g],
@@ -52,6 +57,8 @@ Count_model <- nimbleCode({
       pcapcat[1:n_cmr_groups, 1:(n_days_cjs * 5)],
       cmr_profile_groups[h, 1:n_days_cjs], n_days_cjs)
   }
+  
+  #Here we allocate the actual trapping probability per day per situation (first capture/ trap type)
   for (i in 1:M) {
     last_day[i] ~ dcmr_lastday(psi, phi, n_days_cjs)
     y_cat_cjs[i, 1:n_days_cjs] ~ dcmr_observation(last_day[i],
@@ -114,13 +121,13 @@ Count_model <- nimbleCode({
     pcap_days.rem[s] <- packed.rem[s_prob_last.rem[s]]
     cell_prob.rem[s_cell_first.rem[s]:s_cell_last.rem[s]] <- season_cell_probabilities(
       packed.rem[s_prob_first.rem[s]:s_prob_last.rem[s]], s_Q.rem[s])
-    #Here I use one NIMBLE likelihood for the season total, check dates and trap methods.
+    #One NIMBLE likelihood for the season total, check dates and trap methods.
     y.rem[s_cell_first.rem[s]:s_cell_last.rem[s]] ~ dremoval_season(
       cell_prob.rem[s_cell_first.rem[s]:s_cell_last.rem[s]],
       pcap_days.rem[s], N.rem[s_pop.rem[s]])
   }
 
-  #For Spain I use the same population process and a separate hand-capture probability.
+  #Spain uses the same population process and a separate hand-capture probability.
   for (i in 1:nsite.sp) {
     N.sp[first_pop.sp[i]] ~ dflat_count(capacity.sp[i])
     lambda.sp[i] ~ dlnorm(growth_meanlog, sdlog = growth_sdlog)

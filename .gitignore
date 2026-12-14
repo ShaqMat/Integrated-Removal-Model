@@ -1,15 +1,52 @@
+# R and RStudio
 .Rhistory
 .RData
 .Ruserdata
 .Rproj.user/
-.DS_Store
-Rplots.pdf
+.Renviron
 
-# Local field records and the separately distributed posterior
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Raw field data
 /data/raw/
-/data/published/chains/
-/data/published/provenance/
+
+# Original working directories and archives
+/sampling/
+/sampling.zip
+/Results_counts_density_uniform/
+/fit_checks_three_chains_200_per_chain/
 /turtle-removal-posterior.zip
 
-# Rebuilt fits, figures, tables and temporary output
-/outputs/
+# Generated outputs
+/outputs/**
+!/outputs/**/
+
+# Manuscript figures and numerical results
+!/outputs/results/Figures/*.png
+!/outputs/results/Figures/*.pdf
+!/outputs/results/Tables/*.csv
+!/outputs/results/sessionInfo.txt
+
+# Convergence diagnostics
+!/outputs/convergence/**/*.png
+!/outputs/convergence/**/*.pdf
+!/outputs/convergence/**/*.csv
+
+# Supplementary analyses
+!/outputs/fit_checks/all_season_total_catches.csv
+!/outputs/fit_checks/all_season_method_totals.csv
+!/outputs/fit_checks/all_check_and_method_cells.csv
+!/outputs/fit_checks/Figure_S3.jpg
+!/outputs/fit_checks/Table_S3.csv
+!/outputs/fit_checks/Figure_S3_selection.csv
+!/outputs/fit_checks/Table_S3_selection.csv
+
+# Independent model refits
+/outputs/refit/
+
+# Temporary files
+Rplots.pdf
+*.log
+*.tmp

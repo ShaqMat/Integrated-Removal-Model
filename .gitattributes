@@ -2,3 +2,6 @@
 *.md text eol=lf
 *.csv text eol=lf
 *.rds binary
+
+# Preserve original model and sampling snapshots
+data/published/provenance/*.R -text

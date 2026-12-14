@@ -1,0 +1,4 @@
+"file","chain","saved_chain","seed","niter","nburnin","thin","retained","model_version","input_hash"
+"count_chain_1.rds",1,1,20261104,250000,100000,4,37500,"count_spain_density_uniform_v2","6c0f39068a30cc7e834ada8756d6aa0b"
+"count_chain_2.rds",2,2,20261105,250000,100000,4,37500,"count_spain_density_uniform_v2","6c0f39068a30cc7e834ada8756d6aa0b"
+"count_chain_3.rds",3,3,20261106,250000,100000,4,37500,"count_spain_density_uniform_v2","6c0f39068a30cc7e834ada8756d6aa0b"
