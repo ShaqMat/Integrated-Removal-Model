@@ -1,7 +1,7 @@
 # Predict capture for a chosen trap deployment ----
 
 # This function reports the median and central 95% interval without removing
-# infinite threshold times, which represent draws where capture is impossible.
+# infinite threshold times (representing draws where capture is impossible).
 result_interval <- function(x) {
   if (anyNA(x)) stop("Missing values in a result calculation.")
   q <- unname(stats::quantile(x, c(.025, .5, .975), type = 1))
@@ -39,7 +39,7 @@ if (length(missing)) stop("Missing prediction columns: ", paste(missing, collaps
 stopifnot(length(Aref) == 1L, is.finite(Aref), Aref > 0,
           length(nref) == 1L, is.finite(nref), nref > 0)
 
-#here I'm adding the daily hazards across trapping days, with effort held constant.
+#here it's adding the daily hazards across trapping days, with effort held constant.
 capture_probability <- function(draws, gear, n, A, days = 1, experienced = FALSE) {
   if (length(days) != 1L || !is.finite(days) || days < 0)
     stop("days must be one non-negative finite number.")

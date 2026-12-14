@@ -1,0 +1,31 @@
+"pop","site","site_name","year","old_year_slot","sampled","forecast","removed","dataset","parameter","label","waterbody_area_m2"
+1,1,"La Safor",2011,1,TRUE,FALSE,1740,"sp","N.sp[1]","La Safor — 2011",1451793
+2,1,"La Safor",2012,2,TRUE,FALSE,3982,"sp","N.sp[2]","La Safor — 2012",1451793
+3,1,"La Safor",2013,3,TRUE,FALSE,3974,"sp","N.sp[3]","La Safor — 2013",1451793
+4,1,"La Safor",2014,4,TRUE,FALSE,1863,"sp","N.sp[4]","La Safor — 2014",1451793
+5,1,"La Safor",2015,5,TRUE,FALSE,1176,"sp","N.sp[5]","La Safor — 2015",1451793
+6,1,"La Safor",2016,6,TRUE,FALSE,954,"sp","N.sp[6]","La Safor — 2016",1451793
+7,1,"La Safor",2017,7,TRUE,FALSE,837,"sp","N.sp[7]","La Safor — 2017",1451793
+8,1,"La Safor",2018,8,TRUE,FALSE,419,"sp","N.sp[8]","La Safor — 2018",1451793
+9,1,"La Safor",2019,9,TRUE,FALSE,541,"sp","N.sp[9]","La Safor — 2019",1451793
+10,1,"La Safor",2020,10,TRUE,FALSE,834,"sp","N.sp[10]","La Safor — 2020",1451793
+11,1,"La Safor",2021,11,TRUE,FALSE,573,"sp","N.sp[11]","La Safor — 2021",1451793
+12,1,"La Safor",2022,12,TRUE,FALSE,816,"sp","N.sp[12]","La Safor — 2022",1451793
+13,1,"La Safor",2023,13,TRUE,FALSE,1348,"sp","N.sp[13]","La Safor — 2023",1451793
+14,1,"La Safor",2024,14,TRUE,FALSE,1180,"sp","N.sp[14]","La Safor — 2024",1451793
+15,1,"La Safor",2025,15,TRUE,FALSE,959,"sp","N.sp[15]","La Safor — 2025",1451793
+16,2,"Ullal de l'Estany del Duc",2011,1,TRUE,FALSE,0,"sp","N.sp[16]","Ullal de l'Estany del Duc — 2011",16987
+17,2,"Ullal de l'Estany del Duc",2012,2,TRUE,FALSE,0,"sp","N.sp[17]","Ullal de l'Estany del Duc — 2012",16987
+18,2,"Ullal de l'Estany del Duc",2013,3,TRUE,FALSE,1,"sp","N.sp[18]","Ullal de l'Estany del Duc — 2013",16987
+19,2,"Ullal de l'Estany del Duc",2014,4,TRUE,FALSE,0,"sp","N.sp[19]","Ullal de l'Estany del Duc — 2014",16987
+20,2,"Ullal de l'Estany del Duc",2015,5,TRUE,FALSE,21,"sp","N.sp[20]","Ullal de l'Estany del Duc — 2015",16987
+21,2,"Ullal de l'Estany del Duc",2016,6,TRUE,FALSE,48,"sp","N.sp[21]","Ullal de l'Estany del Duc — 2016",16987
+22,2,"Ullal de l'Estany del Duc",2017,7,TRUE,FALSE,0,"sp","N.sp[22]","Ullal de l'Estany del Duc — 2017",16987
+23,2,"Ullal de l'Estany del Duc",2018,8,TRUE,FALSE,2,"sp","N.sp[23]","Ullal de l'Estany del Duc — 2018",16987
+24,2,"Ullal de l'Estany del Duc",2019,9,TRUE,FALSE,0,"sp","N.sp[24]","Ullal de l'Estany del Duc — 2019",16987
+25,2,"Ullal de l'Estany del Duc",2020,10,TRUE,FALSE,0,"sp","N.sp[25]","Ullal de l'Estany del Duc — 2020",16987
+26,2,"Ullal de l'Estany del Duc",2021,11,TRUE,FALSE,0,"sp","N.sp[26]","Ullal de l'Estany del Duc — 2021",16987
+27,2,"Ullal de l'Estany del Duc",2022,12,TRUE,FALSE,0,"sp","N.sp[27]","Ullal de l'Estany del Duc — 2022",16987
+28,2,"Ullal de l'Estany del Duc",2023,13,TRUE,FALSE,0,"sp","N.sp[28]","Ullal de l'Estany del Duc — 2023",16987
+29,2,"Ullal de l'Estany del Duc",2024,14,FALSE,FALSE,0,"sp","N.sp[29]","Ullal de l'Estany del Duc — 2024",16987
+30,2,"Ullal de l'Estany del Duc",2025,15,TRUE,FALSE,11,"sp","N.sp[30]","Ullal de l'Estany del Duc — 2025",16987

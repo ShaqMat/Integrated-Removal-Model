@@ -1,0 +1,301 @@
+"observed","replicated","dataset","component","level","label","chain","n","greater","equal","all_zero","p_B"
+"rem_overall_1","rep_rem_overall_1","Removal","Total removals","Overall","Removal: Total removals",1,333,0,0,FALSE,0
+"rem_overall_1","rep_rem_overall_1","Removal","Total removals","Overall","Removal: Total removals",2,333,0,0,FALSE,0
+"rem_overall_1","rep_rem_overall_1","Removal","Total removals","Overall","Removal: Total removals",3,333,0,0,FALSE,0
+"rem_site_1_1","rep_rem_site_1_1","Removal","Total removals","Site","Removal: Altrhein",1,333,167,14,FALSE,0.522522522522523
+"rem_site_1_1","rep_rem_site_1_1","Removal","Total removals","Site","Removal: Altrhein",2,333,161,19,FALSE,0.512012012012012
+"rem_site_1_1","rep_rem_site_1_1","Removal","Total removals","Site","Removal: Altrhein",3,333,167,8,FALSE,0.513513513513513
+"rem_site_2_1","rep_rem_site_2_1","Removal","Total removals","Site","Removal: Benemola",1,333,110,116,FALSE,0.504504504504504
+"rem_site_2_1","rep_rem_site_2_1","Removal","Total removals","Site","Removal: Benemola",2,333,104,104,FALSE,0.468468468468468
+"rem_site_2_1","rep_rem_site_2_1","Removal","Total removals","Site","Removal: Benemola",3,333,94,111,FALSE,0.448948948948949
+"rem_site_3_1","rep_rem_site_3_1","Removal","Total removals","Site","Removal: Bozi Saudino",1,333,0,0,FALSE,0
+"rem_site_3_1","rep_rem_site_3_1","Removal","Total removals","Site","Removal: Bozi Saudino",2,333,0,0,FALSE,0
+"rem_site_3_1","rep_rem_site_3_1","Removal","Total removals","Site","Removal: Bozi Saudino",3,333,0,0,FALSE,0
+"rem_site_4_1","rep_rem_site_4_1","Removal","Total removals","Site","Removal: Feneketlen-to",1,333,1,0,FALSE,0.003003003003003
+"rem_site_4_1","rep_rem_site_4_1","Removal","Total removals","Site","Removal: Feneketlen-to",2,333,1,0,FALSE,0.003003003003003
+"rem_site_4_1","rep_rem_site_4_1","Removal","Total removals","Site","Removal: Feneketlen-to",3,333,1,0,FALSE,0.003003003003003
+"rem_site_5_1","rep_rem_site_5_1","Removal","Total removals","Site","Removal: Flückigersee",1,333,140,13,FALSE,0.43993993993994
+"rem_site_5_1","rep_rem_site_5_1","Removal","Total removals","Site","Removal: Flückigersee",2,333,153,13,FALSE,0.478978978978979
+"rem_site_5_1","rep_rem_site_5_1","Removal","Total removals","Site","Removal: Flückigersee",3,333,159,9,FALSE,0.490990990990991
+"rem_site_6_1","rep_rem_site_6_1","Removal","Total removals","Site","Removal: Laghi Gallinaria",1,333,177,2,FALSE,0.534534534534535
+"rem_site_6_1","rep_rem_site_6_1","Removal","Total removals","Site","Removal: Laghi Gallinaria",2,333,165,3,FALSE,0.5
+"rem_site_6_1","rep_rem_site_6_1","Removal","Total removals","Site","Removal: Laghi Gallinaria",3,333,159,5,FALSE,0.484984984984985
+"rem_site_7_1","rep_rem_site_7_1","Removal","Total removals","Site","Removal: Lago Azzurro",1,333,140,2,FALSE,0.423423423423423
+"rem_site_7_1","rep_rem_site_7_1","Removal","Total removals","Site","Removal: Lago Azzurro",2,333,164,1,FALSE,0.493993993993994
+"rem_site_7_1","rep_rem_site_7_1","Removal","Total removals","Site","Removal: Lago Azzurro",3,333,153,2,FALSE,0.462462462462462
+"rem_site_8_1","rep_rem_site_8_1","Removal","Total removals","Site","Removal: Lago Terenzoni",1,333,101,1,FALSE,0.304804804804805
+"rem_site_8_1","rep_rem_site_8_1","Removal","Total removals","Site","Removal: Lago Terenzoni",2,333,125,2,FALSE,0.378378378378378
+"rem_site_8_1","rep_rem_site_8_1","Removal","Total removals","Site","Removal: Lago Terenzoni",3,333,102,1,FALSE,0.307807807807808
+"rem_site_9_1","rep_rem_site_9_1","Removal","Total removals","Site","Removal: Lago del Traliccio",1,333,167,6,FALSE,0.510510510510511
+"rem_site_9_1","rep_rem_site_9_1","Removal","Total removals","Site","Removal: Lago del Traliccio",2,333,159,15,FALSE,0.5
+"rem_site_9_1","rep_rem_site_9_1","Removal","Total removals","Site","Removal: Lago del Traliccio",3,333,177,7,FALSE,0.542042042042042
+"rem_site_10_1","rep_rem_site_10_1","Removal","Total removals","Site","Removal: Lago di Bastia",1,333,178,4,FALSE,0.540540540540541
+"rem_site_10_1","rep_rem_site_10_1","Removal","Total removals","Site","Removal: Lago di Bastia",2,333,204,5,FALSE,0.62012012012012
+"rem_site_10_1","rep_rem_site_10_1","Removal","Total removals","Site","Removal: Lago di Bastia",3,333,169,2,FALSE,0.510510510510511
+"rem_site_11_1","rep_rem_site_11_1","Removal","Total removals","Site","Removal: Laranjal",1,333,138,61,FALSE,0.506006006006006
+"rem_site_11_1","rep_rem_site_11_1","Removal","Total removals","Site","Removal: Laranjal",2,333,123,71,FALSE,0.475975975975976
+"rem_site_11_1","rep_rem_site_11_1","Removal","Total removals","Site","Removal: Laranjal",3,333,138,63,FALSE,0.509009009009009
+"rem_site_12_1","rep_rem_site_12_1","Removal","Total removals","Site","Removal: Ledavsko jezero",1,333,139,48,FALSE,0.48948948948949
+"rem_site_12_1","rep_rem_site_12_1","Removal","Total removals","Site","Removal: Ledavsko jezero",2,333,142,52,FALSE,0.504504504504504
+"rem_site_12_1","rep_rem_site_12_1","Removal","Total removals","Site","Removal: Ledavsko jezero",3,333,138,47,FALSE,0.484984984984985
+"rem_site_13_1","rep_rem_site_13_1","Removal","Total removals","Site","Removal: Naplas-to",1,333,67,0,FALSE,0.201201201201201
+"rem_site_13_1","rep_rem_site_13_1","Removal","Total removals","Site","Removal: Naplas-to",2,333,86,0,FALSE,0.258258258258258
+"rem_site_13_1","rep_rem_site_13_1","Removal","Total removals","Site","Removal: Naplas-to",3,333,76,0,FALSE,0.228228228228228
+"rem_site_14_1","rep_rem_site_14_1","Removal","Total removals","Site","Removal: Prilipe",1,333,138,60,FALSE,0.504504504504504
+"rem_site_14_1","rep_rem_site_14_1","Removal","Total removals","Site","Removal: Prilipe",2,333,138,75,FALSE,0.527027027027027
+"rem_site_14_1","rep_rem_site_14_1","Removal","Total removals","Site","Removal: Prilipe",3,333,135,56,FALSE,0.48948948948949
+"rem_site_15_1","rep_rem_site_15_1","Removal","Total removals","Site","Removal: Quinta do lago 1",1,333,118,86,FALSE,0.483483483483483
+"rem_site_15_1","rep_rem_site_15_1","Removal","Total removals","Site","Removal: Quinta do lago 1",2,333,120,83,FALSE,0.484984984984985
+"rem_site_15_1","rep_rem_site_15_1","Removal","Total removals","Site","Removal: Quinta do lago 1",3,333,109,96,FALSE,0.471471471471471
+"rem_site_16_1","rep_rem_site_16_1","Removal","Total removals","Site","Removal: Quinta do lago 2",1,333,155,17,FALSE,0.490990990990991
+"rem_site_16_1","rep_rem_site_16_1","Removal","Total removals","Site","Removal: Quinta do lago 2",2,333,173,13,FALSE,0.539039039039039
+"rem_site_16_1","rep_rem_site_16_1","Removal","Total removals","Site","Removal: Quinta do lago 2",3,333,150,20,FALSE,0.48048048048048
+"rem_site_17_1","rep_rem_site_17_1","Removal","Total removals","Site","Removal: Stagno di Beverino",1,333,65,181,FALSE,0.466966966966967
+"rem_site_17_1","rep_rem_site_17_1","Removal","Total removals","Site","Removal: Stagno di Beverino",2,333,71,172,FALSE,0.471471471471471
+"rem_site_17_1","rep_rem_site_17_1","Removal","Total removals","Site","Removal: Stagno di Beverino",3,333,63,159,FALSE,0.427927927927928
+"rem_site_18_1","rep_rem_site_18_1","Removal","Total removals","Site","Removal: Stagno di Salea",1,333,67,167,FALSE,0.451951951951952
+"rem_site_18_1","rep_rem_site_18_1","Removal","Total removals","Site","Removal: Stagno di Salea",2,333,68,172,FALSE,0.462462462462462
+"rem_site_18_1","rep_rem_site_18_1","Removal","Total removals","Site","Removal: Stagno di Salea",3,333,62,178,FALSE,0.453453453453453
+"rem_site_19_1","rep_rem_site_19_1","Removal","Total removals","Site","Removal: Valloni",1,333,89,155,FALSE,0.5
+"rem_site_19_1","rep_rem_site_19_1","Removal","Total removals","Site","Removal: Valloni",2,333,91,151,FALSE,0.5
+"rem_site_19_1","rep_rem_site_19_1","Removal","Total removals","Site","Removal: Valloni",3,333,99,140,FALSE,0.507507507507508
+"rem_site_20_1","rep_rem_site_20_1","Removal","Total removals","Site","Removal: Vogerscek",1,333,165,23,FALSE,0.53003003003003
+"rem_site_20_1","rep_rem_site_20_1","Removal","Total removals","Site","Removal: Vogerscek",2,333,153,28,FALSE,0.501501501501502
+"rem_site_20_1","rep_rem_site_20_1","Removal","Total removals","Site","Removal: Vogerscek",3,333,153,26,FALSE,0.498498498498498
+"rem_overall_2","rep_rem_overall_2","Removal","Temporal allocation","Overall","Removal: Temporal allocation",1,333,0,0,FALSE,0
+"rem_overall_2","rep_rem_overall_2","Removal","Temporal allocation","Overall","Removal: Temporal allocation",2,333,0,0,FALSE,0
+"rem_overall_2","rep_rem_overall_2","Removal","Temporal allocation","Overall","Removal: Temporal allocation",3,333,0,0,FALSE,0
+"rem_site_1_2","rep_rem_site_1_2","Removal","Temporal allocation","Site","Removal: Altrhein",1,333,43,0,FALSE,0.129129129129129
+"rem_site_1_2","rep_rem_site_1_2","Removal","Temporal allocation","Site","Removal: Altrhein",2,333,31,0,FALSE,0.0930930930930931
+"rem_site_1_2","rep_rem_site_1_2","Removal","Temporal allocation","Site","Removal: Altrhein",3,333,27,0,FALSE,0.0810810810810811
+"rem_site_2_2","rep_rem_site_2_2","Removal","Temporal allocation","Site","Removal: Benemola",1,333,169,42,FALSE,0.570570570570571
+"rem_site_2_2","rep_rem_site_2_2","Removal","Temporal allocation","Site","Removal: Benemola",2,333,180,51,FALSE,0.617117117117117
+"rem_site_2_2","rep_rem_site_2_2","Removal","Temporal allocation","Site","Removal: Benemola",3,333,176,42,FALSE,0.591591591591592
+"rem_site_3_2","rep_rem_site_3_2","Removal","Temporal allocation","Site","Removal: Bozi Saudino",1,333,0,333,TRUE,0.5
+"rem_site_3_2","rep_rem_site_3_2","Removal","Temporal allocation","Site","Removal: Bozi Saudino",2,333,0,333,TRUE,0.5
+"rem_site_3_2","rep_rem_site_3_2","Removal","Temporal allocation","Site","Removal: Bozi Saudino",3,333,0,333,TRUE,0.5
+"rem_site_4_2","rep_rem_site_4_2","Removal","Temporal allocation","Site","Removal: Feneketlen-to",1,333,0,0,FALSE,0
+"rem_site_4_2","rep_rem_site_4_2","Removal","Temporal allocation","Site","Removal: Feneketlen-to",2,333,0,0,FALSE,0
+"rem_site_4_2","rep_rem_site_4_2","Removal","Temporal allocation","Site","Removal: Feneketlen-to",3,333,0,0,FALSE,0
+"rem_site_5_2","rep_rem_site_5_2","Removal","Temporal allocation","Site","Removal: Flückigersee",1,333,0,0,FALSE,0
+"rem_site_5_2","rep_rem_site_5_2","Removal","Temporal allocation","Site","Removal: Flückigersee",2,333,0,0,FALSE,0
+"rem_site_5_2","rep_rem_site_5_2","Removal","Temporal allocation","Site","Removal: Flückigersee",3,333,0,0,FALSE,0
+"rem_site_6_2","rep_rem_site_6_2","Removal","Temporal allocation","Site","Removal: Laghi Gallinaria",1,333,0,333,TRUE,0.5
+"rem_site_6_2","rep_rem_site_6_2","Removal","Temporal allocation","Site","Removal: Laghi Gallinaria",2,333,0,333,TRUE,0.5
+"rem_site_6_2","rep_rem_site_6_2","Removal","Temporal allocation","Site","Removal: Laghi Gallinaria",3,333,0,333,TRUE,0.5
+"rem_site_7_2","rep_rem_site_7_2","Removal","Temporal allocation","Site","Removal: Lago Azzurro",1,333,0,333,TRUE,0.5
+"rem_site_7_2","rep_rem_site_7_2","Removal","Temporal allocation","Site","Removal: Lago Azzurro",2,333,0,333,TRUE,0.5
+"rem_site_7_2","rep_rem_site_7_2","Removal","Temporal allocation","Site","Removal: Lago Azzurro",3,333,0,333,TRUE,0.5
+"rem_site_8_2","rep_rem_site_8_2","Removal","Temporal allocation","Site","Removal: Lago Terenzoni",1,333,0,333,TRUE,0.5
+"rem_site_8_2","rep_rem_site_8_2","Removal","Temporal allocation","Site","Removal: Lago Terenzoni",2,333,0,333,TRUE,0.5
+"rem_site_8_2","rep_rem_site_8_2","Removal","Temporal allocation","Site","Removal: Lago Terenzoni",3,333,0,333,TRUE,0.5
+"rem_site_9_2","rep_rem_site_9_2","Removal","Temporal allocation","Site","Removal: Lago del Traliccio",1,333,0,333,TRUE,0.5
+"rem_site_9_2","rep_rem_site_9_2","Removal","Temporal allocation","Site","Removal: Lago del Traliccio",2,333,0,333,TRUE,0.5
+"rem_site_9_2","rep_rem_site_9_2","Removal","Temporal allocation","Site","Removal: Lago del Traliccio",3,333,0,333,TRUE,0.5
+"rem_site_10_2","rep_rem_site_10_2","Removal","Temporal allocation","Site","Removal: Lago di Bastia",1,333,0,333,TRUE,0.5
+"rem_site_10_2","rep_rem_site_10_2","Removal","Temporal allocation","Site","Removal: Lago di Bastia",2,333,0,333,TRUE,0.5
+"rem_site_10_2","rep_rem_site_10_2","Removal","Temporal allocation","Site","Removal: Lago di Bastia",3,333,0,333,TRUE,0.5
+"rem_site_11_2","rep_rem_site_11_2","Removal","Temporal allocation","Site","Removal: Laranjal",1,333,0,333,TRUE,0.5
+"rem_site_11_2","rep_rem_site_11_2","Removal","Temporal allocation","Site","Removal: Laranjal",2,333,0,333,TRUE,0.5
+"rem_site_11_2","rep_rem_site_11_2","Removal","Temporal allocation","Site","Removal: Laranjal",3,333,0,333,TRUE,0.5
+"rem_site_12_2","rep_rem_site_12_2","Removal","Temporal allocation","Site","Removal: Ledavsko jezero",1,333,9,0,FALSE,0.027027027027027
+"rem_site_12_2","rep_rem_site_12_2","Removal","Temporal allocation","Site","Removal: Ledavsko jezero",2,333,10,1,FALSE,0.0315315315315315
+"rem_site_12_2","rep_rem_site_12_2","Removal","Temporal allocation","Site","Removal: Ledavsko jezero",3,333,11,0,FALSE,0.033033033033033
+"rem_site_13_2","rep_rem_site_13_2","Removal","Temporal allocation","Site","Removal: Naplas-to",1,333,0,0,FALSE,0
+"rem_site_13_2","rep_rem_site_13_2","Removal","Temporal allocation","Site","Removal: Naplas-to",2,333,0,0,FALSE,0
+"rem_site_13_2","rep_rem_site_13_2","Removal","Temporal allocation","Site","Removal: Naplas-to",3,333,0,0,FALSE,0
+"rem_site_14_2","rep_rem_site_14_2","Removal","Temporal allocation","Site","Removal: Prilipe",1,333,138,28,FALSE,0.456456456456456
+"rem_site_14_2","rep_rem_site_14_2","Removal","Temporal allocation","Site","Removal: Prilipe",2,333,155,31,FALSE,0.512012012012012
+"rem_site_14_2","rep_rem_site_14_2","Removal","Temporal allocation","Site","Removal: Prilipe",3,333,156,24,FALSE,0.504504504504504
+"rem_site_15_2","rep_rem_site_15_2","Removal","Temporal allocation","Site","Removal: Quinta do lago 1",1,333,165,84,FALSE,0.621621621621622
+"rem_site_15_2","rep_rem_site_15_2","Removal","Temporal allocation","Site","Removal: Quinta do lago 1",2,333,163,76,FALSE,0.603603603603604
+"rem_site_15_2","rep_rem_site_15_2","Removal","Temporal allocation","Site","Removal: Quinta do lago 1",3,333,167,86,FALSE,0.630630630630631
+"rem_site_16_2","rep_rem_site_16_2","Removal","Temporal allocation","Site","Removal: Quinta do lago 2",1,333,45,16,FALSE,0.159159159159159
+"rem_site_16_2","rep_rem_site_16_2","Removal","Temporal allocation","Site","Removal: Quinta do lago 2",2,333,36,10,FALSE,0.123123123123123
+"rem_site_16_2","rep_rem_site_16_2","Removal","Temporal allocation","Site","Removal: Quinta do lago 2",3,333,37,16,FALSE,0.135135135135135
+"rem_site_17_2","rep_rem_site_17_2","Removal","Temporal allocation","Site","Removal: Stagno di Beverino",1,333,0,333,TRUE,0.5
+"rem_site_17_2","rep_rem_site_17_2","Removal","Temporal allocation","Site","Removal: Stagno di Beverino",2,333,0,333,TRUE,0.5
+"rem_site_17_2","rep_rem_site_17_2","Removal","Temporal allocation","Site","Removal: Stagno di Beverino",3,333,0,333,TRUE,0.5
+"rem_site_18_2","rep_rem_site_18_2","Removal","Temporal allocation","Site","Removal: Stagno di Salea",1,333,0,333,TRUE,0.5
+"rem_site_18_2","rep_rem_site_18_2","Removal","Temporal allocation","Site","Removal: Stagno di Salea",2,333,0,333,TRUE,0.5
+"rem_site_18_2","rep_rem_site_18_2","Removal","Temporal allocation","Site","Removal: Stagno di Salea",3,333,0,333,TRUE,0.5
+"rem_site_19_2","rep_rem_site_19_2","Removal","Temporal allocation","Site","Removal: Valloni",1,333,0,333,TRUE,0.5
+"rem_site_19_2","rep_rem_site_19_2","Removal","Temporal allocation","Site","Removal: Valloni",2,333,0,333,TRUE,0.5
+"rem_site_19_2","rep_rem_site_19_2","Removal","Temporal allocation","Site","Removal: Valloni",3,333,0,333,TRUE,0.5
+"rem_site_20_2","rep_rem_site_20_2","Removal","Temporal allocation","Site","Removal: Vogerscek",1,333,0,333,TRUE,0.5
+"rem_site_20_2","rep_rem_site_20_2","Removal","Temporal allocation","Site","Removal: Vogerscek",2,333,0,333,TRUE,0.5
+"rem_site_20_2","rep_rem_site_20_2","Removal","Temporal allocation","Site","Removal: Vogerscek",3,333,0,333,TRUE,0.5
+"rem_overall_3","rep_rem_overall_3","Removal","Trap allocation","Overall","Removal: Trap allocation",1,333,0,0,FALSE,0
+"rem_overall_3","rep_rem_overall_3","Removal","Trap allocation","Overall","Removal: Trap allocation",2,333,0,0,FALSE,0
+"rem_overall_3","rep_rem_overall_3","Removal","Trap allocation","Overall","Removal: Trap allocation",3,333,0,0,FALSE,0
+"rem_site_1_3","rep_rem_site_1_3","Removal","Trap allocation","Site","Removal: Altrhein",1,333,0,0,FALSE,0
+"rem_site_1_3","rep_rem_site_1_3","Removal","Trap allocation","Site","Removal: Altrhein",2,333,0,0,FALSE,0
+"rem_site_1_3","rep_rem_site_1_3","Removal","Trap allocation","Site","Removal: Altrhein",3,333,0,0,FALSE,0
+"rem_site_2_3","rep_rem_site_2_3","Removal","Trap allocation","Site","Removal: Benemola",1,333,0,47,FALSE,0.0705705705705706
+"rem_site_2_3","rep_rem_site_2_3","Removal","Trap allocation","Site","Removal: Benemola",2,333,0,52,FALSE,0.0780780780780781
+"rem_site_2_3","rep_rem_site_2_3","Removal","Trap allocation","Site","Removal: Benemola",3,333,0,49,FALSE,0.0735735735735736
+"rem_site_3_3","rep_rem_site_3_3","Removal","Trap allocation","Site","Removal: Bozi Saudino",1,333,0,0,FALSE,0
+"rem_site_3_3","rep_rem_site_3_3","Removal","Trap allocation","Site","Removal: Bozi Saudino",2,333,0,0,FALSE,0
+"rem_site_3_3","rep_rem_site_3_3","Removal","Trap allocation","Site","Removal: Bozi Saudino",3,333,0,0,FALSE,0
+"rem_site_4_3","rep_rem_site_4_3","Removal","Trap allocation","Site","Removal: Feneketlen-to",1,333,0,0,FALSE,0
+"rem_site_4_3","rep_rem_site_4_3","Removal","Trap allocation","Site","Removal: Feneketlen-to",2,333,0,0,FALSE,0
+"rem_site_4_3","rep_rem_site_4_3","Removal","Trap allocation","Site","Removal: Feneketlen-to",3,333,0,0,FALSE,0
+"rem_site_5_3","rep_rem_site_5_3","Removal","Trap allocation","Site","Removal: Flückigersee",1,333,0,0,FALSE,0
+"rem_site_5_3","rep_rem_site_5_3","Removal","Trap allocation","Site","Removal: Flückigersee",2,333,0,0,FALSE,0
+"rem_site_5_3","rep_rem_site_5_3","Removal","Trap allocation","Site","Removal: Flückigersee",3,333,0,0,FALSE,0
+"rem_site_6_3","rep_rem_site_6_3","Removal","Trap allocation","Site","Removal: Laghi Gallinaria",1,333,223,7,FALSE,0.68018018018018
+"rem_site_6_3","rep_rem_site_6_3","Removal","Trap allocation","Site","Removal: Laghi Gallinaria",2,333,222,11,FALSE,0.683183183183183
+"rem_site_6_3","rep_rem_site_6_3","Removal","Trap allocation","Site","Removal: Laghi Gallinaria",3,333,228,13,FALSE,0.704204204204204
+"rem_site_7_3","rep_rem_site_7_3","Removal","Trap allocation","Site","Removal: Lago Azzurro",1,333,166,58,FALSE,0.585585585585586
+"rem_site_7_3","rep_rem_site_7_3","Removal","Trap allocation","Site","Removal: Lago Azzurro",2,333,161,57,FALSE,0.569069069069069
+"rem_site_7_3","rep_rem_site_7_3","Removal","Trap allocation","Site","Removal: Lago Azzurro",3,333,163,55,FALSE,0.572072072072072
+"rem_site_8_3","rep_rem_site_8_3","Removal","Trap allocation","Site","Removal: Lago Terenzoni",1,333,0,333,TRUE,0.5
+"rem_site_8_3","rep_rem_site_8_3","Removal","Trap allocation","Site","Removal: Lago Terenzoni",2,333,0,333,TRUE,0.5
+"rem_site_8_3","rep_rem_site_8_3","Removal","Trap allocation","Site","Removal: Lago Terenzoni",3,333,0,333,TRUE,0.5
+"rem_site_9_3","rep_rem_site_9_3","Removal","Trap allocation","Site","Removal: Lago del Traliccio",1,333,0,0,FALSE,0
+"rem_site_9_3","rep_rem_site_9_3","Removal","Trap allocation","Site","Removal: Lago del Traliccio",2,333,0,0,FALSE,0
+"rem_site_9_3","rep_rem_site_9_3","Removal","Trap allocation","Site","Removal: Lago del Traliccio",3,333,0,0,FALSE,0
+"rem_site_10_3","rep_rem_site_10_3","Removal","Trap allocation","Site","Removal: Lago di Bastia",1,333,6,0,FALSE,0.018018018018018
+"rem_site_10_3","rep_rem_site_10_3","Removal","Trap allocation","Site","Removal: Lago di Bastia",2,333,6,0,FALSE,0.018018018018018
+"rem_site_10_3","rep_rem_site_10_3","Removal","Trap allocation","Site","Removal: Lago di Bastia",3,333,12,0,FALSE,0.036036036036036
+"rem_site_11_3","rep_rem_site_11_3","Removal","Trap allocation","Site","Removal: Laranjal",1,333,76,257,FALSE,0.614114114114114
+"rem_site_11_3","rep_rem_site_11_3","Removal","Trap allocation","Site","Removal: Laranjal",2,333,76,257,FALSE,0.614114114114114
+"rem_site_11_3","rep_rem_site_11_3","Removal","Trap allocation","Site","Removal: Laranjal",3,333,64,269,FALSE,0.596096096096096
+"rem_site_12_3","rep_rem_site_12_3","Removal","Trap allocation","Site","Removal: Ledavsko jezero",1,333,0,333,TRUE,0.5
+"rem_site_12_3","rep_rem_site_12_3","Removal","Trap allocation","Site","Removal: Ledavsko jezero",2,333,0,333,TRUE,0.5
+"rem_site_12_3","rep_rem_site_12_3","Removal","Trap allocation","Site","Removal: Ledavsko jezero",3,333,0,333,TRUE,0.5
+"rem_site_13_3","rep_rem_site_13_3","Removal","Trap allocation","Site","Removal: Naplas-to",1,333,0,0,FALSE,0
+"rem_site_13_3","rep_rem_site_13_3","Removal","Trap allocation","Site","Removal: Naplas-to",2,333,0,0,FALSE,0
+"rem_site_13_3","rep_rem_site_13_3","Removal","Trap allocation","Site","Removal: Naplas-to",3,333,0,0,FALSE,0
+"rem_site_14_3","rep_rem_site_14_3","Removal","Trap allocation","Site","Removal: Prilipe",1,333,0,333,TRUE,0.5
+"rem_site_14_3","rep_rem_site_14_3","Removal","Trap allocation","Site","Removal: Prilipe",2,333,0,333,TRUE,0.5
+"rem_site_14_3","rep_rem_site_14_3","Removal","Trap allocation","Site","Removal: Prilipe",3,333,0,333,TRUE,0.5
+"rem_site_15_3","rep_rem_site_15_3","Removal","Trap allocation","Site","Removal: Quinta do lago 1",1,333,56,277,FALSE,0.584084084084084
+"rem_site_15_3","rep_rem_site_15_3","Removal","Trap allocation","Site","Removal: Quinta do lago 1",2,333,52,281,FALSE,0.578078078078078
+"rem_site_15_3","rep_rem_site_15_3","Removal","Trap allocation","Site","Removal: Quinta do lago 1",3,333,48,285,FALSE,0.572072072072072
+"rem_site_16_3","rep_rem_site_16_3","Removal","Trap allocation","Site","Removal: Quinta do lago 2",1,333,23,0,FALSE,0.0690690690690691
+"rem_site_16_3","rep_rem_site_16_3","Removal","Trap allocation","Site","Removal: Quinta do lago 2",2,333,23,0,FALSE,0.0690690690690691
+"rem_site_16_3","rep_rem_site_16_3","Removal","Trap allocation","Site","Removal: Quinta do lago 2",3,333,26,0,FALSE,0.0780780780780781
+"rem_site_17_3","rep_rem_site_17_3","Removal","Trap allocation","Site","Removal: Stagno di Beverino",1,333,0,333,TRUE,0.5
+"rem_site_17_3","rep_rem_site_17_3","Removal","Trap allocation","Site","Removal: Stagno di Beverino",2,333,0,333,TRUE,0.5
+"rem_site_17_3","rep_rem_site_17_3","Removal","Trap allocation","Site","Removal: Stagno di Beverino",3,333,0,333,TRUE,0.5
+"rem_site_18_3","rep_rem_site_18_3","Removal","Trap allocation","Site","Removal: Stagno di Salea",1,333,0,333,TRUE,0.5
+"rem_site_18_3","rep_rem_site_18_3","Removal","Trap allocation","Site","Removal: Stagno di Salea",2,333,0,333,TRUE,0.5
+"rem_site_18_3","rep_rem_site_18_3","Removal","Trap allocation","Site","Removal: Stagno di Salea",3,333,0,333,TRUE,0.5
+"rem_site_19_3","rep_rem_site_19_3","Removal","Trap allocation","Site","Removal: Valloni",1,333,0,333,TRUE,0.5
+"rem_site_19_3","rep_rem_site_19_3","Removal","Trap allocation","Site","Removal: Valloni",2,333,0,333,TRUE,0.5
+"rem_site_19_3","rep_rem_site_19_3","Removal","Trap allocation","Site","Removal: Valloni",3,333,0,333,TRUE,0.5
+"rem_site_20_3","rep_rem_site_20_3","Removal","Trap allocation","Site","Removal: Vogerscek",1,333,0,333,TRUE,0.5
+"rem_site_20_3","rep_rem_site_20_3","Removal","Trap allocation","Site","Removal: Vogerscek",2,333,0,333,TRUE,0.5
+"rem_site_20_3","rep_rem_site_20_3","Removal","Trap allocation","Site","Removal: Vogerscek",3,333,0,333,TRUE,0.5
+"sp_overall_1","rep_sp_overall_1","Spain","Total removals","Overall","Spain: Total removals",1,333,0,0,FALSE,0
+"sp_overall_1","rep_sp_overall_1","Spain","Total removals","Overall","Spain: Total removals",2,333,0,0,FALSE,0
+"sp_overall_1","rep_sp_overall_1","Spain","Total removals","Overall","Spain: Total removals",3,333,0,0,FALSE,0
+"sp_site_1_1","rep_sp_site_1_1","Spain","Total removals","Site","Spain: La Safor",1,333,0,0,FALSE,0
+"sp_site_1_1","rep_sp_site_1_1","Spain","Total removals","Site","Spain: La Safor",2,333,0,0,FALSE,0
+"sp_site_1_1","rep_sp_site_1_1","Spain","Total removals","Site","Spain: La Safor",3,333,0,0,FALSE,0
+"sp_site_2_1","rep_sp_site_2_1","Spain","Total removals","Site","Spain: Ullal de l'Estany del Duc",1,333,19,0,FALSE,0.0570570570570571
+"sp_site_2_1","rep_sp_site_2_1","Spain","Total removals","Site","Spain: Ullal de l'Estany del Duc",2,333,18,0,FALSE,0.0540540540540541
+"sp_site_2_1","rep_sp_site_2_1","Spain","Total removals","Site","Spain: Ullal de l'Estany del Duc",3,333,14,0,FALSE,0.042042042042042
+"sp_overall_2","rep_sp_overall_2","Spain","Temporal allocation","Overall","Spain: Temporal allocation",1,333,0,0,FALSE,0
+"sp_overall_2","rep_sp_overall_2","Spain","Temporal allocation","Overall","Spain: Temporal allocation",2,333,0,0,FALSE,0
+"sp_overall_2","rep_sp_overall_2","Spain","Temporal allocation","Overall","Spain: Temporal allocation",3,333,0,0,FALSE,0
+"sp_site_1_2","rep_sp_site_1_2","Spain","Temporal allocation","Site","Spain: La Safor",1,333,0,0,FALSE,0
+"sp_site_1_2","rep_sp_site_1_2","Spain","Temporal allocation","Site","Spain: La Safor",2,333,0,0,FALSE,0
+"sp_site_1_2","rep_sp_site_1_2","Spain","Temporal allocation","Site","Spain: La Safor",3,333,0,0,FALSE,0
+"sp_site_2_2","rep_sp_site_2_2","Spain","Temporal allocation","Site","Spain: Ullal de l'Estany del Duc",1,333,0,0,FALSE,0
+"sp_site_2_2","rep_sp_site_2_2","Spain","Temporal allocation","Site","Spain: Ullal de l'Estany del Duc",2,333,0,0,FALSE,0
+"sp_site_2_2","rep_sp_site_2_2","Spain","Temporal allocation","Site","Spain: Ullal de l'Estany del Duc",3,333,0,0,FALSE,0
+"sp_overall_3","rep_sp_overall_3","Spain","Trap allocation","Overall","Spain: Trap allocation",1,333,0,0,FALSE,0
+"sp_overall_3","rep_sp_overall_3","Spain","Trap allocation","Overall","Spain: Trap allocation",2,333,0,0,FALSE,0
+"sp_overall_3","rep_sp_overall_3","Spain","Trap allocation","Overall","Spain: Trap allocation",3,333,0,0,FALSE,0
+"sp_site_1_3","rep_sp_site_1_3","Spain","Trap allocation","Site","Spain: La Safor",1,333,0,0,FALSE,0
+"sp_site_1_3","rep_sp_site_1_3","Spain","Trap allocation","Site","Spain: La Safor",2,333,0,0,FALSE,0
+"sp_site_1_3","rep_sp_site_1_3","Spain","Trap allocation","Site","Spain: La Safor",3,333,0,0,FALSE,0
+"sp_site_2_3","rep_sp_site_2_3","Spain","Trap allocation","Site","Spain: Ullal de l'Estany del Duc",1,333,0,0,FALSE,0
+"sp_site_2_3","rep_sp_site_2_3","Spain","Trap allocation","Site","Spain: Ullal de l'Estany del Duc",2,333,0,0,FALSE,0
+"sp_site_2_3","rep_sp_site_2_3","Spain","Trap allocation","Site","Spain: Ullal de l'Estany del Duc",3,333,0,0,FALSE,0
+"visual_overall","rep_visual_overall","CMR visual","Visual counts","Overall","CMR visual: Visual counts",1,333,3,0,FALSE,0.00900900900900901
+"visual_overall","rep_visual_overall","CMR visual","Visual counts","Overall","CMR visual: Visual counts",2,333,5,0,FALSE,0.015015015015015
+"visual_overall","rep_visual_overall","CMR visual","Visual counts","Overall","CMR visual: Visual counts",3,333,2,0,FALSE,0.00600600600600601
+"visual_observation_1","rep_visual_observation_1","CMR visual","Visual counts","Observation","Visual observation 1",1,333,37,8,FALSE,0.123123123123123
+"visual_observation_1","rep_visual_observation_1","CMR visual","Visual counts","Observation","Visual observation 1",2,333,49,18,FALSE,0.174174174174174
+"visual_observation_1","rep_visual_observation_1","CMR visual","Visual counts","Observation","Visual observation 1",3,333,56,12,FALSE,0.186186186186186
+"visual_observation_2","rep_visual_observation_2","CMR visual","Visual counts","Observation","Visual observation 2",1,333,175,30,FALSE,0.570570570570571
+"visual_observation_2","rep_visual_observation_2","CMR visual","Visual counts","Observation","Visual observation 2",2,333,158,22,FALSE,0.507507507507508
+"visual_observation_2","rep_visual_observation_2","CMR visual","Visual counts","Observation","Visual observation 2",3,333,147,23,FALSE,0.475975975975976
+"visual_observation_3","rep_visual_observation_3","CMR visual","Visual counts","Observation","Visual observation 3",1,333,65,23,FALSE,0.22972972972973
+"visual_observation_3","rep_visual_observation_3","CMR visual","Visual counts","Observation","Visual observation 3",2,333,62,17,FALSE,0.211711711711712
+"visual_observation_3","rep_visual_observation_3","CMR visual","Visual counts","Observation","Visual observation 3",3,333,72,12,FALSE,0.234234234234234
+"visual_observation_4","rep_visual_observation_4","CMR visual","Visual counts","Observation","Visual observation 4",1,333,181,16,FALSE,0.567567567567568
+"visual_observation_4","rep_visual_observation_4","CMR visual","Visual counts","Observation","Visual observation 4",2,333,176,25,FALSE,0.566066066066066
+"visual_observation_4","rep_visual_observation_4","CMR visual","Visual counts","Observation","Visual observation 4",3,333,164,20,FALSE,0.522522522522523
+"visual_observation_5","rep_visual_observation_5","CMR visual","Visual counts","Observation","Visual observation 5",1,333,173,24,FALSE,0.555555555555556
+"visual_observation_5","rep_visual_observation_5","CMR visual","Visual counts","Observation","Visual observation 5",2,333,179,18,FALSE,0.564564564564565
+"visual_observation_5","rep_visual_observation_5","CMR visual","Visual counts","Observation","Visual observation 5",3,333,171,24,FALSE,0.54954954954955
+"visual_observation_6","rep_visual_observation_6","CMR visual","Visual counts","Observation","Visual observation 6",1,333,138,27,FALSE,0.454954954954955
+"visual_observation_6","rep_visual_observation_6","CMR visual","Visual counts","Observation","Visual observation 6",2,333,142,13,FALSE,0.445945945945946
+"visual_observation_6","rep_visual_observation_6","CMR visual","Visual counts","Observation","Visual observation 6",3,333,140,16,FALSE,0.444444444444444
+"visual_observation_7","rep_visual_observation_7","CMR visual","Visual counts","Observation","Visual observation 7",1,333,144,20,FALSE,0.462462462462462
+"visual_observation_7","rep_visual_observation_7","CMR visual","Visual counts","Observation","Visual observation 7",2,333,142,9,FALSE,0.43993993993994
+"visual_observation_7","rep_visual_observation_7","CMR visual","Visual counts","Observation","Visual observation 7",3,333,153,12,FALSE,0.477477477477477
+"visual_observation_8","rep_visual_observation_8","CMR visual","Visual counts","Observation","Visual observation 8",1,333,171,11,FALSE,0.53003003003003
+"visual_observation_8","rep_visual_observation_8","CMR visual","Visual counts","Observation","Visual observation 8",2,333,171,12,FALSE,0.531531531531532
+"visual_observation_8","rep_visual_observation_8","CMR visual","Visual counts","Observation","Visual observation 8",3,333,156,17,FALSE,0.493993993993994
+"visual_observation_9","rep_visual_observation_9","CMR visual","Visual counts","Observation","Visual observation 9",1,333,174,17,FALSE,0.548048048048048
+"visual_observation_9","rep_visual_observation_9","CMR visual","Visual counts","Observation","Visual observation 9",2,333,175,14,FALSE,0.546546546546547
+"visual_observation_9","rep_visual_observation_9","CMR visual","Visual counts","Observation","Visual observation 9",3,333,164,13,FALSE,0.512012012012012
+"visual_observation_10","rep_visual_observation_10","CMR visual","Visual counts","Observation","Visual observation 10",1,333,44,5,FALSE,0.13963963963964
+"visual_observation_10","rep_visual_observation_10","CMR visual","Visual counts","Observation","Visual observation 10",2,333,49,7,FALSE,0.157657657657658
+"visual_observation_10","rep_visual_observation_10","CMR visual","Visual counts","Observation","Visual observation 10",3,333,37,5,FALSE,0.118618618618619
+"visual_observation_11","rep_visual_observation_11","CMR visual","Visual counts","Observation","Visual observation 11",1,333,46,7,FALSE,0.148648648648649
+"visual_observation_11","rep_visual_observation_11","CMR visual","Visual counts","Observation","Visual observation 11",2,333,29,9,FALSE,0.100600600600601
+"visual_observation_11","rep_visual_observation_11","CMR visual","Visual counts","Observation","Visual observation 11",3,333,42,5,FALSE,0.133633633633634
+"visual_observation_12","rep_visual_observation_12","CMR visual","Visual counts","Observation","Visual observation 12",1,333,139,9,FALSE,0.430930930930931
+"visual_observation_12","rep_visual_observation_12","CMR visual","Visual counts","Observation","Visual observation 12",2,333,149,11,FALSE,0.463963963963964
+"visual_observation_12","rep_visual_observation_12","CMR visual","Visual counts","Observation","Visual observation 12",3,333,125,9,FALSE,0.388888888888889
+"visual_observation_13","rep_visual_observation_13","CMR visual","Visual counts","Observation","Visual observation 13",1,333,71,4,FALSE,0.219219219219219
+"visual_observation_13","rep_visual_observation_13","CMR visual","Visual counts","Observation","Visual observation 13",2,333,52,6,FALSE,0.165165165165165
+"visual_observation_13","rep_visual_observation_13","CMR visual","Visual counts","Observation","Visual observation 13",3,333,59,8,FALSE,0.189189189189189
+"visual_observation_14","rep_visual_observation_14","CMR visual","Visual counts","Observation","Visual observation 14",1,333,4,1,FALSE,0.0135135135135135
+"visual_observation_14","rep_visual_observation_14","CMR visual","Visual counts","Observation","Visual observation 14",2,333,6,3,FALSE,0.0225225225225225
+"visual_observation_14","rep_visual_observation_14","CMR visual","Visual counts","Observation","Visual observation 14",3,333,7,2,FALSE,0.024024024024024
+"visual_observation_15","rep_visual_observation_15","CMR visual","Visual counts","Observation","Visual observation 15",1,333,74,23,FALSE,0.256756756756757
+"visual_observation_15","rep_visual_observation_15","CMR visual","Visual counts","Observation","Visual observation 15",2,333,61,10,FALSE,0.198198198198198
+"visual_observation_15","rep_visual_observation_15","CMR visual","Visual counts","Observation","Visual observation 15",3,333,65,12,FALSE,0.213213213213213
+"visual_observation_16","rep_visual_observation_16","CMR visual","Visual counts","Observation","Visual observation 16",1,333,83,23,FALSE,0.283783783783784
+"visual_observation_16","rep_visual_observation_16","CMR visual","Visual counts","Observation","Visual observation 16",2,333,102,23,FALSE,0.340840840840841
+"visual_observation_16","rep_visual_observation_16","CMR visual","Visual counts","Observation","Visual observation 16",3,333,97,21,FALSE,0.322822822822823
+"visual_observation_17","rep_visual_observation_17","CMR visual","Visual counts","Observation","Visual observation 17",1,333,90,11,FALSE,0.286786786786787
+"visual_observation_17","rep_visual_observation_17","CMR visual","Visual counts","Observation","Visual observation 17",2,333,72,11,FALSE,0.232732732732733
+"visual_observation_17","rep_visual_observation_17","CMR visual","Visual counts","Observation","Visual observation 17",3,333,100,9,FALSE,0.313813813813814
+"visual_observation_18","rep_visual_observation_18","CMR visual","Visual counts","Observation","Visual observation 18",1,333,94,21,FALSE,0.313813813813814
+"visual_observation_18","rep_visual_observation_18","CMR visual","Visual counts","Observation","Visual observation 18",2,333,101,15,FALSE,0.325825825825826
+"visual_observation_18","rep_visual_observation_18","CMR visual","Visual counts","Observation","Visual observation 18",3,333,91,12,FALSE,0.291291291291291
+"visual_observation_19","rep_visual_observation_19","CMR visual","Visual counts","Observation","Visual observation 19",1,333,184,15,FALSE,0.575075075075075
+"visual_observation_19","rep_visual_observation_19","CMR visual","Visual counts","Observation","Visual observation 19",2,333,200,8,FALSE,0.612612612612613
+"visual_observation_19","rep_visual_observation_19","CMR visual","Visual counts","Observation","Visual observation 19",3,333,187,21,FALSE,0.593093093093093
+"visual_observation_20","rep_visual_observation_20","CMR visual","Visual counts","Observation","Visual observation 20",1,333,72,8,FALSE,0.228228228228228
+"visual_observation_20","rep_visual_observation_20","CMR visual","Visual counts","Observation","Visual observation 20",2,333,72,2,FALSE,0.219219219219219
+"visual_observation_20","rep_visual_observation_20","CMR visual","Visual counts","Observation","Visual observation 20",3,333,68,9,FALSE,0.217717717717718
+"visual_observation_21","rep_visual_observation_21","CMR visual","Visual counts","Observation","Visual observation 21",1,333,95,15,FALSE,0.307807807807808
+"visual_observation_21","rep_visual_observation_21","CMR visual","Visual counts","Observation","Visual observation 21",2,333,115,16,FALSE,0.369369369369369
+"visual_observation_21","rep_visual_observation_21","CMR visual","Visual counts","Observation","Visual observation 21",3,333,132,17,FALSE,0.421921921921922
+"visual_observation_22","rep_visual_observation_22","CMR visual","Visual counts","Observation","Visual observation 22",1,333,171,12,FALSE,0.531531531531532
+"visual_observation_22","rep_visual_observation_22","CMR visual","Visual counts","Observation","Visual observation 22",2,333,175,17,FALSE,0.551051051051051
+"visual_observation_22","rep_visual_observation_22","CMR visual","Visual counts","Observation","Visual observation 22",3,333,191,15,FALSE,0.596096096096096
+"visual_observation_23","rep_visual_observation_23","CMR visual","Visual counts","Observation","Visual observation 23",1,333,171,10,FALSE,0.528528528528528
+"visual_observation_23","rep_visual_observation_23","CMR visual","Visual counts","Observation","Visual observation 23",2,333,190,9,FALSE,0.584084084084084
+"visual_observation_23","rep_visual_observation_23","CMR visual","Visual counts","Observation","Visual observation 23",3,333,174,14,FALSE,0.543543543543544
+"visual_observation_24","rep_visual_observation_24","CMR visual","Visual counts","Observation","Visual observation 24",1,333,80,15,FALSE,0.262762762762763
+"visual_observation_24","rep_visual_observation_24","CMR visual","Visual counts","Observation","Visual observation 24",2,333,82,12,FALSE,0.264264264264264
+"visual_observation_24","rep_visual_observation_24","CMR visual","Visual counts","Observation","Visual observation 24",3,333,88,12,FALSE,0.282282282282282
+"visual_observation_25","rep_visual_observation_25","CMR visual","Visual counts","Observation","Visual observation 25",1,333,183,18,FALSE,0.576576576576577
+"visual_observation_25","rep_visual_observation_25","CMR visual","Visual counts","Observation","Visual observation 25",2,333,180,21,FALSE,0.572072072072072
+"visual_observation_25","rep_visual_observation_25","CMR visual","Visual counts","Observation","Visual observation 25",3,333,170,18,FALSE,0.537537537537538
+"visual_observation_26","rep_visual_observation_26","CMR visual","Visual counts","Observation","Visual observation 26",1,333,169,12,FALSE,0.525525525525526
+"visual_observation_26","rep_visual_observation_26","CMR visual","Visual counts","Observation","Visual observation 26",2,333,160,23,FALSE,0.515015015015015
+"visual_observation_26","rep_visual_observation_26","CMR visual","Visual counts","Observation","Visual observation 26",3,333,153,14,FALSE,0.48048048048048
+"visual_observation_27","rep_visual_observation_27","CMR visual","Visual counts","Observation","Visual observation 27",1,333,104,18,FALSE,0.339339339339339
+"visual_observation_27","rep_visual_observation_27","CMR visual","Visual counts","Observation","Visual observation 27",2,333,102,27,FALSE,0.346846846846847
+"visual_observation_27","rep_visual_observation_27","CMR visual","Visual counts","Observation","Visual observation 27",3,333,95,21,FALSE,0.316816816816817

@@ -1,0 +1,46 @@
+"pop","site","site_name","year","old_year_slot","sampled","forecast","removed","dataset","parameter","label","waterbody_area_m2"
+1,1,"Altrhein",2020,1,TRUE,FALSE,51,"rem","N.rem[1]","Altrhein — 2020",27255
+2,2,"Benemola",2025,1,TRUE,FALSE,1,"rem","N.rem[2]","Benemola — 2025",887
+3,3,"Bozi Saudino",2014,1,TRUE,FALSE,87,"rem","N.rem[3]","Bozi Saudino — 2014",128133
+4,3,"Bozi Saudino",2015,2,TRUE,FALSE,189,"rem","N.rem[4]","Bozi Saudino — 2015",128133
+5,4,"Feneketlen-to",2016,1,TRUE,FALSE,40,"rem","N.rem[5]","Feneketlen-to — 2016",9526
+6,4,"Feneketlen-to",2017,2,TRUE,FALSE,11,"rem","N.rem[6]","Feneketlen-to — 2017",9526
+7,4,"Feneketlen-to",2018,3,FALSE,FALSE,0,"rem","N.rem[7]","Feneketlen-to — 2018",9526
+8,4,"Feneketlen-to",2019,4,FALSE,FALSE,0,"rem","N.rem[8]","Feneketlen-to — 2019",9526
+9,4,"Feneketlen-to",2020,5,TRUE,FALSE,17,"rem","N.rem[9]","Feneketlen-to — 2020",9526
+10,4,"Feneketlen-to",2021,6,FALSE,FALSE,0,"rem","N.rem[10]","Feneketlen-to — 2021",9526
+11,4,"Feneketlen-to",2022,7,FALSE,FALSE,0,"rem","N.rem[11]","Feneketlen-to — 2022",9526
+12,4,"Feneketlen-to",2023,8,FALSE,FALSE,0,"rem","N.rem[12]","Feneketlen-to — 2023",9526
+13,4,"Feneketlen-to",2024,9,TRUE,FALSE,9,"rem","N.rem[13]","Feneketlen-to — 2024",9526
+14,5,"Flückigersee",2020,1,TRUE,FALSE,69,"rem","N.rem[14]","Flückigersee — 2020",54712
+15,6,"Laghi Gallinaria",2014,1,TRUE,FALSE,18,"rem","N.rem[15]","Laghi Gallinaria — 2014",13420
+16,6,"Laghi Gallinaria",2015,2,TRUE,FALSE,10,"rem","N.rem[16]","Laghi Gallinaria — 2015",13420
+17,7,"Lago Azzurro",2014,1,TRUE,FALSE,8,"rem","N.rem[17]","Lago Azzurro — 2014",13769
+18,7,"Lago Azzurro",2015,2,TRUE,FALSE,16,"rem","N.rem[18]","Lago Azzurro — 2015",13769
+19,8,"Lago Terenzoni",2014,1,TRUE,FALSE,31,"rem","N.rem[19]","Lago Terenzoni — 2014",22565
+20,8,"Lago Terenzoni",2015,2,TRUE,FALSE,17,"rem","N.rem[20]","Lago Terenzoni — 2015",22565
+21,9,"Lago del Traliccio",2015,1,TRUE,FALSE,80,"rem","N.rem[21]","Lago del Traliccio — 2015",28670
+22,10,"Lago di Bastia",2014,1,TRUE,FALSE,23,"rem","N.rem[22]","Lago di Bastia — 2014",2180
+23,10,"Lago di Bastia",2015,2,TRUE,FALSE,19,"rem","N.rem[23]","Lago di Bastia — 2015",2180
+24,11,"Laranjal",2025,1,TRUE,FALSE,2,"rem","N.rem[24]","Laranjal — 2025",19492
+25,12,"Ledavsko jezero",2025,1,TRUE,FALSE,3,"rem","N.rem[25]","Ledavsko jezero — 2025",195676
+26,13,"Naplas-to",2015,1,TRUE,FALSE,70,"rem","N.rem[26]","Naplas-to — 2015",46482
+27,13,"Naplas-to",2016,2,TRUE,FALSE,18,"rem","N.rem[27]","Naplas-to — 2016",46482
+28,13,"Naplas-to",2017,3,TRUE,FALSE,10,"rem","N.rem[28]","Naplas-to — 2017",46482
+29,13,"Naplas-to",2018,4,TRUE,FALSE,9,"rem","N.rem[29]","Naplas-to — 2018",46482
+30,13,"Naplas-to",2019,5,TRUE,FALSE,1,"rem","N.rem[30]","Naplas-to — 2019",46482
+31,13,"Naplas-to",2020,6,TRUE,FALSE,5,"rem","N.rem[31]","Naplas-to — 2020",46482
+32,13,"Naplas-to",2021,7,FALSE,FALSE,0,"rem","N.rem[32]","Naplas-to — 2021",46482
+33,13,"Naplas-to",2022,8,FALSE,FALSE,0,"rem","N.rem[33]","Naplas-to — 2022",46482
+34,13,"Naplas-to",2023,9,FALSE,FALSE,0,"rem","N.rem[34]","Naplas-to — 2023",46482
+35,13,"Naplas-to",2024,10,TRUE,FALSE,0,"rem","N.rem[35]","Naplas-to — 2024",46482
+36,14,"Prilipe",2019,1,TRUE,FALSE,2,"rem","N.rem[36]","Prilipe — 2019",23390
+37,15,"Quinta do lago 1",2025,1,TRUE,FALSE,1,"rem","N.rem[37]","Quinta do lago 1 — 2025",69864
+38,16,"Quinta do lago 2",2025,1,TRUE,FALSE,37,"rem","N.rem[38]","Quinta do lago 2 — 2025",13808
+39,17,"Stagno di Beverino",2014,1,TRUE,FALSE,0,"rem","N.rem[39]","Stagno di Beverino — 2014",465
+40,17,"Stagno di Beverino",2015,2,TRUE,FALSE,0,"rem","N.rem[40]","Stagno di Beverino — 2015",465
+41,18,"Stagno di Salea",2014,1,TRUE,FALSE,0,"rem","N.rem[41]","Stagno di Salea — 2014",580
+42,18,"Stagno di Salea",2015,2,TRUE,FALSE,0,"rem","N.rem[42]","Stagno di Salea — 2015",580
+43,19,"Valloni",2014,1,TRUE,FALSE,0,"rem","N.rem[43]","Valloni — 2014",7250
+44,19,"Valloni",2015,2,TRUE,FALSE,0,"rem","N.rem[44]","Valloni — 2015",7250
+45,20,"Vogerscek",2021,1,TRUE,FALSE,11,"rem","N.rem[45]","Vogerscek — 2021",315473

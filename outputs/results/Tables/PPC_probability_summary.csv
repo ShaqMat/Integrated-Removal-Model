@@ -1,0 +1,101 @@
+"observed","replicated","dataset","component","level","label","n","p_B","all_zero"
+"rem_overall_1","rep_rem_overall_1","Removal","Total removals","Overall","Removal: Total removals",999,0,FALSE
+"rem_overall_2","rep_rem_overall_2","Removal","Temporal allocation","Overall","Removal: Temporal allocation",999,0,FALSE
+"rem_overall_3","rep_rem_overall_3","Removal","Trap allocation","Overall","Removal: Trap allocation",999,0,FALSE
+"rem_site_10_1","rep_rem_site_10_1","Removal","Total removals","Site","Removal: Lago di Bastia",999,0.557057057057057,FALSE
+"rem_site_10_2","rep_rem_site_10_2","Removal","Temporal allocation","Site","Removal: Lago di Bastia",999,0.5,TRUE
+"rem_site_10_3","rep_rem_site_10_3","Removal","Trap allocation","Site","Removal: Lago di Bastia",999,0.024024024024024,FALSE
+"rem_site_11_1","rep_rem_site_11_1","Removal","Total removals","Site","Removal: Laranjal",999,0.496996996996997,FALSE
+"rem_site_11_2","rep_rem_site_11_2","Removal","Temporal allocation","Site","Removal: Laranjal",999,0.5,TRUE
+"rem_site_11_3","rep_rem_site_11_3","Removal","Trap allocation","Site","Removal: Laranjal",999,0.608108108108108,FALSE
+"rem_site_12_1","rep_rem_site_12_1","Removal","Total removals","Site","Removal: Ledavsko jezero",999,0.492992992992993,FALSE
+"rem_site_12_2","rep_rem_site_12_2","Removal","Temporal allocation","Site","Removal: Ledavsko jezero",999,0.0305305305305305,FALSE
+"rem_site_12_3","rep_rem_site_12_3","Removal","Trap allocation","Site","Removal: Ledavsko jezero",999,0.5,TRUE
+"rem_site_13_1","rep_rem_site_13_1","Removal","Total removals","Site","Removal: Naplas-to",999,0.229229229229229,FALSE
+"rem_site_13_2","rep_rem_site_13_2","Removal","Temporal allocation","Site","Removal: Naplas-to",999,0,FALSE
+"rem_site_13_3","rep_rem_site_13_3","Removal","Trap allocation","Site","Removal: Naplas-to",999,0,FALSE
+"rem_site_14_1","rep_rem_site_14_1","Removal","Total removals","Site","Removal: Prilipe",999,0.507007007007007,FALSE
+"rem_site_14_2","rep_rem_site_14_2","Removal","Temporal allocation","Site","Removal: Prilipe",999,0.490990990990991,FALSE
+"rem_site_14_3","rep_rem_site_14_3","Removal","Trap allocation","Site","Removal: Prilipe",999,0.5,TRUE
+"rem_site_15_1","rep_rem_site_15_1","Removal","Total removals","Site","Removal: Quinta do lago 1",999,0.47997997997998,FALSE
+"rem_site_15_2","rep_rem_site_15_2","Removal","Temporal allocation","Site","Removal: Quinta do lago 1",999,0.618618618618619,FALSE
+"rem_site_15_3","rep_rem_site_15_3","Removal","Trap allocation","Site","Removal: Quinta do lago 1",999,0.578078078078078,FALSE
+"rem_site_16_1","rep_rem_site_16_1","Removal","Total removals","Site","Removal: Quinta do lago 2",999,0.503503503503503,FALSE
+"rem_site_16_2","rep_rem_site_16_2","Removal","Temporal allocation","Site","Removal: Quinta do lago 2",999,0.139139139139139,FALSE
+"rem_site_16_3","rep_rem_site_16_3","Removal","Trap allocation","Site","Removal: Quinta do lago 2",999,0.0720720720720721,FALSE
+"rem_site_17_1","rep_rem_site_17_1","Removal","Total removals","Site","Removal: Stagno di Beverino",999,0.455455455455455,FALSE
+"rem_site_17_2","rep_rem_site_17_2","Removal","Temporal allocation","Site","Removal: Stagno di Beverino",999,0.5,TRUE
+"rem_site_17_3","rep_rem_site_17_3","Removal","Trap allocation","Site","Removal: Stagno di Beverino",999,0.5,TRUE
+"rem_site_18_1","rep_rem_site_18_1","Removal","Total removals","Site","Removal: Stagno di Salea",999,0.455955955955956,FALSE
+"rem_site_18_2","rep_rem_site_18_2","Removal","Temporal allocation","Site","Removal: Stagno di Salea",999,0.5,TRUE
+"rem_site_18_3","rep_rem_site_18_3","Removal","Trap allocation","Site","Removal: Stagno di Salea",999,0.5,TRUE
+"rem_site_19_1","rep_rem_site_19_1","Removal","Total removals","Site","Removal: Valloni",999,0.502502502502503,FALSE
+"rem_site_19_2","rep_rem_site_19_2","Removal","Temporal allocation","Site","Removal: Valloni",999,0.5,TRUE
+"rem_site_19_3","rep_rem_site_19_3","Removal","Trap allocation","Site","Removal: Valloni",999,0.5,TRUE
+"rem_site_1_1","rep_rem_site_1_1","Removal","Total removals","Site","Removal: Altrhein",999,0.516016016016016,FALSE
+"rem_site_1_2","rep_rem_site_1_2","Removal","Temporal allocation","Site","Removal: Altrhein",999,0.101101101101101,FALSE
+"rem_site_1_3","rep_rem_site_1_3","Removal","Trap allocation","Site","Removal: Altrhein",999,0,FALSE
+"rem_site_20_1","rep_rem_site_20_1","Removal","Total removals","Site","Removal: Vogerscek",999,0.51001001001001,FALSE
+"rem_site_20_2","rep_rem_site_20_2","Removal","Temporal allocation","Site","Removal: Vogerscek",999,0.5,TRUE
+"rem_site_20_3","rep_rem_site_20_3","Removal","Trap allocation","Site","Removal: Vogerscek",999,0.5,TRUE
+"rem_site_2_1","rep_rem_site_2_1","Removal","Total removals","Site","Removal: Benemola",999,0.473973973973974,FALSE
+"rem_site_2_2","rep_rem_site_2_2","Removal","Temporal allocation","Site","Removal: Benemola",999,0.593093093093093,FALSE
+"rem_site_2_3","rep_rem_site_2_3","Removal","Trap allocation","Site","Removal: Benemola",999,0.0740740740740741,FALSE
+"rem_site_3_1","rep_rem_site_3_1","Removal","Total removals","Site","Removal: Bozi Saudino",999,0,FALSE
+"rem_site_3_2","rep_rem_site_3_2","Removal","Temporal allocation","Site","Removal: Bozi Saudino",999,0.5,TRUE
+"rem_site_3_3","rep_rem_site_3_3","Removal","Trap allocation","Site","Removal: Bozi Saudino",999,0,FALSE
+"rem_site_4_1","rep_rem_site_4_1","Removal","Total removals","Site","Removal: Feneketlen-to",999,0.003003003003003,FALSE
+"rem_site_4_2","rep_rem_site_4_2","Removal","Temporal allocation","Site","Removal: Feneketlen-to",999,0,FALSE
+"rem_site_4_3","rep_rem_site_4_3","Removal","Trap allocation","Site","Removal: Feneketlen-to",999,0,FALSE
+"rem_site_5_1","rep_rem_site_5_1","Removal","Total removals","Site","Removal: Flückigersee",999,0.46996996996997,FALSE
+"rem_site_5_2","rep_rem_site_5_2","Removal","Temporal allocation","Site","Removal: Flückigersee",999,0,FALSE
+"rem_site_5_3","rep_rem_site_5_3","Removal","Trap allocation","Site","Removal: Flückigersee",999,0,FALSE
+"rem_site_6_1","rep_rem_site_6_1","Removal","Total removals","Site","Removal: Laghi Gallinaria",999,0.506506506506507,FALSE
+"rem_site_6_2","rep_rem_site_6_2","Removal","Temporal allocation","Site","Removal: Laghi Gallinaria",999,0.5,TRUE
+"rem_site_6_3","rep_rem_site_6_3","Removal","Trap allocation","Site","Removal: Laghi Gallinaria",999,0.689189189189189,FALSE
+"rem_site_7_1","rep_rem_site_7_1","Removal","Total removals","Site","Removal: Lago Azzurro",999,0.45995995995996,FALSE
+"rem_site_7_2","rep_rem_site_7_2","Removal","Temporal allocation","Site","Removal: Lago Azzurro",999,0.5,TRUE
+"rem_site_7_3","rep_rem_site_7_3","Removal","Trap allocation","Site","Removal: Lago Azzurro",999,0.575575575575576,FALSE
+"rem_site_8_1","rep_rem_site_8_1","Removal","Total removals","Site","Removal: Lago Terenzoni",999,0.33033033033033,FALSE
+"rem_site_8_2","rep_rem_site_8_2","Removal","Temporal allocation","Site","Removal: Lago Terenzoni",999,0.5,TRUE
+"rem_site_8_3","rep_rem_site_8_3","Removal","Trap allocation","Site","Removal: Lago Terenzoni",999,0.5,TRUE
+"rem_site_9_1","rep_rem_site_9_1","Removal","Total removals","Site","Removal: Lago del Traliccio",999,0.517517517517518,FALSE
+"rem_site_9_2","rep_rem_site_9_2","Removal","Temporal allocation","Site","Removal: Lago del Traliccio",999,0.5,TRUE
+"rem_site_9_3","rep_rem_site_9_3","Removal","Trap allocation","Site","Removal: Lago del Traliccio",999,0,FALSE
+"sp_overall_1","rep_sp_overall_1","Spain","Total removals","Overall","Spain: Total removals",999,0,FALSE
+"sp_overall_2","rep_sp_overall_2","Spain","Temporal allocation","Overall","Spain: Temporal allocation",999,0,FALSE
+"sp_overall_3","rep_sp_overall_3","Spain","Trap allocation","Overall","Spain: Trap allocation",999,0,FALSE
+"sp_site_1_1","rep_sp_site_1_1","Spain","Total removals","Site","Spain: La Safor",999,0,FALSE
+"sp_site_1_2","rep_sp_site_1_2","Spain","Temporal allocation","Site","Spain: La Safor",999,0,FALSE
+"sp_site_1_3","rep_sp_site_1_3","Spain","Trap allocation","Site","Spain: La Safor",999,0,FALSE
+"sp_site_2_1","rep_sp_site_2_1","Spain","Total removals","Site","Spain: Ullal de l'Estany del Duc",999,0.0510510510510511,FALSE
+"sp_site_2_2","rep_sp_site_2_2","Spain","Temporal allocation","Site","Spain: Ullal de l'Estany del Duc",999,0,FALSE
+"sp_site_2_3","rep_sp_site_2_3","Spain","Trap allocation","Site","Spain: Ullal de l'Estany del Duc",999,0,FALSE
+"visual_observation_1","rep_visual_observation_1","CMR visual","Visual counts","Observation","Visual observation 1",999,0.161161161161161,FALSE
+"visual_observation_10","rep_visual_observation_10","CMR visual","Visual counts","Observation","Visual observation 10",999,0.138638638638639,FALSE
+"visual_observation_11","rep_visual_observation_11","CMR visual","Visual counts","Observation","Visual observation 11",999,0.127627627627628,FALSE
+"visual_observation_12","rep_visual_observation_12","CMR visual","Visual counts","Observation","Visual observation 12",999,0.427927927927928,FALSE
+"visual_observation_13","rep_visual_observation_13","CMR visual","Visual counts","Observation","Visual observation 13",999,0.191191191191191,FALSE
+"visual_observation_14","rep_visual_observation_14","CMR visual","Visual counts","Observation","Visual observation 14",999,0.02002002002002,FALSE
+"visual_observation_15","rep_visual_observation_15","CMR visual","Visual counts","Observation","Visual observation 15",999,0.222722722722723,FALSE
+"visual_observation_16","rep_visual_observation_16","CMR visual","Visual counts","Observation","Visual observation 16",999,0.315815815815816,FALSE
+"visual_observation_17","rep_visual_observation_17","CMR visual","Visual counts","Observation","Visual observation 17",999,0.277777777777778,FALSE
+"visual_observation_18","rep_visual_observation_18","CMR visual","Visual counts","Observation","Visual observation 18",999,0.31031031031031,FALSE
+"visual_observation_19","rep_visual_observation_19","CMR visual","Visual counts","Observation","Visual observation 19",999,0.593593593593594,FALSE
+"visual_observation_2","rep_visual_observation_2","CMR visual","Visual counts","Observation","Visual observation 2",999,0.518018018018018,FALSE
+"visual_observation_20","rep_visual_observation_20","CMR visual","Visual counts","Observation","Visual observation 20",999,0.221721721721722,FALSE
+"visual_observation_21","rep_visual_observation_21","CMR visual","Visual counts","Observation","Visual observation 21",999,0.366366366366366,FALSE
+"visual_observation_22","rep_visual_observation_22","CMR visual","Visual counts","Observation","Visual observation 22",999,0.55955955955956,FALSE
+"visual_observation_23","rep_visual_observation_23","CMR visual","Visual counts","Observation","Visual observation 23",999,0.552052052052052,FALSE
+"visual_observation_24","rep_visual_observation_24","CMR visual","Visual counts","Observation","Visual observation 24",999,0.26976976976977,FALSE
+"visual_observation_25","rep_visual_observation_25","CMR visual","Visual counts","Observation","Visual observation 25",999,0.562062062062062,FALSE
+"visual_observation_26","rep_visual_observation_26","CMR visual","Visual counts","Observation","Visual observation 26",999,0.507007007007007,FALSE
+"visual_observation_27","rep_visual_observation_27","CMR visual","Visual counts","Observation","Visual observation 27",999,0.334334334334334,FALSE
+"visual_observation_3","rep_visual_observation_3","CMR visual","Visual counts","Observation","Visual observation 3",999,0.225225225225225,FALSE
+"visual_observation_4","rep_visual_observation_4","CMR visual","Visual counts","Observation","Visual observation 4",999,0.552052052052052,FALSE
+"visual_observation_5","rep_visual_observation_5","CMR visual","Visual counts","Observation","Visual observation 5",999,0.556556556556557,FALSE
+"visual_observation_6","rep_visual_observation_6","CMR visual","Visual counts","Observation","Visual observation 6",999,0.448448448448448,FALSE
+"visual_observation_7","rep_visual_observation_7","CMR visual","Visual counts","Observation","Visual observation 7",999,0.45995995995996,FALSE
+"visual_observation_8","rep_visual_observation_8","CMR visual","Visual counts","Observation","Visual observation 8",999,0.518518518518518,FALSE
+"visual_observation_9","rep_visual_observation_9","CMR visual","Visual counts","Observation","Visual observation 9",999,0.535535535535536,FALSE
+"visual_overall","rep_visual_overall","CMR visual","Visual counts","Overall","CMR visual: Visual counts",999,0.01001001001001,FALSE

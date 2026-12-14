@@ -1,0 +1,5 @@
+"dataset","site","year","season","checks","informative_checks","observed_total","timing_RMS_standardized_residual","zero_variance_mismatch","panel","selection_rule"
+"sp","La Safor",2012,2,293,293,3982,11.7169382730031,FALSE,"A","Worst season at each site by RMS standardized conditional-timing residual, then the four largest site-specific scores"
+"sp","Ullal de l'Estany del Duc",2016,21,366,366,48,2.72982485588016,FALSE,"B","Worst season at each site by RMS standardized conditional-timing residual, then the four largest site-specific scores"
+"rem","Flückigersee",2020,9,20,20,69,2.58523047408375,FALSE,"C","Worst season at each site by RMS standardized conditional-timing residual, then the four largest site-specific scores"
+"rem","Feneketlen-to",2020,7,23,23,17,2.03389120744672,FALSE,"D","Worst season at each site by RMS standardized conditional-timing residual, then the four largest site-specific scores"

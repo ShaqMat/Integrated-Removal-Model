@@ -1,0 +1,529 @@
+"dataset","site_name","year","season","target","method","observed","expected_mean","predictive_l95","predictive_median","predictive_u95","observed_minus_expected","predictive_sd","standardized_residual","outside_pointwise_95","structural_zero","informative"
+"rem","Altrhein",2020,1,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Altrhein",2020,1,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Altrhein",2020,1,"unconditional_method_total","Fyke",34,41.4794680345692,26,41,58,-7.47946803456924,8.32582187547634,-0.898345910642164,FALSE,FALSE,TRUE
+"rem","Altrhein",2020,1,"conditional_method_total","Fyke",34,40.8964284376409,35,41,46,-6.89642843764086,3.11717213933966,-2.21239897232683,TRUE,FALSE,TRUE
+"rem","Altrhein",2020,1,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Altrhein",2020,1,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Altrhein",2020,1,"unconditional_method_total","Hand",17,10.2501893123688,4,10,18,6.74981068763116,3.69710280913815,1.8257027288902,FALSE,FALSE,TRUE
+"rem","Altrhein",2020,1,"conditional_method_total","Hand",17,10.1035715623591,5,10,16,6.89642843764086,3.11717213933966,2.21239897232682,TRUE,FALSE,TRUE
+"rem","Benemola",2025,2,"unconditional_method_total","Minnow",0,1.34853934552616,0,1,5,-1.34853934552616,1.32560104809439,-1.01730407309556,FALSE,FALSE,TRUE
+"rem","Benemola",2025,2,"conditional_method_total","Minnow",0,0.848297292165061,0,1,1,-0.848297292165061,0.35873248566374,-2.36470720123244,FALSE,FALSE,TRUE
+"rem","Benemola",2025,2,"unconditional_method_total","Fyke",1,0.24115254713305,0,0,2,0.75884745286695,0.504184958255786,1.50509736643505,FALSE,FALSE,TRUE
+"rem","Benemola",2025,2,"conditional_method_total","Fyke",1,0.151702707834939,0,0,1,0.848297292165061,0.35873248566374,2.36470720123244,FALSE,FALSE,TRUE
+"rem","Benemola",2025,2,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Benemola",2025,2,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Benemola",2025,2,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Benemola",2025,2,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Bozi Saudino",2014,3,"unconditional_method_total","Minnow",85,62.696578183954,50,62,77,22.303421816046,6.85650960807946,3.25288274806244,TRUE,FALSE,TRUE
+"rem","Bozi Saudino",2014,3,"conditional_method_total","Minnow",85,47.3541501863075,38,47,57,37.6458498136925,4.78139161903093,7.87340858336185,TRUE,FALSE,TRUE
+"rem","Bozi Saudino",2014,3,"unconditional_method_total","Fyke",0,0.209834779649681,0,0,1,-0.209834779649681,0.458106097685375,-0.458048431815012,FALSE,FALSE,TRUE
+"rem","Bozi Saudino",2014,3,"conditional_method_total","Fyke",0,0.158428537109609,0,0,1,-0.158428537109609,0.397804123565177,-0.398257654269016,FALSE,FALSE,TRUE
+"rem","Bozi Saudino",2014,3,"unconditional_method_total","Basking",2,52.2779593445245,39,52,66,-50.2779593445245,6.46131260391269,-7.78138474743946,TRUE,FALSE,TRUE
+"rem","Bozi Saudino",2014,3,"conditional_method_total","Basking",2,39.4874212765829,29,39,49,-37.4874212765829,4.78095934408536,-7.84098307026172,TRUE,FALSE,TRUE
+"rem","Bozi Saudino",2014,3,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Bozi Saudino",2014,3,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Bozi Saudino",2015,4,"unconditional_method_total","Minnow",177,146.321212508814,131,146,162,30.678787491186,8.20344206737273,3.73974573590319,TRUE,FALSE,TRUE
+"rem","Bozi Saudino",2015,4,"conditional_method_total","Minnow",177,156.785543344588,146,157,167,20.2144566554125,5.33870999837027,3.78639346613382,TRUE,FALSE,TRUE
+"rem","Bozi Saudino",2015,4,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Bozi Saudino",2015,4,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Bozi Saudino",2015,4,"unconditional_method_total","Basking",12,30.0643077921441,20,30,40,-18.0643077921441,5.31127203093818,-3.40112645086138,TRUE,FALSE,TRUE
+"rem","Bozi Saudino",2015,4,"conditional_method_total","Basking",12,32.2144566554125,22,32,43,-20.2144566554125,5.33870999837027,-3.78639346613381,TRUE,FALSE,TRUE
+"rem","Bozi Saudino",2015,4,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Bozi Saudino",2015,4,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Feneketlen-to",2016,5,"unconditional_method_total","Minnow",21,21.0709489655335,12,21,31,-0.0709489655335247,4.60753706135126,-0.0153984579155436,FALSE,FALSE,TRUE
+"rem","Feneketlen-to",2016,5,"conditional_method_total","Minnow",21,25.603695291595,20,26,31,-4.60369529159498,3.17893760947774,-1.44818673945329,FALSE,FALSE,TRUE
+"rem","Feneketlen-to",2016,5,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Feneketlen-to",2016,5,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Feneketlen-to",2016,5,"unconditional_method_total","Basking",16,5.20996973203564,1,5,10,10.7900302679644,2.31174557276406,4.66748174846212,TRUE,FALSE,TRUE
+"rem","Feneketlen-to",2016,5,"conditional_method_total","Basking",16,6.82457938073591,3,7,12,9.17542061926409,2.44100571860681,3.75886895689082,TRUE,FALSE,TRUE
+"rem","Feneketlen-to",2016,5,"unconditional_method_total","Hand",3,5.7737341894583,1,6,11,-2.7737341894583,2.48728413629601,-1.1151657942823,FALSE,FALSE,TRUE
+"rem","Feneketlen-to",2016,5,"conditional_method_total","Hand",3,7.5717253276691,2,8,13,-4.5717253276691,2.6539666688215,-1.72260088319014,FALSE,FALSE,TRUE
+"rem","Feneketlen-to",2017,6,"unconditional_method_total","Minnow",6,9.91674756730389,4,9,17,-3.91674756730389,3.27009136804914,-1.19774866401991,FALSE,FALSE,TRUE
+"rem","Feneketlen-to",2017,6,"conditional_method_total","Minnow",6,4.17310685424696,2,4,6,1.82689314575304,1.26827642066923,1.44045345003659,FALSE,FALSE,TRUE
+"rem","Feneketlen-to",2017,6,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Feneketlen-to",2017,6,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Feneketlen-to",2017,6,"unconditional_method_total","Basking",4,4.85123909533973,1,4,9,-0.851239095339727,2.29508585053258,-0.370896406834715,FALSE,FALSE,TRUE
+"rem","Feneketlen-to",2017,6,"conditional_method_total","Basking",4,3.24231395875822,1,3,6,0.757686041241779,1.45497246385171,0.520756275507771,FALSE,FALSE,TRUE
+"rem","Feneketlen-to",2017,6,"unconditional_method_total","Hand",1,5.3541270119371,1,5,11,-4.3541270119371,2.41401205428009,-1.80368900984448,FALSE,FALSE,TRUE
+"rem","Feneketlen-to",2017,6,"conditional_method_total","Hand",1,3.58457918699482,1,4,7,-2.58457918699482,1.49814515227187,-1.72518609633748,FALSE,FALSE,TRUE
+"rem","Feneketlen-to",2020,7,"unconditional_method_total","Minnow",5,6.83383887650959,2,6,13,-1.83383887650959,2.76034532719142,-0.664351252883083,FALSE,FALSE,TRUE
+"rem","Feneketlen-to",2020,7,"conditional_method_total","Minnow",5,11.4115606007917,7,11,15,-6.41156060079173,1.97124983287647,-3.2525357739338,TRUE,FALSE,TRUE
+"rem","Feneketlen-to",2020,7,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Feneketlen-to",2020,7,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Feneketlen-to",2020,7,"unconditional_method_total","Basking",12,3.3489196400324,0,3,7,8.6510803599676,1.89680208970639,4.56087664965971,TRUE,FALSE,TRUE
+"rem","Feneketlen-to",2020,7,"conditional_method_total","Basking",12,5.58843939920827,2,6,10,6.41156060079173,1.97124983287647,3.2525357739338,TRUE,FALSE,TRUE
+"rem","Feneketlen-to",2020,7,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Feneketlen-to",2020,7,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Feneketlen-to",2024,8,"unconditional_method_total","Minnow",7,7.85385636687729,2,7,15,-0.853856366877286,3.44856194814973,-0.247597804451624,FALSE,FALSE,TRUE
+"rem","Feneketlen-to",2024,8,"conditional_method_total","Minnow",7,7.42157623312175,5,8,9,-0.421576233121751,1.14752492763854,-0.367378714804305,FALSE,FALSE,TRUE
+"rem","Feneketlen-to",2024,8,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Feneketlen-to",2024,8,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Feneketlen-to",2024,8,"unconditional_method_total","Basking",2,1.67257873320575,0,1,5,0.327421266794251,1.37133820719168,0.238760405768003,FALSE,FALSE,TRUE
+"rem","Feneketlen-to",2024,8,"conditional_method_total","Basking",2,1.57842376687825,0,1,4,0.421576233121751,1.14752492763854,0.367378714804305,FALSE,FALSE,TRUE
+"rem","Feneketlen-to",2024,8,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Feneketlen-to",2024,8,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Flückigersee",2020,9,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Flückigersee",2020,9,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Flückigersee",2020,9,"unconditional_method_total","Fyke",26,48.6802646505876,34,48,67,-22.6802646505876,8.67612902879029,-2.61409951089097,TRUE,FALSE,TRUE
+"rem","Flückigersee",2020,9,"conditional_method_total","Fyke",26,48.1446627502591,39,48,56,-22.1446627502591,4.18068311039569,-5.29690056995569,TRUE,FALSE,TRUE
+"rem","Flückigersee",2020,9,"unconditional_method_total","Basking",17,5.87182838834081,1,5,12,11.1281716116592,2.52445248272169,4.40815253518321,TRUE,FALSE,TRUE
+"rem","Flückigersee",2020,9,"conditional_method_total","Basking",17,5.80757428196585,2,6,10,11.1924257180342,2.3407403715488,4.78157503244517,TRUE,FALSE,TRUE
+"rem","Flückigersee",2020,9,"unconditional_method_total","Hand",26,15.1982276430114,8,15,26,10.8017723569886,4.51855747702694,2.39053556625239,FALSE,FALSE,TRUE
+"rem","Flückigersee",2020,9,"conditional_method_total","Hand",26,15.0477629677751,8,15,24,10.9522370322249,3.89524125000479,2.81169671640016,TRUE,FALSE,TRUE
+"rem","Laghi Gallinaria",2014,10,"unconditional_method_total","Minnow",11,8.5916005557983,3,8,15,2.4083994442017,3.02958692763605,0.794959676592263,FALSE,FALSE,TRUE
+"rem","Laghi Gallinaria",2014,10,"conditional_method_total","Minnow",11,9.37884812518737,5,9,13,1.62115187481263,2.15841788839934,0.75108341323786,FALSE,FALSE,TRUE
+"rem","Laghi Gallinaria",2014,10,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Laghi Gallinaria",2014,10,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Laghi Gallinaria",2014,10,"unconditional_method_total","Basking",7,7.898358234873,3,8,14,-0.898358234873004,2.90173272253524,-0.309593722363274,FALSE,FALSE,TRUE
+"rem","Laghi Gallinaria",2014,10,"conditional_method_total","Basking",7,8.62115187481263,4,9,13,-1.62115187481263,2.15841788839934,-0.75108341323786,FALSE,FALSE,TRUE
+"rem","Laghi Gallinaria",2014,10,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Laghi Gallinaria",2014,10,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Laghi Gallinaria",2015,11,"unconditional_method_total","Minnow",7,8.88884291147935,3,8,16,-1.88884291147935,3.26061259155059,-0.579290810682022,FALSE,FALSE,TRUE
+"rem","Laghi Gallinaria",2015,11,"conditional_method_total","Minnow",7,7.45007830461645,5,8,10,-0.450078304616452,1.38860056390207,-0.324123665448975,FALSE,FALSE,TRUE
+"rem","Laghi Gallinaria",2015,11,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Laghi Gallinaria",2015,11,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Laghi Gallinaria",2015,11,"unconditional_method_total","Basking",3,3.04299330960494,0,3,7,-0.042993309604936,1.81501570276831,-0.0236875689501537,FALSE,FALSE,TRUE
+"rem","Laghi Gallinaria",2015,11,"conditional_method_total","Basking",3,2.54992169538355,0,2,5,0.450078304616453,1.38860056390207,0.324123665448975,FALSE,FALSE,TRUE
+"rem","Laghi Gallinaria",2015,11,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Laghi Gallinaria",2015,11,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Azzurro",2014,12,"unconditional_method_total","Minnow",8,10.4445085621483,4,10,18,-2.44450856214827,3.64490253636895,-0.670665000711785,FALSE,FALSE,TRUE
+"rem","Lago Azzurro",2014,12,"conditional_method_total","Minnow",8,8,8,8,8,0,0,NA,FALSE,FALSE,FALSE
+"rem","Lago Azzurro",2014,12,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Azzurro",2014,12,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Azzurro",2014,12,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Azzurro",2014,12,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Azzurro",2014,12,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Azzurro",2014,12,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Azzurro",2015,13,"unconditional_method_total","Minnow",12,11.8680843001655,5,12,19,0.131915699834494,3.90546320627857,0.0337772225385253,FALSE,FALSE,TRUE
+"rem","Lago Azzurro",2015,13,"conditional_method_total","Minnow",12,13.0509762707619,10,13,16,-1.0509762707619,1.5662505410575,-0.671014146978233,FALSE,FALSE,TRUE
+"rem","Lago Azzurro",2015,13,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Azzurro",2015,13,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Azzurro",2015,13,"unconditional_method_total","Basking",4,2.68340592771873,0,2,6,1.31659407228127,1.70314479638613,0.773037075341403,FALSE,FALSE,TRUE
+"rem","Lago Azzurro",2015,13,"conditional_method_total","Basking",4,2.9490237292381,0,3,6,1.0509762707619,1.5662505410575,0.671014146978233,FALSE,FALSE,TRUE
+"rem","Lago Azzurro",2015,13,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Azzurro",2015,13,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Terenzoni",2014,14,"unconditional_method_total","Minnow",31,27.4367571457798,17,27,38,3.5632428542202,5.4573801971555,0.652921864611418,FALSE,FALSE,TRUE
+"rem","Lago Terenzoni",2014,14,"conditional_method_total","Minnow",31,31,31,31,31,0,0,NA,FALSE,FALSE,FALSE
+"rem","Lago Terenzoni",2014,14,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Terenzoni",2014,14,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Terenzoni",2014,14,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Terenzoni",2014,14,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Terenzoni",2014,14,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Terenzoni",2014,14,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Terenzoni",2015,15,"unconditional_method_total","Minnow",17,20.1052294510498,11,20,31,-3.10522945104978,4.94321500023371,-0.628180131939025,FALSE,FALSE,TRUE
+"rem","Lago Terenzoni",2015,15,"conditional_method_total","Minnow",17,17,17,17,17,0,0,NA,FALSE,FALSE,FALSE
+"rem","Lago Terenzoni",2015,15,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Terenzoni",2015,15,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Terenzoni",2015,15,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Terenzoni",2015,15,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Terenzoni",2015,15,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago Terenzoni",2015,15,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago del Traliccio",2015,16,"unconditional_method_total","Minnow",30,69.7411767719904,49,70,91,-39.7411767719904,10.3827053216483,-3.8276321575966,TRUE,FALSE,TRUE
+"rem","Lago del Traliccio",2015,16,"conditional_method_total","Minnow",30,69.0297728319817,62,69,74,-39.0297728319817,3.0915493305577,-12.6246644186463,TRUE,FALSE,TRUE
+"rem","Lago del Traliccio",2015,16,"unconditional_method_total","Fyke",50,11.0820891323654,5,11,18,38.9179108676346,3.47951197205135,11.1848762643258,TRUE,FALSE,TRUE
+"rem","Lago del Traliccio",2015,16,"conditional_method_total","Fyke",50,10.9702271680183,5,11,18,39.0297728319817,3.0915493305577,12.6246644186463,TRUE,FALSE,TRUE
+"rem","Lago del Traliccio",2015,16,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago del Traliccio",2015,16,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago del Traliccio",2015,16,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago del Traliccio",2015,16,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago di Bastia",2014,17,"unconditional_method_total","Minnow",15,11.1055210805335,6,11,18,3.89447891946654,3.21475942322682,1.21143712693669,FALSE,FALSE,TRUE
+"rem","Lago di Bastia",2014,17,"conditional_method_total","Minnow",15,10.6577168333862,6,11,16,4.34228316661377,2.50728009751068,1.7318699936736,FALSE,FALSE,TRUE
+"rem","Lago di Bastia",2014,17,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago di Bastia",2014,17,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago di Bastia",2014,17,"unconditional_method_total","Basking",8,12.8516647791995,7,13,20,-4.85166477919947,3.3655083221457,-1.44158454378929,FALSE,FALSE,TRUE
+"rem","Lago di Bastia",2014,17,"conditional_method_total","Basking",8,12.3422831666138,7,12,17,-4.34228316661377,2.50728009751068,-1.7318699936736,FALSE,FALSE,TRUE
+"rem","Lago di Bastia",2014,17,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago di Bastia",2014,17,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago di Bastia",2015,18,"unconditional_method_total","Minnow",16,11.2920636841429,6,11,17,4.70793631585709,2.849598082487,1.65214047019157,FALSE,FALSE,TRUE
+"rem","Lago di Bastia",2015,18,"conditional_method_total","Minnow",16,11.3847859622572,7,11,16,4.61521403774283,2.21153847910341,2.08687937440451,FALSE,FALSE,TRUE
+"rem","Lago di Bastia",2015,18,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago di Bastia",2015,18,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago di Bastia",2015,18,"unconditional_method_total","Basking",3,7.54706233411032,3,7,13,-4.54706233411032,2.49479723190732,-1.82261799714841,FALSE,FALSE,TRUE
+"rem","Lago di Bastia",2015,18,"conditional_method_total","Basking",3,7.61521403774283,3,8,12,-4.61521403774283,2.21153847910341,-2.08687937440451,FALSE,FALSE,TRUE
+"rem","Lago di Bastia",2015,18,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Lago di Bastia",2015,18,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Laranjal",2025,19,"unconditional_method_total","Minnow",2,2.60582232828451,0,2,8,-0.605822328284514,2.20836533564476,-0.27433066372944,FALSE,FALSE,TRUE
+"rem","Laranjal",2025,19,"conditional_method_total","Minnow",2,1.77904308438527,1,2,2,0.220956915614727,0.443370734616358,0.498357014487926,FALSE,FALSE,TRUE
+"rem","Laranjal",2025,19,"unconditional_method_total","Fyke",0,0.32391403076404,0,0,2,-0.32391403076404,0.599687836528531,-0.540137736725012,FALSE,FALSE,TRUE
+"rem","Laranjal",2025,19,"conditional_method_total","Fyke",0,0.220956915614727,0,0,1,-0.220956915614727,0.443370734616358,-0.498357014487926,FALSE,FALSE,TRUE
+"rem","Laranjal",2025,19,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Laranjal",2025,19,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Laranjal",2025,19,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Laranjal",2025,19,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Ledavsko jezero",2025,20,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Ledavsko jezero",2025,20,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Ledavsko jezero",2025,20,"unconditional_method_total","Fyke",3,3.81037132358713,0,3,10,-0.810371323587125,2.63297804243508,-0.307777471185313,FALSE,FALSE,TRUE
+"rem","Ledavsko jezero",2025,20,"conditional_method_total","Fyke",3,3,3,3,3,0,0,NA,FALSE,FALSE,FALSE
+"rem","Ledavsko jezero",2025,20,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Ledavsko jezero",2025,20,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Ledavsko jezero",2025,20,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Ledavsko jezero",2025,20,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2015,21,"unconditional_method_total","Minnow",0,62.8683684979669,50,62,76,-62.8683684979669,6.76146182831075,-9.29804383938578,TRUE,FALSE,TRUE
+"rem","Naplas-to",2015,21,"conditional_method_total","Minnow",0,55.5693775964698,48,56,62,-55.5693775964698,3.49957746673075,-15.8788819863965,TRUE,FALSE,TRUE
+"rem","Naplas-to",2015,21,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2015,21,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2015,21,"unconditional_method_total","Basking",69,8.50210497430382,4,8,14,60.4978950256962,2.90541238691127,20.8224812760612,TRUE,FALSE,TRUE
+"rem","Naplas-to",2015,21,"conditional_method_total","Basking",69,7.51552121412552,3,7,13,61.4844787858745,2.63192193321221,23.3610571841064,TRUE,FALSE,TRUE
+"rem","Naplas-to",2015,21,"unconditional_method_total","Hand",1,5.49001357294426,1,5,11,-4.49001357294426,2.45302576695712,-1.83039804694508,FALSE,FALSE,TRUE
+"rem","Naplas-to",2015,21,"conditional_method_total","Hand",1,6.91510118940469,2,7,13,-5.91510118940469,2.62681451070125,-2.25181533195719,TRUE,FALSE,TRUE
+"rem","Naplas-to",2016,22,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2016,22,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2016,22,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2016,22,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2016,22,"unconditional_method_total","Basking",18,14.8948147515457,8,15,24,3.10518524845427,3.86779581769672,0.802830706379795,FALSE,FALSE,TRUE
+"rem","Naplas-to",2016,22,"conditional_method_total","Basking",18,18,18,18,18,0,0,NA,FALSE,FALSE,FALSE
+"rem","Naplas-to",2016,22,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2016,22,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2017,23,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2017,23,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2017,23,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2017,23,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2017,23,"unconditional_method_total","Basking",10,10.2346459079952,4,10,17,-0.234645907995244,3.28597829831943,-0.0714082342282207,FALSE,FALSE,TRUE
+"rem","Naplas-to",2017,23,"conditional_method_total","Basking",10,10,10,10,10,0,0,NA,FALSE,FALSE,FALSE
+"rem","Naplas-to",2017,23,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2017,23,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2018,24,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2018,24,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2018,24,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2018,24,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2018,24,"unconditional_method_total","Basking",9,5.99746222992033,2,6,11,3.00253777007967,2.56427185463133,1.17091242282162,FALSE,FALSE,TRUE
+"rem","Naplas-to",2018,24,"conditional_method_total","Basking",9,9,9,9,9,0,0,NA,FALSE,FALSE,FALSE
+"rem","Naplas-to",2018,24,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2018,24,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2019,25,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2019,25,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2019,25,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2019,25,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2019,25,"unconditional_method_total","Basking",1,0.399655105300673,0,0,2,0.600344894699328,0.637190460319823,0.94217495723021,FALSE,FALSE,TRUE
+"rem","Naplas-to",2019,25,"conditional_method_total","Basking",1,1,1,1,1,0,0,NA,FALSE,FALSE,FALSE
+"rem","Naplas-to",2019,25,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2019,25,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2020,26,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2020,26,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2020,26,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2020,26,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2020,26,"unconditional_method_total","Basking",5,3.97423718165136,0,4,8,1.02576281834864,2.18576424972578,0.469292522502063,FALSE,FALSE,TRUE
+"rem","Naplas-to",2020,26,"conditional_method_total","Basking",5,5,5,5,5,0,0,NA,FALSE,FALSE,FALSE
+"rem","Naplas-to",2020,26,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2020,26,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2024,27,"unconditional_method_total","Minnow",0,1.9276508375129,0,2,6,-1.9276508375129,1.62133503696265,-1.1889281324137,FALSE,FALSE,TRUE
+"rem","Naplas-to",2024,27,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"rem","Naplas-to",2024,27,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2024,27,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2024,27,"unconditional_method_total","Basking",0,0.548311140886001,0,0,2,-0.548311140886001,0.777304990091867,-0.705400258425201,FALSE,FALSE,TRUE
+"rem","Naplas-to",2024,27,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"rem","Naplas-to",2024,27,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Naplas-to",2024,27,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Prilipe",2019,28,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Prilipe",2019,28,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Prilipe",2019,28,"unconditional_method_total","Fyke",2,2.97365770385473,0,2,9,-0.973657703854727,2.43294094169642,-0.400197837591497,FALSE,FALSE,TRUE
+"rem","Prilipe",2019,28,"conditional_method_total","Fyke",2,2,2,2,2,0,0,NA,FALSE,FALSE,FALSE
+"rem","Prilipe",2019,28,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Prilipe",2019,28,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Prilipe",2019,28,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Prilipe",2019,28,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Quinta do lago 1",2025,29,"unconditional_method_total","Minnow",1,1.68974730585775,0,1,7,-0.689747305857747,1.74234833653247,-0.395872221068289,FALSE,FALSE,TRUE
+"rem","Quinta do lago 1",2025,29,"conditional_method_total","Minnow",1,0.84029955012971,0,1,1,0.15970044987029,0.366328017194313,0.435949319665547,FALSE,FALSE,TRUE
+"rem","Quinta do lago 1",2025,29,"unconditional_method_total","Fyke",0,0.320838207624652,0,0,2,-0.320838207624652,0.607585150394624,-0.528054721904031,FALSE,FALSE,TRUE
+"rem","Quinta do lago 1",2025,29,"conditional_method_total","Fyke",0,0.15970044987029,0,0,1,-0.15970044987029,0.366328017194313,-0.435949319665548,FALSE,FALSE,TRUE
+"rem","Quinta do lago 1",2025,29,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Quinta do lago 1",2025,29,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Quinta do lago 1",2025,29,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Quinta do lago 1",2025,29,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Quinta do lago 2",2025,30,"unconditional_method_total","Minnow",25,30.1823759176799,18,30,44,-5.18237591767987,6.90041217223924,-0.751024111071056,FALSE,FALSE,TRUE
+"rem","Quinta do lago 2",2025,30,"conditional_method_total","Minnow",25,29.3802511761362,24,30,34,-4.38025117613618,2.47042980561823,-1.77307250996351,FALSE,FALSE,TRUE
+"rem","Quinta do lago 2",2025,30,"unconditional_method_total","Fyke",12,5.94356595770013,2,6,11,6.05643404229987,2.57990462648988,2.34754183550576,TRUE,FALSE,TRUE
+"rem","Quinta do lago 2",2025,30,"conditional_method_total","Fyke",12,5.78463786292526,2,6,11,6.21536213707474,2.21507861421169,2.8059329800747,TRUE,FALSE,TRUE
+"rem","Quinta do lago 2",2025,30,"unconditional_method_total","Basking",0,1.88453700738135,0,2,5,-1.88453700738135,1.40702365642203,-1.33937833865111,FALSE,FALSE,TRUE
+"rem","Quinta do lago 2",2025,30,"conditional_method_total","Basking",0,1.83511096093856,0,2,5,-1.83511096093856,1.33084294991834,-1.37890872927655,FALSE,FALSE,TRUE
+"rem","Quinta do lago 2",2025,30,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Quinta do lago 2",2025,30,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Stagno di Beverino",2014,31,"unconditional_method_total","Minnow",0,0.0862267162195113,0,0,1,-0.0862267162195113,0.307640049542287,-0.280284430937393,FALSE,FALSE,TRUE
+"rem","Stagno di Beverino",2014,31,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"rem","Stagno di Beverino",2014,31,"unconditional_method_total","Fyke",0,0.0796987053298648,0,0,1,-0.0796987053298648,0.294749647950545,-0.270394573442331,FALSE,FALSE,TRUE
+"rem","Stagno di Beverino",2014,31,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"rem","Stagno di Beverino",2014,31,"unconditional_method_total","Basking",0,0.140007907963522,0,0,1,-0.140007907963522,0.403977479214275,-0.34657354720821,FALSE,FALSE,TRUE
+"rem","Stagno di Beverino",2014,31,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"rem","Stagno di Beverino",2014,31,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Stagno di Beverino",2014,31,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Stagno di Beverino",2015,32,"unconditional_method_total","Minnow",0,0.562972694239329,0,0,3,-0.562972694239329,0.890067619035236,-0.632505533511653,FALSE,FALSE,TRUE
+"rem","Stagno di Beverino",2015,32,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"rem","Stagno di Beverino",2015,32,"unconditional_method_total","Fyke",0,0.113437354244737,0,0,1,-0.113437354244737,0.350376826513831,-0.323758153110216,FALSE,FALSE,TRUE
+"rem","Stagno di Beverino",2015,32,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"rem","Stagno di Beverino",2015,32,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Stagno di Beverino",2015,32,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Stagno di Beverino",2015,32,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Stagno di Beverino",2015,32,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Stagno di Salea",2014,33,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Stagno di Salea",2014,33,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Stagno di Salea",2014,33,"unconditional_method_total","Fyke",0,0.228292060540609,0,0,2,-0.228292060540609,0.537707878934294,-0.424565213723613,FALSE,FALSE,TRUE
+"rem","Stagno di Salea",2014,33,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"rem","Stagno di Salea",2014,33,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Stagno di Salea",2014,33,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Stagno di Salea",2014,33,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Stagno di Salea",2014,33,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Stagno di Salea",2015,34,"unconditional_method_total","Minnow",0,0.432124835260033,0,0,2,-0.432124835260033,0.750051813607246,-0.576126645413738,FALSE,FALSE,TRUE
+"rem","Stagno di Salea",2015,34,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"rem","Stagno di Salea",2015,34,"unconditional_method_total","Fyke",0,0.235419432074748,0,0,2,-0.235419432074748,0.523296044796441,-0.449878103256684,FALSE,FALSE,TRUE
+"rem","Stagno di Salea",2015,34,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"rem","Stagno di Salea",2015,34,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Stagno di Salea",2015,34,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Stagno di Salea",2015,34,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Stagno di Salea",2015,34,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Valloni",2014,35,"unconditional_method_total","Minnow",0,0.550830301245816,0,0,3,-0.550830301245816,0.901211197422143,-0.611211115464867,FALSE,FALSE,TRUE
+"rem","Valloni",2014,35,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"rem","Valloni",2014,35,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Valloni",2014,35,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Valloni",2014,35,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Valloni",2014,35,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Valloni",2014,35,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Valloni",2014,35,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Valloni",2015,36,"unconditional_method_total","Minnow",0,0.54804930268213,0,0,2,-0.54804930268213,0.844864910882208,-0.648682760549088,FALSE,FALSE,TRUE
+"rem","Valloni",2015,36,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"rem","Valloni",2015,36,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Valloni",2015,36,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Valloni",2015,36,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Valloni",2015,36,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Valloni",2015,36,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Valloni",2015,36,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Vogerscek",2021,37,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Vogerscek",2021,37,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Vogerscek",2021,37,"unconditional_method_total","Fyke",11,11.7822666197051,4,11,23,-0.782266619705137,4.91876419378129,-0.159037227418656,FALSE,FALSE,TRUE
+"rem","Vogerscek",2021,37,"conditional_method_total","Fyke",11,11,11,11,11,0,0,NA,FALSE,FALSE,FALSE
+"rem","Vogerscek",2021,37,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Vogerscek",2021,37,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Vogerscek",2021,37,"unconditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"rem","Vogerscek",2021,37,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","La Safor",2011,1,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","La Safor",2011,1,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","La Safor",2011,1,"unconditional_method_total","Fyke",1067,1664.2032489153,1597,1665,1732,-597.203248915297,36.7724119677435,-16.2405242669194,TRUE,FALSE,TRUE
+"sp","La Safor",2011,1,"conditional_method_total","Fyke",1067,1121.86146433168,1081,1123,1162,-54.8614643316766,20.9046160377391,-2.62437081994882,TRUE,FALSE,TRUE
+"sp","La Safor",2011,1,"unconditional_method_total","Basking",430,418.415380035461,375,417,457,11.5846199645395,21.0291121806845,0.550884881159182,FALSE,FALSE,TRUE
+"sp","La Safor",2011,1,"conditional_method_total","Basking",430,308.284572696627,276,307,339,121.715427303373,16.6994295072257,7.28859792789375,TRUE,FALSE,TRUE
+"sp","La Safor",2011,1,"unconditional_method_total","Hand",243,499.93240137966,455,498,548,-256.93240137966,22.3362061013214,-11.5029562412777,TRUE,FALSE,TRUE
+"sp","La Safor",2011,1,"conditional_method_total","Hand",243,309.853962971696,275,310,342,-66.8539629716962,16.513800769426,-4.04836923402098,TRUE,FALSE,TRUE
+"sp","La Safor",2012,2,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","La Safor",2012,2,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","La Safor",2012,2,"unconditional_method_total","Fyke",1890,2366.47640270044,2284,2367,2448,-476.476402700441,43.0237736759935,-11.0747236234721,TRUE,FALSE,TRUE
+"sp","La Safor",2012,2,"conditional_method_total","Fyke",1890,2469.59342207542,2404,2469,2533,-579.593422075422,33.5551602320216,-17.2728551456094,TRUE,FALSE,TRUE
+"sp","La Safor",2012,2,"unconditional_method_total","Basking",434,783.006159686421,721,785,840,-349.006159686421,29.5442746468528,-11.8129879260244,TRUE,FALSE,TRUE
+"sp","La Safor",2012,2,"conditional_method_total","Basking",434,722.80644231218,670,724,784,-288.80644231218,26.7745239130706,-10.7866135453931,TRUE,FALSE,TRUE
+"sp","La Safor",2012,2,"unconditional_method_total","Hand",1658,955.530329249153,892,956,1018,702.469670750847,30.9612256217321,22.688690665326,TRUE,FALSE,TRUE
+"sp","La Safor",2012,2,"conditional_method_total","Hand",1658,789.600135612398,733,787,840,868.399864387602,27.0484060509545,32.1053988450073,TRUE,FALSE,TRUE
+"sp","La Safor",2013,3,"unconditional_method_total","Minnow",0,67.929833514993,50,68,86,-67.929833514993,8.55637639395952,-7.93908897730924,TRUE,FALSE,TRUE
+"sp","La Safor",2013,3,"conditional_method_total","Minnow",0,54.8691297807664,40,55,70,-54.8691297807664,7.01290119255183,-7.82402721416367,TRUE,FALSE,TRUE
+"sp","La Safor",2013,3,"unconditional_method_total","Fyke",2690,2202.82654263687,2135,2204,2283,487.173457363133,40.5039657080463,12.027796509475,TRUE,FALSE,TRUE
+"sp","La Safor",2013,3,"conditional_method_total","Fyke",2690,2485.86153410899,2416,2488,2553,204.138465891012,33.4594782975501,6.1010654163714,TRUE,FALSE,TRUE
+"sp","La Safor",2013,3,"unconditional_method_total","Basking",545,628.154351507733,574,628,680,-83.1543515077327,26.1168689558011,-3.18393263941627,TRUE,FALSE,TRUE
+"sp","La Safor",2013,3,"conditional_method_total","Basking",545,699.540261123478,644,697,757,-154.540261123478,26.554132187867,-5.81981968117528,TRUE,FALSE,TRUE
+"sp","La Safor",2013,3,"unconditional_method_total","Hand",739,715.76892205058,662,715,766,23.23107794942,26.7662215895005,0.867925189655186,FALSE,FALSE,TRUE
+"sp","La Safor",2013,3,"conditional_method_total","Hand",739,733.729074986768,681,734,783,5.27092501323204,26.3209663206787,0.200255756153261,FALSE,FALSE,TRUE
+"sp","La Safor",2014,4,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","La Safor",2014,4,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","La Safor",2014,4,"unconditional_method_total","Fyke",1298,869.909230965807,817,868,916,428.090769034193,26.1116711512085,16.3946139852631,TRUE,FALSE,TRUE
+"sp","La Safor",2014,4,"conditional_method_total","Fyke",1298,1196.61006992029,1156,1196,1242,101.38993007971,21.5692787485744,4.70066390543596,TRUE,FALSE,TRUE
+"sp","La Safor",2014,4,"unconditional_method_total","Basking",66,243.829452480822,214,244,272,-177.829452480822,15.6593199283127,-11.3561414732513,TRUE,FALSE,TRUE
+"sp","La Safor",2014,4,"conditional_method_total","Basking",66,274.454707622757,244,273,305,-208.454707622757,15.7945264270289,-13.1979080592143,TRUE,FALSE,TRUE
+"sp","La Safor",2014,4,"unconditional_method_total","Hand",499,463.597633271073,425,464,504,35.4023667289274,20.732180578411,1.70760459060409,FALSE,FALSE,TRUE
+"sp","La Safor",2014,4,"conditional_method_total","Hand",499,391.935222456953,354,391,428,107.064777543047,18.2329310763646,5.87205518929622,TRUE,FALSE,TRUE
+"sp","La Safor",2015,5,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","La Safor",2015,5,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","La Safor",2015,5,"unconditional_method_total","Fyke",516,562.685518902433,521,561,606,-46.685518902433,21.1978954383927,-2.20236575079422,TRUE,FALSE,TRUE
+"sp","La Safor",2015,5,"conditional_method_total","Fyke",516,677.045004635612,642,679,712,-161.045004635612,17.4524998299439,-9.22761817532299,TRUE,FALSE,TRUE
+"sp","La Safor",2015,5,"unconditional_method_total","Basking",296,136.856464655033,114,137,162,159.143535344967,11.6758296432743,13.6301693504615,TRUE,FALSE,TRUE
+"sp","La Safor",2015,5,"conditional_method_total","Basking",296,160.314895707915,137,160,186,135.685104292085,12.0978908674676,11.2155999569277,TRUE,FALSE,TRUE
+"sp","La Safor",2015,5,"unconditional_method_total","Hand",364,321.110296149351,286,321,355,42.8897038506489,17.0982741367556,2.50842298512751,TRUE,FALSE,TRUE
+"sp","La Safor",2015,5,"conditional_method_total","Hand",364,338.640099656474,307,337,371,25.3599003435262,16.0142198413475,1.5835863747823,FALSE,FALSE,TRUE
+"sp","La Safor",2016,6,"unconditional_method_total","Minnow",68,93.5295483440935,74,94,111,-25.5295483440935,9.77576417878456,-2.61151434068939,TRUE,FALSE,TRUE
+"sp","La Safor",2016,6,"conditional_method_total","Minnow",68,151.168534169727,128,151,173,-83.1685341697267,11.3564376704261,-7.3234703155471,TRUE,FALSE,TRUE
+"sp","La Safor",2016,6,"unconditional_method_total","Fyke",302,216.203462303435,188,214,240,85.7965376965653,14.1526381958791,6.06222928256213,TRUE,FALSE,TRUE
+"sp","La Safor",2016,6,"conditional_method_total","Fyke",302,288.128153513604,262,288,315,13.8718464863956,13.8052288470593,1.00482553676395,FALSE,FALSE,TRUE
+"sp","La Safor",2016,6,"unconditional_method_total","Basking",394,210.084313327163,182,210,239,183.915686672837,14.1442673608072,13.0028429172977,TRUE,FALSE,TRUE
+"sp","La Safor",2016,6,"conditional_method_total","Basking",394,211.163870882524,183,210,239,182.836129117476,13.2240725199103,13.8260077477793,TRUE,FALSE,TRUE
+"sp","La Safor",2016,6,"unconditional_method_total","Hand",190,357.959075353438,322,358,394,-167.959075353438,17.4825176120036,-9.60725903905944,TRUE,FALSE,TRUE
+"sp","La Safor",2016,6,"conditional_method_total","Hand",190,303.539441434145,275,303,332,-113.539441434145,14.5965657196391,-7.7785037669088,TRUE,FALSE,TRUE
+"sp","La Safor",2017,7,"unconditional_method_total","Minnow",192,154.028142717161,131,154,180,37.9718572828388,12.2459684888391,3.1007639222203,TRUE,FALSE,TRUE
+"sp","La Safor",2017,7,"conditional_method_total","Minnow",192,259.385560593205,233,260,283,-67.3855605932048,13.5265837214552,-4.98171319387327,TRUE,FALSE,TRUE
+"sp","La Safor",2017,7,"unconditional_method_total","Fyke",162,40.2482680317176,29,41,53,121.751731968282,6.37501652090207,19.0982614035727,TRUE,FALSE,TRUE
+"sp","La Safor",2017,7,"conditional_method_total","Fyke",162,56.9127873710965,43,57,73,105.087212628904,7.180129028027,14.6358390244388,TRUE,FALSE,TRUE
+"sp","La Safor",2017,7,"unconditional_method_total","Basking",267,170.492080679568,145,171,195,96.5079193204319,12.6905221332882,7.60472408517256,TRUE,FALSE,TRUE
+"sp","La Safor",2017,7,"conditional_method_total","Basking",267,188.546153099813,163,188,214,78.4538469001868,12.2790584812739,6.38923961636246,TRUE,FALSE,TRUE
+"sp","La Safor",2017,7,"unconditional_method_total","Hand",216,305.265266771443,274,304,334,-89.2652667714434,16.1096013690905,-5.54112201328063,TRUE,FALSE,TRUE
+"sp","La Safor",2017,7,"conditional_method_total","Hand",216,332.155498935886,302,333,360,-116.155498935886,14.3893836335243,-8.07230538111914,TRUE,FALSE,TRUE
+"sp","La Safor",2018,8,"unconditional_method_total","Minnow",181,96.8900360464888,79,97,117,84.1099639535112,9.63703363864099,8.72778565556323,TRUE,FALSE,TRUE
+"sp","La Safor",2018,8,"conditional_method_total","Minnow",181,140.828864617856,123,140,160,40.1711353821439,9.28476433935415,4.32656488779965,TRUE,FALSE,TRUE
+"sp","La Safor",2018,8,"unconditional_method_total","Fyke",119,66.0890508796537,51,66,82,52.9109491203463,7.97034884067173,6.63847344426735,TRUE,FALSE,TRUE
+"sp","La Safor",2018,8,"conditional_method_total","Fyke",119,89.4190798260585,74,89,107,29.5809201739415,8.17500064974919,3.6184608957614,TRUE,FALSE,TRUE
+"sp","La Safor",2018,8,"unconditional_method_total","Basking",92,82.2051557759596,65,82,98,9.79484422404045,8.92971562194045,1.09688198804163,FALSE,FALSE,TRUE
+"sp","La Safor",2018,8,"conditional_method_total","Basking",92,58.8550850402303,45,59,72,33.1449149597697,6.80394810299572,4.87142383481382,TRUE,FALSE,TRUE
+"sp","La Safor",2018,8,"unconditional_method_total","Hand",27,162.759811194023,138,162,184,-135.759811194023,12.1183927028309,-11.2027902151008,TRUE,FALSE,TRUE
+"sp","La Safor",2018,8,"conditional_method_total","Hand",27,129.896970515855,113,130,148,-102.896970515855,9.08504589588472,-11.3259714584892,TRUE,FALSE,TRUE
+"sp","La Safor",2019,9,"unconditional_method_total","Minnow",265,218.740289504184,193,218,247,46.2597104958161,14.132157223172,3.27336511795705,TRUE,FALSE,TRUE
+"sp","La Safor",2019,9,"conditional_method_total","Minnow",265,232.350673320418,209,233,256,32.6493266795819,11.7750121698701,2.77276373124481,TRUE,FALSE,TRUE
+"sp","La Safor",2019,9,"unconditional_method_total","Fyke",194,144.193419735448,120,144,169,49.8065802645523,11.6354197666729,4.28060020724068,TRUE,FALSE,TRUE
+"sp","La Safor",2019,9,"conditional_method_total","Fyke",194,158.194509069131,136,158,178,35.8054909308691,10.6992356050611,3.34654663683934,TRUE,FALSE,TRUE
+"sp","La Safor",2019,9,"unconditional_method_total","Basking",82,86.2686573693119,69,87,104,-4.26865736931185,9.14210857587214,-0.466922628831788,FALSE,FALSE,TRUE
+"sp","La Safor",2019,9,"conditional_method_total","Basking",82,29.4247222144639,20,29,40,52.5752777855361,5.18108145936891,10.1475489620926,TRUE,FALSE,TRUE
+"sp","La Safor",2019,9,"unconditional_method_total","Hand",0,221.305440281464,196,222,249,-221.305440281464,13.901903380883,-15.919074835881,TRUE,FALSE,TRUE
+"sp","La Safor",2019,9,"conditional_method_total","Hand",0,121.030095395987,102,121,139,-121.030095395987,9.74317691153384,-12.4220361074131,TRUE,FALSE,TRUE
+"sp","La Safor",2020,10,"unconditional_method_total","Minnow",283,345.880654283485,312,346,382,-62.8806542834848,17.6395731526739,-3.56474919995176,TRUE,FALSE,TRUE
+"sp","La Safor",2020,10,"conditional_method_total","Minnow",283,360.139121619624,329,361,390,-77.1391216196241,14.9970316259776,-5.14362598835927,TRUE,FALSE,TRUE
+"sp","La Safor",2020,10,"unconditional_method_total","Fyke",242,188.209632396746,163,189,214,53.7903676032539,13.2027922038838,4.07416603795601,TRUE,FALSE,TRUE
+"sp","La Safor",2020,10,"conditional_method_total","Fyke",242,225.031262037333,199,225,250,16.9687379626671,12.8965405686211,1.3157588945949,FALSE,FALSE,TRUE
+"sp","La Safor",2020,10,"unconditional_method_total","Basking",128,65.8907055092974,51,65,81,62.1092944907026,8.07212669910828,7.69429133186967,TRUE,FALSE,TRUE
+"sp","La Safor",2020,10,"conditional_method_total","Basking",128,69.9609416719453,55,69,87,58.0390583280547,8.12403880655115,7.14411387120068,TRUE,FALSE,TRUE
+"sp","La Safor",2020,10,"unconditional_method_total","Hand",181,173.619989293898,149,172,200,7.3800107061019,12.7309126897887,0.579692193790735,FALSE,FALSE,TRUE
+"sp","La Safor",2020,10,"conditional_method_total","Hand",181,178.868674671098,156,178,206,2.13132532890234,12.1135140128304,0.175946081925102,FALSE,FALSE,TRUE
+"sp","La Safor",2021,11,"unconditional_method_total","Minnow",241,310.509817690168,276,310,345,-69.5098176901679,16.851969210176,-4.12472968726971,TRUE,FALSE,TRUE
+"sp","La Safor",2021,11,"conditional_method_total","Minnow",241,347.995420731856,323,348,370,-106.995420731856,12.0172156996881,-8.90351171233727,TRUE,FALSE,TRUE
+"sp","La Safor",2021,11,"unconditional_method_total","Fyke",78,49.6980260331599,35,49,65,28.3019739668401,7.01923472338457,4.03205977320463,TRUE,FALSE,TRUE
+"sp","La Safor",2021,11,"conditional_method_total","Fyke",78,67.3594159726862,53,67,81,10.6405840273138,7.49142685588152,1.42036813974362,FALSE,FALSE,TRUE
+"sp","La Safor",2021,11,"unconditional_method_total","Basking",15,21.5490195119885,13,21,31,-6.5490195119885,4.66157878335131,-1.4048930236636,FALSE,FALSE,TRUE
+"sp","La Safor",2021,11,"conditional_method_total","Basking",15,22.966321566347,14,22,32,-7.96632156634704,4.74340262168683,-1.67945295849967,FALSE,FALSE,TRUE
+"sp","La Safor",2021,11,"unconditional_method_total","Hand",239,138.235930813722,117,138,161,100.764069186278,11.5088510065587,8.7553543901867,TRUE,FALSE,TRUE
+"sp","La Safor",2021,11,"conditional_method_total","Hand",239,134.67884172911,115,135,155,104.32115827089,10.3593983195399,10.0701947210698,TRUE,FALSE,TRUE
+"sp","La Safor",2022,12,"unconditional_method_total","Minnow",435,417.519442292629,380,416,455,17.4805577073708,19.6886698155802,0.887848588609981,FALSE,FALSE,TRUE
+"sp","La Safor",2022,12,"conditional_method_total","Minnow",435,446.714307360979,418,447,476,-11.7143073609786,14.7109562141056,-0.796298159717612,FALSE,FALSE,TRUE
+"sp","La Safor",2022,12,"unconditional_method_total","Fyke",144,156.382286586752,132,156,183,-12.3822865867517,12.4104809932286,-0.997728177780353,FALSE,FALSE,TRUE
+"sp","La Safor",2022,12,"conditional_method_total","Fyke",144,154.37111231992,132,154,176,-10.3711123199204,11.3934947513177,-0.910266125213327,FALSE,FALSE,TRUE
+"sp","La Safor",2022,12,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","La Safor",2022,12,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","La Safor",2022,12,"unconditional_method_total","Hand",237,222.858975560228,194,224,254,14.141024439772,14.5485913218194,0.971985818212092,FALSE,FALSE,TRUE
+"sp","La Safor",2022,12,"conditional_method_total","Hand",237,214.914580319101,190,215,239,22.085419680899,12.9595507892116,1.70418095813046,FALSE,FALSE,TRUE
+"sp","La Safor",2023,13,"unconditional_method_total","Minnow",56,142.688267104448,117,141,167,-86.6882671044476,12.2688888309112,-7.06569831214368,TRUE,FALSE,TRUE
+"sp","La Safor",2023,13,"conditional_method_total","Minnow",56,154.540069648056,132,154,179,-98.5400696480558,11.328277771472,-8.69859228701203,TRUE,FALSE,TRUE
+"sp","La Safor",2023,13,"unconditional_method_total","Fyke",439,502.44316164138,464,503,541,-63.4431616413802,20.7444596152831,-3.05831835670666,TRUE,FALSE,TRUE
+"sp","La Safor",2023,13,"conditional_method_total","Fyke",439,646.864101796671,610,648,683,-207.864101796671,18.8378576208761,-11.0343811902642,TRUE,FALSE,TRUE
+"sp","La Safor",2023,13,"unconditional_method_total","Basking",210,114.309401221323,92,112,134,95.6905987786767,10.6998427546801,8.9431780422027,TRUE,FALSE,TRUE
+"sp","La Safor",2023,13,"conditional_method_total","Basking",210,169.547237908665,146,169,195,40.4527620913355,12.4560837514685,3.24763086845546,TRUE,FALSE,TRUE
+"sp","La Safor",2023,13,"unconditional_method_total","Hand",643,289.908230187579,259,290,326,353.091769812421,16.5488165202058,21.3363758901613,TRUE,FALSE,TRUE
+"sp","La Safor",2023,13,"conditional_method_total","Hand",643,377.048590646608,342,377,411,265.951409353392,17.0606039493054,15.5886280546486,TRUE,FALSE,TRUE
+"sp","La Safor",2024,14,"unconditional_method_total","Minnow",927,743.300396275446,693,744,789,183.699603724554,24.5132037656963,7.49390432521195,TRUE,FALSE,TRUE
+"sp","La Safor",2024,14,"conditional_method_total","Minnow",927,685.282212707054,651,685,719,241.717787292946,17.9696102354762,13.4514763606691,TRUE,FALSE,TRUE
+"sp","La Safor",2024,14,"unconditional_method_total","Fyke",253,321.503931914475,286,321,355,-68.5039319144753,17.3454068284826,-3.94939897298842,TRUE,FALSE,TRUE
+"sp","La Safor",2024,14,"conditional_method_total","Fyke",253,296.936255129894,267,297,327,-43.9362551298939,15.3226979235584,-2.86739680890939,TRUE,FALSE,TRUE
+"sp","La Safor",2024,14,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","La Safor",2024,14,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","La Safor",2024,14,"unconditional_method_total","Hand",0,241.303750121841,214,243,273,-241.303750121841,15.2607123469191,-15.8120895431567,TRUE,FALSE,TRUE
+"sp","La Safor",2024,14,"conditional_method_total","Hand",0,197.781532163052,173,197,224,-197.781532163052,13.1722544755646,-15.0150099612751,TRUE,FALSE,TRUE
+"sp","La Safor",2025,15,"unconditional_method_total","Minnow",682,599.1126629201,551,598,646,82.8873370799,23.9376541689023,3.46263407830413,TRUE,FALSE,TRUE
+"sp","La Safor",2025,15,"conditional_method_total","Minnow",682,625.651998274888,598,626,657,56.3480017251118,15.4991198187295,3.63556139859114,TRUE,FALSE,TRUE
+"sp","La Safor",2025,15,"unconditional_method_total","Fyke",155,85.1671366394874,67,86,103,69.8328633605126,9.41641311373031,7.41607898008293,TRUE,FALSE,TRUE
+"sp","La Safor",2025,15,"conditional_method_total","Fyke",155,74.9591147233014,61,75,91,80.0408852766986,7.95155090519128,10.066072170203,TRUE,FALSE,TRUE
+"sp","La Safor",2025,15,"unconditional_method_total","Basking",62,41.4772525653863,28,41,54,20.5227474346137,6.55435530058875,3.13116187533658,TRUE,FALSE,TRUE
+"sp","La Safor",2025,15,"conditional_method_total","Basking",62,37.4780459847471,25,37,50,24.5219540152529,6.12457819027424,4.0038600624274,TRUE,FALSE,TRUE
+"sp","La Safor",2025,15,"unconditional_method_total","Hand",60,216.205829270208,188,217,245,-156.205829270208,15.0217301784525,-10.3986576389365,TRUE,FALSE,TRUE
+"sp","La Safor",2025,15,"conditional_method_total","Hand",60,220.910841017063,194,220,248,-160.910841017063,13.5790073493355,-11.8499708319944,TRUE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2011,16,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2011,16,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2011,16,"unconditional_method_total","Fyke",0,0.0593725487987299,0,0,1,-0.0593725487987299,0.251277266883952,-0.236283009342624,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2011,16,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2011,16,"unconditional_method_total","Basking",0,0.0393674358312058,0,0,1,-0.0393674358312058,0.202297856341857,-0.194601349431404,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2011,16,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2011,16,"unconditional_method_total","Hand",0,0.01958869377661,0,0,0,-0.01958869377661,0.141413800658019,-0.138520382632112,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2011,16,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2012,17,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2012,17,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2012,17,"unconditional_method_total","Fyke",0,0.0701375568309209,0,0,1,-0.0701375568309209,0.267842041914821,-0.261861641770287,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2012,17,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2012,17,"unconditional_method_total","Basking",0,0.0799836420116376,0,0,1,-0.0799836420116376,0.286543463632091,-0.279132669780013,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2012,17,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2012,17,"unconditional_method_total","Hand",0,0.0357282235187604,0,0,1,-0.0357282235187604,0.190527510945287,-0.187522648784408,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2012,17,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2013,18,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2013,18,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2013,18,"unconditional_method_total","Fyke",1,0.461644635736292,0,0,2,0.538355364263708,0.592828382551621,0.908113342931637,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2013,18,"conditional_method_total","Fyke",1,0.549683210488958,0,1,1,0.450316789511042,0.49752545522366,0.905113064634261,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2013,18,"unconditional_method_total","Basking",0,0.259024864531298,0,0,1,-0.259024864531298,0.473172656890088,-0.547421455486735,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2013,18,"conditional_method_total","Basking",0,0.267528611878597,0,0,1,-0.267528611878597,0.442670366870099,-0.604351752230804,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2013,18,"unconditional_method_total","Hand",0,0.180540300563475,0,0,1,-0.180540300563475,0.405174868616326,-0.44558612724432,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2013,18,"conditional_method_total","Hand",0,0.182788177632446,0,0,1,-0.182788177632446,0.386492768043925,-0.472940744939558,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2014,19,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2014,19,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2014,19,"unconditional_method_total","Fyke",0,0.179700336533837,0,0,1,-0.179700336533837,0.45874711871757,-0.391719815126449,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2014,19,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2014,19,"unconditional_method_total","Basking",0,0.149663936241505,0,0,1,-0.149663936241505,0.4145802631325,-0.361001112572676,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2014,19,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2014,19,"unconditional_method_total","Hand",0,0.0691280854875794,0,0,1,-0.0691280854875794,0.272445740577048,-0.253731569967525,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2014,19,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2015,20,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2015,20,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2015,20,"unconditional_method_total","Fyke",1,11.2381854757328,6,11,17,-10.2381854757328,2.73471145476864,-3.74379002869938,TRUE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2015,20,"conditional_method_total","Fyke",1,10.5755751973649,6,11,15,-9.57557519736494,2.32173946334805,-4.12431082321207,TRUE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2015,20,"unconditional_method_total","Basking",11,7.05308180233445,3,7,12,3.94691819766555,2.3709649647679,1.66468853665744,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2015,20,"conditional_method_total","Basking",11,7.84034805757755,4,8,12,3.15965194242245,2.23456065058686,1.41399247390875,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2015,20,"unconditional_method_total","Hand",9,3.0042737766791,0,3,7,5.9957262233209,1.66652293749208,3.59774599462985,TRUE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2015,20,"conditional_method_total","Hand",9,2.58407674505752,0,2,6,6.41592325494248,1.52151433133519,4.21680106641668,TRUE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2016,21,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2016,21,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2016,21,"unconditional_method_total","Fyke",48,14.6725760798883,9,15,22,33.3274239201117,3.35687975071217,9.92809584943912,TRUE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2016,21,"conditional_method_total","Fyke",48,22.5959361218354,16,23,30,25.4040638781646,3.44994225680792,7.36362002234491,TRUE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2016,21,"unconditional_method_total","Basking",0,23.2825451252921,16,23,31,-23.2825451252921,3.76764184262592,-6.17960679326805,TRUE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2016,21,"conditional_method_total","Basking",0,19.5934300292578,12,20,27,-19.5934300292578,3.44529723762895,-5.68700715144739,TRUE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2016,21,"unconditional_method_total","Hand",0,6.89279632439847,2,7,12,-6.89279632439847,2.49045130133178,-2.76768966360133,TRUE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2016,21,"conditional_method_total","Hand",0,5.8106338489068,2,5,11,-5.8106338489068,2.30648470433936,-2.51925964996639,TRUE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2017,22,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2017,22,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2017,22,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2017,22,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2017,22,"unconditional_method_total","Basking",0,0.471658128082774,0,0,2,-0.471658128082774,0.703277116502409,-0.670657578663244,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2017,22,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2017,22,"unconditional_method_total","Hand",0,0.201916339031258,0,0,1,-0.201916339031258,0.456441404418436,-0.442370777665372,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2017,22,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2018,23,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2018,23,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2018,23,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2018,23,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2018,23,"unconditional_method_total","Basking",2,0.262595093935434,0,0,2,1.73740490606457,0.505718373141074,3.43551865690255,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2018,23,"conditional_method_total","Basking",2,2,2,2,2,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2018,23,"unconditional_method_total","Hand",0,0.17591758702811,0,0,1,-0.17591758702811,0.415692408033484,-0.42319172452613,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2018,23,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2019,24,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2019,24,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2019,24,"unconditional_method_total","Fyke",0,0.172283809498892,0,0,1,-0.172283809498892,0.425322604912258,-0.405066195657373,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2019,24,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2019,24,"unconditional_method_total","Basking",0,0.135844580111008,0,0,1,-0.135844580111008,0.375446327098245,-0.361821571570365,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2019,24,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2019,24,"unconditional_method_total","Hand",0,0.0933740419051951,0,0,1,-0.0933740419051951,0.310205038857153,-0.301007495717028,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2019,24,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2020,25,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2020,25,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2020,25,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2020,25,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2020,25,"unconditional_method_total","Basking",0,0.213379401033074,0,0,2,-0.213379401033074,0.499423558631822,-0.427251372797932,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2020,25,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2020,25,"unconditional_method_total","Hand",0,0.146114208352274,0,0,1,-0.146114208352274,0.403533380473672,-0.36208704266488,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2020,25,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2021,26,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2021,26,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2021,26,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2021,26,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2021,26,"unconditional_method_total","Basking",0,0.274368789238517,0,0,2,-0.274368789238517,0.567833846998976,-0.483184985693555,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2021,26,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2021,26,"unconditional_method_total","Hand",0,0.18747134394263,0,0,2,-0.18747134394263,0.458443869602069,-0.408929765175736,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2021,26,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2022,27,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2022,27,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2022,27,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2022,27,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2022,27,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2022,27,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2022,27,"unconditional_method_total","Hand",0,0.50510219330541,0,0,3,-0.50510219330541,0.777884557669959,-0.649327960460316,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2022,27,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2023,28,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2023,28,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2023,28,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2023,28,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2023,28,"unconditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2023,28,"conditional_method_total","Basking",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2023,28,"unconditional_method_total","Hand",0,0.623975234599062,0,0,3,-0.623975234599062,0.845815036858334,-0.737720668713498,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2023,28,"conditional_method_total","Hand",0,0,0,0,0,0,0,NA,FALSE,FALSE,FALSE
+"sp","Ullal de l'Estany del Duc",2025,29,"unconditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2025,29,"conditional_method_total","Minnow",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2025,29,"unconditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2025,29,"conditional_method_total","Fyke",0,0,0,0,0,0,0,NA,FALSE,TRUE,FALSE
+"sp","Ullal de l'Estany del Duc",2025,29,"unconditional_method_total","Basking",11,5.72346759919312,2,6,11,5.27653240080688,2.51671822989495,2.09659243459572,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2025,29,"conditional_method_total","Basking",11,8.15983756339933,5,8,11,2.84016243660067,1.31044964630202,2.16731901497731,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2025,29,"unconditional_method_total","Hand",0,3.88128097548807,0,4,8,-3.88128097548807,2.04801077097618,-1.89514675923216,FALSE,FALSE,TRUE
+"sp","Ullal de l'Estany del Duc",2025,29,"conditional_method_total","Hand",0,2.84016243660067,0,3,6,-2.84016243660067,1.31044964630202,-2.16731901497731,FALSE,FALSE,TRUE

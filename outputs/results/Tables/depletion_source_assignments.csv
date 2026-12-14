@@ -1,0 +1,1001 @@
+"trajectory","posterior_row","source_dataset","source_site","growth"
+1,1376,"rem","Bozi Saudino",1.72524489833822
+2,51,"sp","Ullal de l'Estany del Duc",1.316267601846
+3,1269,"rem","Feneketlen-to",1.0829280362143
+4,1308,"rem","Lago di Bastia",1.02060594574058
+5,1405,"rem","Naplas-to",1.03886491148962
+6,1804,"rem","Lago Azzurro",0.983426715507327
+7,813,"rem","Feneketlen-to",0.994688300109909
+8,1272,"rem","Lago Azzurro",1.16335881640905
+9,1533,"rem","Valloni",1.11985790840705
+10,1864,"rem","Bozi Saudino",1.50281026935424
+11,1100,"sp","La Safor",2.31445921081639
+12,349,"rem","Lago Terenzoni",1.0197669480658
+13,1436,"rem","Lago di Bastia",1.10946272167382
+14,2,"rem","Valloni",1.0611406903594
+15,1920,"rem","Lago di Bastia",0.873095544970549
+16,406,"sp","Ullal de l'Estany del Duc",0.932643356998723
+17,775,"sp","Ullal de l'Estany del Duc",0.936019144509178
+18,738,"sp","Ullal de l'Estany del Duc",1.03976823890092
+19,790,"rem","Stagno di Beverino",0.821742042783295
+20,1285,"rem","Lago Azzurro",1.09942421154019
+21,1446,"rem","Lago Azzurro",0.853041846582556
+22,412,"rem","Lago Azzurro",1.08520343374932
+23,595,"rem","Stagno di Salea",1.01258325871889
+24,1290,"rem","Feneketlen-to",1.16388144644655
+25,357,"rem","Bozi Saudino",1.4161255652886
+26,1848,"rem","Lago di Bastia",1.0193438637181
+27,699,"sp","Ullal de l'Estany del Duc",0.919918794433846
+28,887,"rem","Lago di Bastia",1.05353052650142
+29,799,"rem","Feneketlen-to",1.1772441600908
+30,385,"rem","Valloni",1.10083118446384
+31,923,"rem","Stagno di Beverino",0.857692692257669
+32,77,"sp","Ullal de l'Estany del Duc",0.837581891151529
+33,1510,"sp","Ullal de l'Estany del Duc",0.84983592354857
+34,587,"rem","Lago Terenzoni",0.962545503064079
+35,1055,"rem","Lago di Bastia",1.15759665558521
+36,163,"rem","Lago di Bastia",1.01067538717846
+37,1928,"rem","Laghi Gallinaria",1.10123078212648
+38,751,"rem","Stagno di Salea",0.95071101118008
+39,893,"rem","Lago Terenzoni",0.822320925206462
+40,1550,"rem","Naplas-to",0.864351248859247
+41,56,"sp","La Safor",2.29659860214842
+42,617,"rem","Valloni",1.09962098444363
+43,1338,"rem","Stagno di Beverino",0.888689196862828
+44,7,"rem","Stagno di Salea",1.01460050254692
+45,1566,"rem","Naplas-to",0.952477161587693
+46,1841,"rem","Stagno di Salea",1.12540738525364
+47,1210,"sp","La Safor",2.36118049113066
+48,453,"rem","Feneketlen-to",1.11843072124791
+49,1018,"rem","Lago Azzurro",0.967307725319373
+50,1553,"rem","Feneketlen-to",1.10478956136836
+51,1702,"rem","Bozi Saudino",1.42613112951258
+52,8,"sp","Ullal de l'Estany del Duc",1.22535829400593
+53,188,"rem","Naplas-to",1.01165617707321
+54,694,"rem","Valloni",0.99843362484317
+55,1878,"rem","Lago di Bastia",1.0120266879674
+56,336,"sp","La Safor",2.40780114035226
+57,1102,"sp","Ullal de l'Estany del Duc",0.97122544590305
+58,633,"rem","Valloni",0.985936489423086
+59,557,"rem","Naplas-to",1.04517492025935
+60,49,"rem","Stagno di Salea",1.1627757039404
+61,1660,"sp","Ullal de l'Estany del Duc",1.09247848774373
+62,782,"rem","Feneketlen-to",1.07370497856474
+63,1189,"rem","Bozi Saudino",1.6684995550047
+64,1222,"rem","Lago Terenzoni",0.885412350355924
+65,1793,"rem","Laghi Gallinaria",0.997759803378804
+66,1761,"rem","Laghi Gallinaria",0.859116687885812
+67,328,"rem","Bozi Saudino",1.36111902931271
+68,286,"rem","Lago Azzurro",1.12739848027665
+69,639,"rem","Lago Terenzoni",0.857752083895471
+70,415,"rem","Lago Azzurro",0.839425143548296
+71,392,"rem","Stagno di Salea",1.14990895723005
+72,1672,"rem","Naplas-to",1.05551599855846
+73,1665,"rem","Stagno di Beverino",0.751597484115159
+74,1730,"sp","Ullal de l'Estany del Duc",1.09464955182334
+75,1322,"sp","La Safor",2.30315524461851
+76,1567,"rem","Feneketlen-to",1.13414647408923
+77,1313,"sp","La Safor",2.4216340519584
+78,498,"rem","Lago di Bastia",0.950731468114287
+79,1716,"rem","Stagno di Beverino",0.911216026528212
+80,921,"rem","Bozi Saudino",1.40650010809863
+81,1895,"rem","Naplas-to",1.01931228045031
+82,1381,"rem","Bozi Saudino",1.46290231045348
+83,1170,"sp","Ullal de l'Estany del Duc",0.938430420484283
+84,801,"rem","Lago Azzurro",1.03108409446582
+85,244,"sp","Ullal de l'Estany del Duc",1.24061744161113
+86,1962,"rem","Lago Azzurro",1.12239375019327
+87,1778,"rem","Valloni",1.06588214700856
+88,103,"rem","Valloni",0.876054677659291
+89,1615,"rem","Laghi Gallinaria",0.972191534392633
+90,1260,"rem","Bozi Saudino",1.55216741802148
+91,577,"rem","Laghi Gallinaria",0.894070367692992
+92,1921,"sp","Ullal de l'Estany del Duc",0.979813208461231
+93,1064,"rem","Lago Terenzoni",1.02718867113829
+94,1483,"rem","Feneketlen-to",1.06595467414901
+95,1947,"rem","Naplas-to",1.05550569044341
+96,413,"rem","Laghi Gallinaria",0.922138559422798
+97,355,"rem","Stagno di Beverino",0.873878211623981
+98,1654,"rem","Lago Terenzoni",1.00411612440835
+99,529,"rem","Lago di Bastia",0.886740274456049
+100,711,"rem","Lago di Bastia",0.914709824849057
+101,1953,"sp","La Safor",2.2845901354054
+102,553,"rem","Naplas-to",0.91341098659102
+103,1162,"rem","Valloni",0.826540328806048
+104,1157,"rem","Stagno di Beverino",1.15244807180858
+105,296,"sp","Ullal de l'Estany del Duc",0.999861304002664
+106,492,"rem","Lago Azzurro",1.08751214602659
+107,81,"rem","Lago Terenzoni",1.01545433407074
+108,1372,"rem","Lago di Bastia",0.960394915644282
+109,1783,"rem","Lago Terenzoni",0.929766789672745
+110,16,"rem","Lago di Bastia",0.975045706375963
+111,1149,"rem","Stagno di Salea",1.07693749988125
+112,1473,"rem","Laghi Gallinaria",1.16540595319463
+113,460,"rem","Bozi Saudino",1.28036044573092
+114,1701,"rem","Stagno di Salea",0.924523695255571
+115,1325,"rem","Lago Azzurro",1.04807551696864
+116,623,"rem","Valloni",0.853224469818214
+117,1108,"rem","Lago Azzurro",0.868178254381507
+118,521,"rem","Naplas-to",1.01421206598912
+119,1306,"sp","Ullal de l'Estany del Duc",1.01321249852014
+120,472,"rem","Stagno di Beverino",1.21242585524707
+121,1622,"rem","Stagno di Beverino",1.03040010155963
+122,878,"rem","Lago Azzurro",1.01451793861036
+123,873,"rem","Bozi Saudino",1.45195687594072
+124,91,"rem","Lago Azzurro",1.1136127786719
+125,807,"sp","Ullal de l'Estany del Duc",1.03486340591574
+126,701,"rem","Feneketlen-to",0.937516830708138
+127,1641,"rem","Stagno di Salea",0.813343491935357
+128,1735,"rem","Feneketlen-to",1.0198919886619
+129,375,"rem","Laghi Gallinaria",1.184330928624
+130,237,"sp","La Safor",2.14494108074384
+131,889,"rem","Bozi Saudino",1.26711791288804
+132,854,"rem","Stagno di Salea",1.01036072879541
+133,1893,"rem","Lago Terenzoni",1.00728869468962
+134,266,"rem","Valloni",1.00872046820827
+135,38,"rem","Lago di Bastia",1.06572671649115
+136,370,"rem","Stagno di Beverino",0.873437103944368
+137,1303,"rem","Lago Terenzoni",1.00355764165946
+138,1958,"sp","La Safor",2.30648571532718
+139,1554,"rem","Valloni",0.827791300653203
+140,805,"rem","Bozi Saudino",1.43654588607314
+141,1644,"sp","La Safor",2.35693266990528
+142,1217,"rem","Lago Azzurro",1.07342193655887
+143,1296,"rem","Naplas-to",1.07895353051106
+144,1801,"sp","Ullal de l'Estany del Duc",0.923635068593826
+145,1856,"rem","Bozi Saudino",1.49849130202659
+146,1662,"rem","Stagno di Salea",0.96386442298189
+147,1896,"rem","Stagno di Salea",0.934830582292896
+148,1627,"rem","Stagno di Salea",0.910162486784271
+149,1976,"sp","Ullal de l'Estany del Duc",0.952021764705858
+150,1780,"rem","Laghi Gallinaria",1.02334252673345
+151,561,"rem","Naplas-to",1.04018470625672
+152,902,"rem","Lago Terenzoni",1.06872149240053
+153,1562,"rem","Lago di Bastia",1.14206058129882
+154,195,"rem","Naplas-to",0.921023145790507
+155,1371,"rem","Lago Azzurro",1.0621939866314
+156,1670,"rem","Lago di Bastia",1.14765047959422
+157,1010,"rem","Valloni",1.00373180805361
+158,647,"rem","Lago Azzurro",1.15348989978986
+159,1932,"rem","Bozi Saudino",1.5681383061207
+160,538,"rem","Bozi Saudino",1.7170343075889
+161,1109,"rem","Feneketlen-to",1.06335858297063
+162,1066,"rem","Stagno di Beverino",1.06902961666737
+163,1266,"sp","Ullal de l'Estany del Duc",1.03075122188933
+164,1114,"rem","Lago Azzurro",0.903967498493699
+165,550,"rem","Laghi Gallinaria",0.908504186913813
+166,262,"rem","Lago Azzurro",1.19288146480103
+167,1682,"rem","Lago Terenzoni",0.867198725039861
+168,1485,"rem","Feneketlen-to",1.04656440460758
+169,1167,"rem","Stagno di Beverino",0.863063660288104
+170,1586,"rem","Lago Azzurro",1.11570556613156
+171,1479,"rem","Stagno di Salea",0.903905970509425
+172,207,"rem","Feneketlen-to",1.15576712392462
+173,1120,"rem","Valloni",1.10877412823015
+174,1762,"rem","Lago Azzurro",1.1064246197555
+175,1781,"rem","Naplas-to",1.06008014964411
+176,1719,"sp","Ullal de l'Estany del Duc",1.02468265302131
+177,1116,"rem","Laghi Gallinaria",1.07659796732584
+178,916,"sp","La Safor",2.36634309908498
+179,731,"rem","Bozi Saudino",1.45067908659751
+180,1182,"rem","Lago Azzurro",0.931872093042231
+181,1273,"rem","Feneketlen-to",1.20645623929936
+182,1414,"rem","Stagno di Salea",0.939521877572506
+183,62,"rem","Lago di Bastia",0.955619563295459
+184,363,"rem","Lago Terenzoni",0.982974827352125
+185,746,"rem","Lago Azzurro",1.13529440869175
+186,458,"rem","Stagno di Salea",0.973793763535097
+187,1186,"sp","La Safor",2.3264255592431
+188,1312,"sp","La Safor",2.35650291572193
+189,1358,"rem","Lago Terenzoni",1.01413052008091
+190,315,"rem","Valloni",0.957278315459967
+191,769,"sp","Ullal de l'Estany del Duc",1.07806790077407
+192,282,"rem","Bozi Saudino",1.13412946992373
+193,1967,"rem","Lago di Bastia",1.02895960691539
+194,1454,"rem","Bozi Saudino",1.37961040544625
+195,297,"rem","Naplas-to",0.889448522888452
+196,954,"rem","Lago Azzurro",0.993326248323756
+197,1598,"rem","Bozi Saudino",1.53162762005871
+198,992,"rem","Laghi Gallinaria",1.06781616236664
+199,1748,"rem","Bozi Saudino",1.1675918343645
+200,1830,"rem","Stagno di Salea",0.999546727384657
+201,1151,"rem","Lago di Bastia",0.916961527359812
+202,712,"rem","Laghi Gallinaria",0.992163968236469
+203,1391,"rem","Laghi Gallinaria",1.07361509633982
+204,851,"rem","Bozi Saudino",1.19536859697872
+205,1826,"rem","Bozi Saudino",1.49707927382426
+206,1628,"rem","Feneketlen-to",1.04183366857537
+207,1814,"rem","Laghi Gallinaria",1.06329221781447
+208,797,"rem","Bozi Saudino",1.46331878412821
+209,1926,"sp","Ullal de l'Estany del Duc",0.957337907347831
+210,1350,"rem","Stagno di Beverino",0.999247387880455
+211,705,"rem","Naplas-to",0.94757068589311
+212,1375,"sp","La Safor",2.31019585870402
+213,959,"rem","Bozi Saudino",1.3869183176068
+214,1890,"rem","Lago di Bastia",0.982579821703559
+215,1906,"rem","Stagno di Beverino",1.01979433194518
+216,1056,"rem","Valloni",0.969603244261625
+217,1705,"rem","Feneketlen-to",1.05488328180144
+218,1612,"sp","Ullal de l'Estany del Duc",1.00628563371139
+219,1484,"rem","Laghi Gallinaria",0.923909258281233
+220,736,"rem","Laghi Gallinaria",1.09671678944754
+221,1534,"rem","Lago Azzurro",1.21102934485151
+222,758,"rem","Bozi Saudino",1.54802139262378
+223,742,"rem","Naplas-to",0.870479876552645
+224,1482,"rem","Feneketlen-to",1.08686969354317
+225,1723,"rem","Lago Azzurro",1.00124593034518
+226,1572,"rem","Bozi Saudino",1.41452367283886
+227,1292,"rem","Naplas-to",0.977649389130085
+228,1226,"sp","La Safor",2.2709500556254
+229,996,"rem","Stagno di Salea",1.30364609670173
+230,1795,"sp","Ullal de l'Estany del Duc",1.30199582430455
+231,1836,"rem","Naplas-to",0.956951990945815
+232,1683,"rem","Lago Terenzoni",0.954904182211923
+233,1283,"sp","La Safor",2.30053189914173
+234,1965,"rem","Bozi Saudino",1.42809891639641
+235,1810,"rem","Lago Azzurro",1.02207963980424
+236,443,"sp","Ullal de l'Estany del Duc",0.970314173811407
+237,1960,"sp","Ullal de l'Estany del Duc",1.03894249881339
+238,1812,"rem","Bozi Saudino",1.60824028845115
+239,1513,"rem","Laghi Gallinaria",1.0066597970115
+240,324,"sp","Ullal de l'Estany del Duc",0.986518367157393
+241,814,"rem","Stagno di Salea",1.03772378507916
+242,986,"sp","Ullal de l'Estany del Duc",0.951548676961452
+243,1639,"rem","Valloni",0.977279973039226
+244,1671,"rem","Stagno di Salea",0.940349518982542
+245,1957,"rem","Lago di Bastia",1.05076889853664
+246,1477,"rem","Laghi Gallinaria",0.794664423014917
+247,210,"rem","Lago Terenzoni",0.892533990949722
+248,403,"rem","Lago Azzurro",0.94298287350836
+249,1300,"sp","La Safor",2.2633106543512
+250,1913,"sp","Ullal de l'Estany del Duc",1.01777792776078
+251,767,"sp","Ullal de l'Estany del Duc",1.02085263890505
+252,275,"rem","Stagno di Salea",0.734751516934189
+253,1633,"rem","Stagno di Beverino",0.985590254696804
+254,924,"rem","Feneketlen-to",1.10699204664824
+255,1984,"rem","Feneketlen-to",0.960419477281004
+256,1398,"rem","Stagno di Salea",0.931050176882238
+257,995,"sp","La Safor",2.3719986788803
+258,1013,"rem","Stagno di Beverino",1.17962295602185
+259,1547,"rem","Stagno di Salea",0.883982210026767
+260,1678,"rem","Valloni",0.99943903799213
+261,1489,"rem","Bozi Saudino",1.30878438853204
+262,1409,"rem","Lago Terenzoni",0.98387184476373
+263,1523,"rem","Naplas-to",1.06851500755794
+264,1938,"sp","La Safor",2.3438236424329
+265,1278,"sp","La Safor",2.33317424947036
+266,1267,"rem","Laghi Gallinaria",0.987663947220803
+267,1685,"rem","Bozi Saudino",1.34683044336009
+268,882,"rem","Naplas-to",1.00249960424073
+269,193,"rem","Naplas-to",0.977812219927327
+270,591,"rem","Bozi Saudino",1.54820870608105
+271,318,"rem","Lago Terenzoni",0.901832253176978
+272,776,"rem","Feneketlen-to",1.04057861575641
+273,1042,"rem","Laghi Gallinaria",0.994458478831576
+274,1643,"rem","Laghi Gallinaria",0.896641030912793
+275,218,"rem","Valloni",1.11035317436698
+276,1241,"rem","Laghi Gallinaria",0.878703338548838
+277,1328,"rem","Bozi Saudino",1.34539153154834
+278,242,"rem","Lago Terenzoni",0.821818040629163
+279,1410,"rem","Naplas-to",1.00937994925758
+280,1311,"rem","Bozi Saudino",1.32836154159874
+281,503,"rem","Laghi Gallinaria",0.800339210107075
+282,1590,"rem","Lago Terenzoni",1.02414580419829
+283,33,"rem","Bozi Saudino",1.68262511086775
+284,35,"rem","Feneketlen-to",0.892048314933273
+285,1709,"rem","Stagno di Salea",1.01818281230626
+286,830,"rem","Feneketlen-to",1.08459582057039
+287,226,"rem","Feneketlen-to",1.10368596761523
+288,122,"sp","La Safor",2.37378095231599
+289,1497,"rem","Laghi Gallinaria",0.884868799489147
+290,1097,"rem","Stagno di Beverino",1.10685139318706
+291,249,"rem","Laghi Gallinaria",1.02574006343459
+292,408,"rem","Lago di Bastia",0.971449504399553
+293,1892,"rem","Lago Terenzoni",0.934500334523137
+294,400,"rem","Lago Terenzoni",0.894578230084942
+295,754,"rem","Stagno di Salea",0.858306332778737
+296,1647,"rem","Stagno di Beverino",1.05524518365344
+297,1737,"rem","Bozi Saudino",1.3237535625319
+298,945,"sp","La Safor",2.37492346937944
+299,1666,"sp","Ullal de l'Estany del Duc",1.10682516091156
+300,1449,"rem","Valloni",0.959113393151432
+301,206,"rem","Lago Terenzoni",1.00188938888471
+302,489,"sp","La Safor",2.29716683554713
+303,1131,"rem","Valloni",1.15628985507861
+304,243,"sp","Ullal de l'Estany del Duc",1.06862330283161
+305,166,"rem","Valloni",0.933217472808781
+306,1500,"rem","Feneketlen-to",1.01579325266482
+307,689,"sp","Ullal de l'Estany del Duc",1.10857680213078
+308,716,"rem","Naplas-to",0.927749873107283
+309,1806,"rem","Naplas-to",0.898152692230861
+310,1940,"rem","Stagno di Salea",1.02367212841227
+311,1443,"rem","Feneketlen-to",1.00148057494309
+312,514,"rem","Lago di Bastia",0.972151635093196
+313,1583,"rem","Lago Terenzoni",1.11388996846189
+314,18,"rem","Naplas-to",0.96428179233541
+315,1905,"rem","Lago di Bastia",1.01827226471371
+316,828,"rem","Laghi Gallinaria",0.897165144913545
+317,1152,"rem","Lago Terenzoni",0.883773264987836
+318,929,"sp","La Safor",2.32806010834309
+319,426,"rem","Feneketlen-to",1.04442588176629
+320,906,"sp","Ullal de l'Estany del Duc",0.99207012421537
+321,428,"rem","Lago Terenzoni",1.09625429502325
+322,1361,"rem","Lago Terenzoni",1.01708173016514
+323,438,"sp","Ullal de l'Estany del Duc",1.05050436622109
+324,1816,"sp","Ullal de l'Estany del Duc",1.08510135575355
+325,584,"rem","Stagno di Beverino",1.11721419784785
+326,1090,"sp","Ullal de l'Estany del Duc",0.974594481536511
+327,1423,"rem","Lago di Bastia",0.906605629861128
+328,1154,"rem","Stagno di Beverino",0.876615217729177
+329,1461,"rem","Lago Azzurro",0.872926657467077
+330,15,"rem","Lago di Bastia",1.06986431217382
+331,868,"rem","Stagno di Salea",0.851587970430636
+332,988,"rem","Lago Terenzoni",0.967950891665568
+333,1442,"rem","Stagno di Beverino",1.10729801851439
+334,1257,"rem","Laghi Gallinaria",1.02008133656289
+335,734,"rem","Feneketlen-to",1.1365311027961
+336,1359,"rem","Stagno di Beverino",1.24272540779076
+337,368,"rem","Bozi Saudino",1.5092943896524
+338,74,"sp","La Safor",2.40565234053236
+339,691,"rem","Stagno di Salea",1.05451124244502
+340,579,"sp","La Safor",2.42353379039496
+341,112,"rem","Bozi Saudino",1.41909421698687
+342,300,"rem","Lago Terenzoni",0.810717206214067
+343,501,"rem","Bozi Saudino",1.59827418145403
+344,1067,"rem","Stagno di Salea",0.901875648259616
+345,958,"rem","Bozi Saudino",1.49742496333045
+346,229,"rem","Feneketlen-to",1.08832092997228
+347,1305,"rem","Feneketlen-to",1.16900243508292
+348,1582,"rem","Lago di Bastia",0.851070903710823
+349,748,"rem","Naplas-to",1.03867293588463
+350,1234,"sp","La Safor",2.42634421467324
+351,917,"rem","Valloni",0.944193862374726
+352,1098,"rem","Lago Azzurro",1.22351955643311
+353,698,"sp","La Safor",2.4796618096113
+354,567,"rem","Bozi Saudino",1.36136858897458
+355,880,"rem","Lago Azzurro",1.01286709699711
+356,95,"rem","Lago Azzurro",0.910512868209114
+357,965,"rem","Stagno di Beverino",1.07159498470919
+358,971,"rem","Laghi Gallinaria",0.895757685903696
+359,935,"sp","La Safor",2.39072268766491
+360,824,"rem","Lago di Bastia",0.992550254200883
+361,582,"sp","La Safor",2.40218654053797
+362,994,"rem","Naplas-to",1.05810236713778
+363,1726,"rem","Lago di Bastia",1.04362915238987
+364,1544,"rem","Naplas-to",0.995002062638858
+365,333,"rem","Lago Azzurro",0.875061409473755
+366,1616,"rem","Naplas-to",0.999679238373386
+367,345,"rem","Valloni",0.968248345999299
+368,1225,"rem","Lago di Bastia",1.19999198760467
+369,1339,"sp","La Safor",2.29040250420926
+370,922,"sp","La Safor",2.40134385453755
+371,1316,"rem","Naplas-to",1.02250801159663
+372,997,"rem","Lago Azzurro",1.03409197517545
+373,380,"rem","Stagno di Salea",0.913799422274539
+374,766,"rem","Naplas-to",0.933637513792634
+375,1345,"sp","La Safor",2.32674052414331
+376,972,"sp","La Safor",2.32674784774709
+377,416,"rem","Stagno di Beverino",1.07318380449019
+378,10,"rem","Bozi Saudino",1.35945446296001
+379,1181,"rem","Laghi Gallinaria",0.935696202932225
+380,522,"rem","Valloni",0.961465864491793
+381,1502,"sp","La Safor",2.35215094668041
+382,1859,"rem","Valloni",0.986767664624116
+383,534,"rem","Lago Terenzoni",1.2063312919906
+384,740,"rem","Lago Azzurro",1.0511851785592
+385,792,"rem","Stagno di Salea",1.04450332032281
+386,667,"rem","Lago Azzurro",1.13184981866166
+387,104,"sp","La Safor",2.42825615809546
+388,833,"rem","Laghi Gallinaria",1.03530677204298
+389,1429,"rem","Lago Azzurro",1.05840705671622
+390,1724,"rem","Lago Terenzoni",0.927358866739368
+391,153,"rem","Bozi Saudino",1.50326045228233
+392,217,"rem","Valloni",1.03232791258593
+393,588,"rem","Bozi Saudino",1.50828941207717
+394,786,"sp","Ullal de l'Estany del Duc",1.09982161828318
+395,1127,"rem","Stagno di Beverino",0.907916915604277
+396,637,"rem","Stagno di Beverino",0.976612056126713
+397,1011,"rem","Valloni",1.11112925488679
+398,144,"rem","Valloni",0.970502312280253
+399,1046,"rem","Feneketlen-to",1.19214216425729
+400,461,"sp","La Safor",2.30830836742013
+401,1588,"rem","Stagno di Beverino",1.07881839213271
+402,1990,"rem","Lago Terenzoni",0.897308243371669
+403,806,"rem","Naplas-to",0.958041260388998
+404,1156,"sp","La Safor",2.30165919495634
+405,1713,"rem","Bozi Saudino",1.34600110210765
+406,1247,"rem","Feneketlen-to",1.05531246455727
+407,1861,"rem","Feneketlen-to",1.1604256076722
+408,1291,"rem","Lago Azzurro",0.918125237189169
+409,1969,"rem","Naplas-to",0.957874237157991
+410,744,"sp","La Safor",2.29551318009947
+411,1996,"rem","Feneketlen-to",1.16079063154967
+412,840,"rem","Lago Azzurro",0.852741852702729
+413,1963,"rem","Laghi Gallinaria",1.0929333226729
+414,773,"sp","Ullal de l'Estany del Duc",0.99817690461681
+415,1619,"rem","Bozi Saudino",1.46946265424162
+416,1564,"rem","Stagno di Salea",0.959509986397334
+417,684,"rem","Stagno di Salea",1.04874369512623
+418,938,"rem","Stagno di Salea",1.14275321123353
+419,340,"rem","Naplas-to",0.99671230677062
+420,793,"rem","Lago di Bastia",1.09035470272461
+421,231,"rem","Stagno di Salea",0.925512047212282
+422,1850,"rem","Valloni",0.991564250184588
+423,1824,"rem","Bozi Saudino",1.58751065941889
+424,28,"sp","La Safor",2.28174009071457
+425,899,"rem","Valloni",0.99472028085739
+426,1506,"rem","Stagno di Beverino",0.917909899767112
+427,502,"sp","Ullal de l'Estany del Duc",1.10672490791761
+428,1248,"sp","La Safor",2.33438735623427
+429,307,"rem","Stagno di Salea",0.9663109583758
+430,1917,"rem","Bozi Saudino",1.4867785745238
+431,1832,"rem","Laghi Gallinaria",0.820185428519639
+432,1739,"rem","Lago di Bastia",0.984091977575716
+433,1388,"rem","Valloni",0.914771250738637
+434,1425,"rem","Feneketlen-to",0.9985634159261
+435,1434,"rem","Valloni",0.779785103788125
+436,1754,"sp","La Safor",2.31447859837803
+437,21,"rem","Valloni",0.983763175666731
+438,1543,"rem","Feneketlen-to",1.07110564634943
+439,1187,"sp","La Safor",2.42468424513609
+440,421,"rem","Naplas-to",1.03257100186059
+441,870,"rem","Lago di Bastia",1.08938293630061
+442,1614,"sp","Ullal de l'Estany del Duc",0.956327470371809
+443,1508,"sp","La Safor",2.38052324553241
+444,668,"rem","Stagno di Salea",1.16977143999667
+445,1310,"rem","Stagno di Beverino",0.846028567739691
+446,1703,"sp","Ullal de l'Estany del Duc",1.00328752941141
+447,1034,"rem","Lago Azzurro",1.02859440374691
+448,487,"sp","Ullal de l'Estany del Duc",0.987355226729253
+449,1835,"rem","Bozi Saudino",1.50842283302677
+450,1693,"rem","Valloni",0.88465963233458
+451,1526,"rem","Lago Azzurro",0.945697758923698
+452,1324,"rem","Lago Azzurro",0.899661061498142
+453,1870,"rem","Valloni",0.860457109839946
+454,843,"sp","La Safor",2.3266160611385
+455,50,"rem","Valloni",1.01582681268237
+456,1078,"rem","Feneketlen-to",1.11313601653255
+457,1001,"rem","Valloni",1.06003375194539
+458,708,"rem","Valloni",0.956855196729089
+459,84,"rem","Naplas-to",0.916703727922073
+460,1558,"rem","Feneketlen-to",1.06604691321645
+461,1445,"rem","Feneketlen-to",1.05272252395593
+462,512,"rem","Valloni",0.944195142731624
+463,1147,"rem","Bozi Saudino",1.58283584558353
+464,506,"rem","Bozi Saudino",1.40287126494399
+465,987,"rem","Stagno di Salea",0.956130373511672
+466,1565,"rem","Stagno di Salea",0.883366249818344
+467,812,"rem","Valloni",1.03239266137125
+468,848,"rem","Lago Azzurro",1.10599970486158
+469,1955,"rem","Feneketlen-to",1.00772176937084
+470,1518,"rem","Valloni",1.18396916629389
+471,420,"sp","La Safor",2.30893140786774
+472,177,"rem","Stagno di Salea",0.931970765217471
+473,1766,"rem","Lago Azzurro",1.06796123670828
+474,346,"rem","Lago Azzurro",1.11067637208149
+475,655,"sp","Ullal de l'Estany del Duc",0.876838792559791
+476,433,"sp","Ullal de l'Estany del Duc",1.01908604833625
+477,284,"rem","Stagno di Beverino",0.926485829337442
+478,1597,"sp","Ullal de l'Estany del Duc",0.958606592829945
+479,937,"rem","Stagno di Beverino",0.915105783207204
+480,791,"sp","La Safor",2.39373291389335
+481,1424,"rem","Valloni",1.15549445131152
+482,1382,"rem","Lago Terenzoni",0.955558425049229
+483,1649,"rem","Lago Terenzoni",1.10868855890413
+484,981,"rem","Lago Azzurro",0.758231796215956
+485,1930,"rem","Naplas-to",0.903274291276511
+486,544,"rem","Lago di Bastia",0.962512426129162
+487,1069,"rem","Valloni",1.2680868679675
+488,1822,"rem","Stagno di Beverino",0.922664459777473
+489,132,"rem","Lago di Bastia",0.989707669658336
+490,92,"rem","Stagno di Salea",0.870933751248221
+491,462,"rem","Naplas-to",1.00872792309404
+492,1973,"rem","Feneketlen-to",1.10364346492003
+493,910,"rem","Bozi Saudino",1.25063017436976
+494,1707,"rem","Valloni",0.902896793148308
+495,749,"sp","Ullal de l'Estany del Duc",0.922205696231819
+496,1828,"rem","Lago Azzurro",0.945581552802034
+497,1281,"rem","Stagno di Salea",1.15409941940583
+498,598,"rem","Lago Azzurro",1.07206610100412
+499,1520,"rem","Laghi Gallinaria",0.838003840869726
+500,334,"rem","Lago di Bastia",0.933294920763147
+501,704,"rem","Valloni",0.94682363513362
+502,1426,"rem","Lago Terenzoni",0.938417768580927
+503,22,"rem","Laghi Gallinaria",0.961661796752186
+504,928,"rem","Bozi Saudino",1.17164435459092
+505,1944,"sp","La Safor",2.32115382937895
+506,1063,"sp","Ullal de l'Estany del Duc",0.951463211142216
+507,607,"rem","Lago Terenzoni",0.915051205220361
+508,1987,"rem","Lago Azzurro",1.10568560357988
+509,127,"rem","Valloni",0.999904809384811
+510,98,"rem","Valloni",0.981114900333078
+511,1268,"rem","Feneketlen-to",1.15775675936176
+512,139,"rem","Lago Azzurro",1.02611123742445
+513,436,"rem","Stagno di Salea",1.10035498002403
+514,199,"sp","La Safor",2.30805230504543
+515,1857,"rem","Valloni",1.05829258193812
+516,200,"rem","Feneketlen-to",1.05165298071217
+517,1608,"rem","Stagno di Beverino",1.0388053727619
+518,1625,"rem","Valloni",0.952572296904856
+519,760,"rem","Feneketlen-to",0.975169823207055
+520,896,"rem","Lago Terenzoni",0.873723643963343
+521,1444,"rem","Naplas-to",0.993193118694643
+522,1164,"rem","Lago Terenzoni",0.982652492279632
+523,1185,"rem","Bozi Saudino",1.67201457015979
+524,1003,"sp","La Safor",2.37903737815019
+525,1989,"rem","Feneketlen-to",1.1165879586175
+526,376,"sp","La Safor",2.4023364765171
+527,720,"rem","Bozi Saudino",1.38752618014647
+528,1294,"rem","Lago Terenzoni",1.07476169158051
+529,1687,"rem","Bozi Saudino",1.34891891219831
+530,1626,"rem","Laghi Gallinaria",0.936742540237226
+531,184,"rem","Lago di Bastia",0.851122932134849
+532,24,"rem","Lago Azzurro",1.04013001276927
+533,4,"rem","Stagno di Salea",1.04132706332682
+534,877,"rem","Laghi Gallinaria",0.782093128976124
+535,1061,"rem","Lago Terenzoni",0.794720063773617
+536,1663,"rem","Feneketlen-to",1.0659246415578
+537,1433,"rem","Lago Terenzoni",0.982893393914324
+538,1718,"rem","Lago di Bastia",1.01864465052957
+539,726,"rem","Naplas-to",1.04332466615251
+540,1536,"rem","Lago Terenzoni",0.997668468957908
+541,927,"rem","Valloni",1.01659402575037
+542,1667,"sp","La Safor",2.40002157245757
+543,1747,"rem","Naplas-to",0.967802206071048
+544,1134,"rem","Lago Azzurro",1.05066733038908
+545,1457,"rem","Bozi Saudino",1.43806843993576
+546,52,"sp","La Safor",2.28508373902504
+547,1995,"sp","La Safor",2.43227246885828
+548,1911,"rem","Stagno di Beverino",0.894279726390631
+549,1950,"rem","Lago Azzurro",1.16665477118319
+550,1839,"rem","Lago di Bastia",1.05817938434699
+551,1196,"rem","Stagno di Beverino",1.1446577722668
+552,1659,"rem","Laghi Gallinaria",0.899271624101799
+553,1029,"sp","La Safor",2.41041595537548
+554,604,"rem","Lago Azzurro",0.914347188058871
+555,1886,"rem","Feneketlen-to",1.1626817472796
+556,905,"rem","Stagno di Salea",0.948947522341962
+557,1675,"rem","Laghi Gallinaria",1.17771902820532
+558,656,"sp","Ullal de l'Estany del Duc",1.0167672478727
+559,677,"rem","Lago Terenzoni",0.883424919486383
+560,440,"rem","Lago di Bastia",0.990379414243443
+561,1765,"rem","Laghi Gallinaria",0.796378289856437
+562,520,"rem","Lago Azzurro",1.17214049787338
+563,1463,"rem","Bozi Saudino",1.17172869368021
+564,1320,"rem","Naplas-to",0.972377271465739
+565,542,"sp","Ullal de l'Estany del Duc",0.968769815581738
+566,299,"rem","Naplas-to",0.969234707144144
+567,1465,"rem","Lago Terenzoni",0.929417034398924
+568,381,"sp","La Safor",2.32005288523867
+569,1758,"rem","Lago Terenzoni",0.905792902062612
+570,1027,"rem","Lago Azzurro",0.963333080925522
+571,221,"rem","Lago di Bastia",0.861992485262433
+572,1646,"rem","Stagno di Salea",1.05570701530725
+573,1166,"sp","La Safor",2.30917565045926
+574,1062,"rem","Lago Azzurro",1.12219027765119
+575,497,"rem","Stagno di Salea",0.958010182217038
+576,892,"rem","Lago Terenzoni",0.985173619770875
+577,1038,"rem","Stagno di Beverino",1.0375549847943
+578,1353,"rem","Feneketlen-to",1.08926084477431
+579,934,"rem","Feneketlen-to",1.12251260730265
+580,781,"sp","La Safor",2.34761716733285
+581,73,"rem","Lago Terenzoni",1.00017606765963
+582,895,"rem","Naplas-to",0.908630300005677
+583,372,"sp","La Safor",2.38905920559381
+584,150,"rem","Feneketlen-to",0.936463902853992
+585,86,"rem","Naplas-to",0.967346518852748
+586,273,"sp","La Safor",2.37272222898599
+587,750,"rem","Lago di Bastia",1.03384906107331
+588,571,"rem","Valloni",0.961355120955864
+589,429,"rem","Feneketlen-to",0.978872660674653
+590,258,"rem","Lago Azzurro",1.10649935256895
+591,479,"rem","Valloni",0.947604611030864
+592,187,"rem","Laghi Gallinaria",1.11891419197093
+593,1101,"rem","Laghi Gallinaria",0.91931713014875
+594,115,"rem","Naplas-to",1.0146931595729
+595,1635,"rem","Naplas-to",1.10476472277983
+596,891,"rem","Lago Terenzoni",0.966766995327785
+597,422,"sp","Ullal de l'Estany del Duc",1.0048782548117
+598,829,"rem","Lago Terenzoni",0.842116500699034
+599,527,"rem","Laghi Gallinaria",0.941656994795893
+600,1525,"rem","Valloni",1.00613682385132
+601,869,"sp","La Safor",2.32956572622478
+602,85,"rem","Lago Terenzoni",1.02636087095206
+603,398,"rem","Lago di Bastia",1.09982091351207
+604,1898,"rem","Bozi Saudino",1.44642248656263
+605,268,"sp","Ullal de l'Estany del Duc",0.829676647661399
+606,1117,"rem","Lago Azzurro",1.00257147005764
+607,798,"rem","Valloni",0.898884319054342
+608,942,"sp","La Safor",2.3808937136354
+609,1406,"rem","Laghi Gallinaria",0.998365004480797
+610,1843,"rem","Lago Azzurro",0.822314123041227
+611,137,"rem","Lago di Bastia",0.911322887998448
+612,335,"rem","Stagno di Salea",0.839400205436727
+613,1541,"rem","Stagno di Salea",1.05557215272209
+614,55,"rem","Laghi Gallinaria",0.949955559525735
+615,280,"rem","Valloni",1.09767507671487
+616,456,"sp","La Safor",2.37548426083939
+617,535,"rem","Stagno di Salea",1.02767594552906
+618,1563,"rem","Lago Azzurro",1.02376559893302
+619,680,"rem","Valloni",1.10396038256274
+620,1813,"rem","Feneketlen-to",1.10919408887338
+621,1083,"sp","Ullal de l'Estany del Duc",1.0596652592613
+622,894,"rem","Valloni",0.877003142099538
+623,1827,"sp","Ullal de l'Estany del Duc",1.190162925016
+624,1799,"rem","Bozi Saudino",1.40161383932167
+625,1941,"rem","Feneketlen-to",0.973495117213274
+626,432,"rem","Valloni",0.889504137314233
+627,1,"rem","Lago di Bastia",0.851921996098839
+628,518,"rem","Valloni",1.01077562242464
+629,1347,"sp","Ullal de l'Estany del Duc",1.04362231615044
+630,1133,"rem","Valloni",0.914329043354806
+631,404,"rem","Lago Terenzoni",0.978014660604765
+632,1846,"rem","Laghi Gallinaria",0.974391129081306
+633,548,"rem","Naplas-to",0.969245203741155
+634,675,"sp","La Safor",2.34345720694405
+635,474,"rem","Stagno di Salea",1.05136362040467
+636,495,"rem","Lago Terenzoni",0.933118267903062
+637,1650,"sp","La Safor",2.31515200576794
+638,802,"rem","Lago di Bastia",1.13141937062794
+639,1853,"rem","Laghi Gallinaria",0.916930670252939
+640,1618,"rem","Valloni",1.05168364039335
+641,1184,"rem","Valloni",0.844795848348278
+642,683,"rem","Valloni",0.986025991148113
+643,747,"sp","La Safor",2.35432578588406
+644,1752,"sp","Ullal de l'Estany del Duc",0.885409418091102
+645,1395,"rem","Valloni",1.04829585820791
+646,1595,"rem","Lago Terenzoni",0.909300526526413
+647,1293,"rem","Feneketlen-to",0.971740945008274
+648,71,"rem","Bozi Saudino",1.43525716502015
+649,1370,"rem","Lago Terenzoni",0.879539207654191
+650,1286,"rem","Bozi Saudino",1.28489085217026
+651,87,"rem","Lago di Bastia",1.054677747128
+652,1515,"sp","Ullal de l'Estany del Duc",1.02602063403608
+653,510,"rem","Stagno di Salea",0.951648168870735
+654,1208,"rem","Laghi Gallinaria",0.964968231928415
+655,1104,"rem","Naplas-to",1.11458463302167
+656,321,"rem","Bozi Saudino",1.61210460133088
+657,576,"rem","Bozi Saudino",1.39229565382533
+658,174,"sp","Ullal de l'Estany del Duc",1.05708957077965
+659,1385,"rem","Laghi Gallinaria",1.1454020240818
+660,1369,"rem","Feneketlen-to",1.09868651658907
+661,1412,"rem","Lago Terenzoni",1.08832838109876
+662,770,"rem","Lago di Bastia",0.935004518081895
+663,951,"sp","Ullal de l'Estany del Duc",0.929780954486775
+664,1251,"rem","Feneketlen-to",1.03425961548342
+665,823,"rem","Lago Azzurro",1.17793615254616
+666,1740,"rem","Lago di Bastia",1.1738820875115
+667,1530,"rem","Valloni",1.04943906843507
+668,1924,"rem","Stagno di Salea",0.979671798199395
+669,1959,"rem","Bozi Saudino",1.60836983310518
+670,930,"rem","Stagno di Salea",1.04726738760855
+671,467,"sp","Ullal de l'Estany del Duc",0.877058235986275
+672,819,"rem","Lago Azzurro",0.949273781290071
+673,1077,"rem","Valloni",1.07177487734203
+674,79,"rem","Stagno di Salea",1.03162587938646
+675,1860,"rem","Naplas-to",0.946638758389234
+676,1106,"rem","Bozi Saudino",1.52575448421212
+677,121,"rem","Valloni",0.872842019983381
+678,238,"rem","Stagno di Salea",1.14896841313493
+679,1575,"sp","La Safor",2.35605659134748
+680,435,"rem","Naplas-to",0.941498515878475
+681,566,"rem","Valloni",1.20369899349478
+682,1085,"rem","Bozi Saudino",1.26452370374787
+683,1825,"rem","Lago Terenzoni",0.867264245975117
+684,465,"rem","Bozi Saudino",1.30737570854416
+685,1068,"rem","Naplas-to",0.978746789730384
+686,642,"rem","Lago Terenzoni",0.980032475775876
+687,1935,"rem","Bozi Saudino",1.45271217140282
+688,454,"rem","Stagno di Salea",1.08917777404933
+689,11,"sp","La Safor",2.41135493415617
+690,1364,"rem","Valloni",1.03658601041059
+691,309,"rem","Stagno di Beverino",1.06157612102215
+692,383,"rem","Naplas-to",1.04617308899609
+693,796,"rem","Lago Azzurro",1.13649230931427
+694,912,"rem","Stagno di Salea",0.997311346662096
+695,1803,"rem","Naplas-to",1.01513645514211
+696,1374,"rem","Valloni",0.9782174260157
+697,1205,"rem","Feneketlen-to",1.09114339018336
+698,241,"sp","Ullal de l'Estany del Duc",1.03136365775985
+699,599,"rem","Stagno di Beverino",1.03139922806686
+700,1578,"rem","Valloni",0.944762091772665
+701,1236,"sp","Ullal de l'Estany del Duc",0.908161671881569
+702,1188,"sp","Ullal de l'Estany del Duc",1.21471794526128
+703,641,"sp","Ullal de l'Estany del Duc",1.06373187548625
+704,1694,"sp","La Safor",2.40529234600077
+705,396,"sp","La Safor",2.3984689977338
+706,351,"rem","Valloni",1.05420838797872
+707,445,"rem","Stagno di Beverino",1.00010957528384
+708,1107,"rem","Valloni",0.979692189843538
+709,83,"rem","Laghi Gallinaria",0.9584315971658
+710,1700,"rem","Laghi Gallinaria",0.98808291518604
+711,9,"rem","Laghi Gallinaria",0.933379726756801
+712,164,"rem","Laghi Gallinaria",0.836335520971473
+713,1698,"rem","Naplas-to",1.11432223613031
+714,1428,"rem","Lago di Bastia",1.00508292748452
+715,820,"rem","Feneketlen-to",1.12591968613639
+716,468,"rem","Valloni",1.22851645385923
+717,1289,"rem","Feneketlen-to",1.01646725696449
+718,962,"rem","Valloni",1.04581937318618
+719,1299,"rem","Laghi Gallinaria",1.02966395075375
+720,1440,"rem","Stagno di Beverino",0.924591571767024
+721,1221,"rem","Lago Terenzoni",1.03924462512594
+722,862,"rem","Laghi Gallinaria",0.840361661884805
+723,850,"sp","Ullal de l'Estany del Duc",0.949960418807491
+724,1788,"rem","Lago di Bastia",1.13951572934004
+725,1883,"rem","Stagno di Salea",1.07087918854212
+726,158,"rem","Stagno di Beverino",0.98914794361607
+727,991,"rem","Laghi Gallinaria",0.996070673433459
+728,1460,"sp","La Safor",2.34287748062373
+729,1178,"rem","Naplas-to",0.902911213463087
+730,524,"rem","Lago Azzurro",1.04469369108696
+731,763,"rem","Stagno di Salea",0.979339245002702
+732,1796,"sp","Ullal de l'Estany del Duc",0.887615187634963
+733,722,"sp","La Safor",2.31390148750744
+734,1972,"rem","Bozi Saudino",1.42162866816117
+735,1677,"rem","Lago Azzurro",0.998648628904093
+736,1771,"rem","Valloni",1.04644850391212
+737,663,"rem","Stagno di Beverino",1.11977354879959
+738,1988,"rem","Laghi Gallinaria",0.953969982765568
+739,60,"rem","Lago Terenzoni",0.981634152519454
+740,985,"rem","Bozi Saudino",1.62113354104427
+741,1228,"rem","Lago Terenzoni",0.952196995007168
+742,293,"rem","Stagno di Beverino",0.957016739607425
+743,1775,"rem","Lago Azzurro",1.02935293375894
+744,728,"rem","Valloni",1.0512759465563
+745,1936,"rem","Laghi Gallinaria",1.02480017127118
+746,1215,"rem","Laghi Gallinaria",0.982016079367296
+747,124,"sp","La Safor",2.30627901357215
+748,1015,"rem","Valloni",1.07377520438302
+749,911,"rem","Lago Azzurro",0.940665509634062
+750,94,"sp","Ullal de l'Estany del Duc",1.06572929985626
+751,1997,"rem","Lago Terenzoni",0.950350578155807
+752,1431,"rem","Lago Terenzoni",0.900168984866557
+753,89,"rem","Lago di Bastia",1.07885255733803
+754,1486,"rem","Stagno di Beverino",0.962007036615392
+755,1179,"rem","Lago di Bastia",1.209393540123
+756,1216,"rem","Feneketlen-to",1.05539231816527
+757,624,"rem","Lago Terenzoni",1.15118977854818
+758,411,"rem","Lago Azzurro",0.944590686684304
+759,1493,"sp","La Safor",2.37476394756173
+760,441,"sp","La Safor",2.38443847724536
+761,625,"rem","Lago Azzurro",1.07110664518832
+762,298,"rem","Laghi Gallinaria",1.00448982471786
+763,1413,"rem","Naplas-to",0.978751099332711
+764,717,"rem","Feneketlen-to",1.04325468100341
+765,1634,"sp","Ullal de l'Estany del Duc",1.16608473626341
+766,1732,"rem","Bozi Saudino",1.17695533323523
+767,72,"rem","Lago Azzurro",1.23155565469038
+768,393,"rem","Feneketlen-to",1.12239498516672
+769,1929,"rem","Valloni",0.82499757714454
+770,1574,"rem","Lago Terenzoni",0.892336331539009
+771,679,"rem","Naplas-to",1.03985288367807
+772,978,"rem","Bozi Saudino",1.34321065569389
+773,19,"rem","Stagno di Salea",0.85620438928235
+774,1568,"rem","Naplas-to",1.08841224262801
+775,253,"rem","Lago di Bastia",1.04584548286284
+776,171,"rem","Laghi Gallinaria",1.17789135548173
+777,198,"rem","Lago di Bastia",0.930870512446435
+778,565,"rem","Feneketlen-to",1.11525967796339
+779,1699,"sp","La Safor",2.27150233181185
+780,47,"rem","Lago di Bastia",1.0261902599607
+781,918,"sp","Ullal de l'Estany del Duc",1.1608597939875
+782,646,"rem","Naplas-to",1.12228601638311
+783,1004,"sp","Ullal de l'Estany del Duc",0.867088119162535
+784,1573,"rem","Naplas-to",0.904029713767514
+785,1607,"rem","Valloni",1.06752289068736
+786,1750,"rem","Lago Azzurro",0.903928976802191
+787,1415,"sp","Ullal de l'Estany del Duc",1.02303480306453
+788,313,"rem","Stagno di Beverino",1.10778718124204
+789,120,"rem","Stagno di Beverino",1.09698803809864
+790,1916,"sp","La Safor",2.30417002713056
+791,932,"rem","Stagno di Beverino",1.03316837878042
+792,590,"sp","Ullal de l'Estany del Duc",0.985356150859448
+793,573,"rem","Bozi Saudino",1.24154994991084
+794,1954,"rem","Bozi Saudino",1.32326849341162
+795,303,"rem","Lago Terenzoni",0.870181241714046
+796,1503,"rem","Lago di Bastia",1.03565645994313
+797,963,"rem","Stagno di Beverino",0.899617899446699
+798,1402,"rem","Bozi Saudino",1.34350865439745
+799,984,"rem","Stagno di Beverino",1.02877600800026
+800,41,"rem","Laghi Gallinaria",0.987061883569563
+801,1681,"rem","Lago Terenzoni",0.867095435314936
+802,316,"rem","Naplas-to",1.02341994670308
+803,1736,"sp","Ullal de l'Estany del Duc",1.29185476639621
+804,1602,"sp","Ullal de l'Estany del Duc",1.07932536603836
+805,844,"rem","Feneketlen-to",1.12407968617225
+806,1556,"rem","Stagno di Beverino",1.14951643066834
+807,757,"sp","La Safor",2.35869759075335
+808,1956,"rem","Lago Azzurro",1.02198865436916
+809,762,"rem","Valloni",1.08079531701728
+810,116,"rem","Feneketlen-to",1.05567513924499
+811,551,"rem","Stagno di Beverino",1.2238790581292
+812,1978,"rem","Feneketlen-to",1.1019848676016
+813,756,"rem","Bozi Saudino",1.32356256819323
+814,162,"rem","Lago di Bastia",1.05016120114201
+815,451,"rem","Feneketlen-to",1.10346947674033
+816,871,"rem","Feneketlen-to",1.04564165818819
+817,194,"rem","Valloni",0.922034365691018
+818,1224,"rem","Lago Azzurro",1.17839376598789
+819,46,"rem","Stagno di Beverino",1.06164293210238
+820,156,"sp","Ullal de l'Estany del Duc",1.04072969798566
+821,1239,"rem","Lago di Bastia",1.01387228243622
+822,1777,"rem","Valloni",0.925859791559357
+823,725,"rem","Valloni",1.10548488876221
+824,547,"rem","Stagno di Beverino",1.09778054467811
+825,409,"rem","Lago Terenzoni",1.06416919730318
+826,269,"rem","Stagno di Beverino",0.938930249952787
+827,1256,"rem","Valloni",0.997691922302918
+828,1155,"sp","La Safor",2.27456335772606
+829,1507,"rem","Lago Terenzoni",0.945682574842841
+830,419,"rem","Lago Azzurro",1.07729334396329
+831,1686,"rem","Lago di Bastia",1.13529681317234
+832,1604,"rem","Lago Azzurro",0.956755214225634
+833,68,"rem","Feneketlen-to",1.03609198584091
+834,1516,"rem","Bozi Saudino",1.57045665884572
+835,209,"rem","Laghi Gallinaria",0.916810614170715
+836,1302,"rem","Laghi Gallinaria",0.79502359301927
+837,417,"rem","Lago Azzurro",1.10587757678034
+838,434,"sp","La Safor",2.46409311971823
+839,1909,"rem","Feneketlen-to",1.05937460978516
+840,361,"rem","Lago di Bastia",0.990928605193204
+841,976,"rem","Stagno di Salea",1.01297654394692
+842,1548,"rem","Lago Azzurro",1.10404987923633
+843,783,"rem","Lago di Bastia",1.01754837958019
+844,1354,"rem","Lago di Bastia",0.861464306108328
+845,201,"rem","Lago Terenzoni",1.028754749367
+846,1192,"rem","Stagno di Beverino",0.923452909131034
+847,1546,"rem","Feneketlen-to",1.00184782952216
+848,12,"rem","Feneketlen-to",1.11443012476736
+849,1039,"sp","Ullal de l'Estany del Duc",0.940354023776773
+850,1881,"rem","Bozi Saudino",1.51635729312201
+851,1982,"rem","Laghi Gallinaria",0.951470471753269
+852,131,"sp","La Safor",2.30588126660389
+853,658,"rem","Stagno di Salea",1.01720031386607
+854,257,"rem","Valloni",0.942469550554725
+855,1986,"rem","Stagno di Salea",1.00053427063325
+856,1676,"rem","Lago Terenzoni",1.03473601073999
+857,1271,"sp","La Safor",2.24120756758578
+858,545,"rem","Stagno di Salea",1.02628527525571
+859,175,"rem","Lago Terenzoni",0.94660192667342
+860,1589,"rem","Lago Terenzoni",1.02266883516869
+861,710,"rem","Valloni",0.991216714756005
+862,826,"sp","Ullal de l'Estany del Duc",0.964915879927559
+863,849,"sp","Ullal de l'Estany del Duc",0.988742818728602
+864,285,"rem","Stagno di Beverino",0.950566856124728
+865,317,"rem","Bozi Saudino",1.57168370287287
+866,594,"rem","Bozi Saudino",1.32794952373672
+867,1751,"sp","Ullal de l'Estany del Duc",0.9745404940171
+868,1876,"rem","Laghi Gallinaria",1.01031201306857
+869,70,"rem","Laghi Gallinaria",1.01574997323499
+870,1593,"rem","Laghi Gallinaria",0.875586275513036
+871,44,"rem","Stagno di Salea",0.918516216360245
+872,1008,"rem","Laghi Gallinaria",1.08615546710171
+873,1624,"rem","Feneketlen-to",1.07138039700636
+874,743,"rem","Stagno di Beverino",0.981072006447157
+875,1673,"rem","Stagno di Salea",0.924274859903602
+876,653,"rem","Stagno di Salea",0.957618773700537
+877,1494,"rem","Bozi Saudino",1.25440206202086
+878,999,"rem","Laghi Gallinaria",0.939324903822193
+879,957,"rem","Stagno di Beverino",0.978347217130683
+880,593,"sp","La Safor",2.38208586351534
+881,146,"rem","Stagno di Salea",1.05223686389467
+882,1975,"rem","Stagno di Beverino",1.07408260182534
+883,343,"rem","Lago Azzurro",1.183079364642
+884,101,"rem","Lago di Bastia",1.21664355536292
+885,1552,"sp","La Safor",2.27175747023943
+886,800,"sp","La Safor",2.24687198083539
+887,1998,"sp","Ullal de l'Estany del Duc",0.890796246516228
+888,1396,"rem","Valloni",1.04528659795381
+889,1908,"rem","Lago di Bastia",1.04845217788218
+890,1645,"rem","Naplas-to",1.01530544927643
+891,834,"rem","Bozi Saudino",1.48789576131892
+892,1501,"rem","Lago Terenzoni",0.857868481665718
+893,382,"rem","Laghi Gallinaria",0.97346915476614
+894,592,"rem","Valloni",1.00159742040623
+895,1047,"rem","Feneketlen-to",1.10102620201161
+896,359,"sp","Ullal de l'Estany del Duc",0.877676495682119
+897,1176,"rem","Lago Azzurro",0.998480970461432
+898,281,"rem","Bozi Saudino",1.42682891905882
+899,979,"rem","Lago Azzurro",0.925132099765962
+900,320,"rem","Lago Azzurro",0.942710470744275
+901,872,"rem","Naplas-to",1.03034799940382
+902,364,"rem","Valloni",1.01404528995318
+903,32,"sp","Ullal de l'Estany del Duc",0.928487525111192
+904,59,"rem","Lago Azzurro",0.933404582541679
+905,113,"rem","Stagno di Salea",1.02755278000683
+906,1888,"rem","Bozi Saudino",1.46189500642545
+907,1261,"rem","Naplas-to",0.99826431359374
+908,1535,"rem","Naplas-to",1.04973741518872
+909,138,"rem","Bozi Saudino",1.48044333429682
+910,628,"rem","Naplas-to",1.06126734164575
+911,259,"rem","Naplas-to",1.08835644649664
+912,1782,"rem","Naplas-to",1.02003808515902
+913,1592,"rem","Laghi Gallinaria",1.12437194757399
+914,322,"rem","Lago Terenzoni",0.853840171692593
+915,439,"rem","Lago Terenzoni",0.978707484124155
+916,661,"rem","Valloni",0.920225865509944
+917,1764,"sp","La Safor",2.31070507803921
+918,836,"rem","Feneketlen-to",1.10869903687042
+919,1512,"rem","Stagno di Salea",1.09201857010542
+920,1710,"rem","Stagno di Salea",0.842728031289295
+921,1774,"rem","Valloni",1.09604531760656
+922,936,"rem","Bozi Saudino",1.35947201644023
+923,1220,"rem","Naplas-to",1.08638022829957
+924,475,"rem","Stagno di Salea",0.822410040630254
+925,616,"rem","Laghi Gallinaria",0.891494393752182
+926,926,"rem","Naplas-to",0.999207672800803
+927,390,"sp","Ullal de l'Estany del Duc",1.07490498395319
+928,362,"rem","Lago di Bastia",0.885225962114323
+929,499,"sp","La Safor",2.20661711153128
+930,1119,"rem","Bozi Saudino",1.42020417340657
+931,861,"rem","Valloni",0.93258514657098
+932,1900,"sp","Ullal de l'Estany del Duc",0.948022717209513
+933,1404,"rem","Laghi Gallinaria",1.04458488822226
+934,1017,"sp","La Safor",2.40751009557959
+935,1897,"rem","Lago Azzurro",0.935681993126042
+936,1327,"rem","Bozi Saudino",1.4613112676404
+937,1689,"rem","Stagno di Salea",1.02495357841447
+938,484,"sp","Ullal de l'Estany del Duc",0.919803941152169
+939,1169,"rem","Lago di Bastia",0.934150526319603
+940,597,"rem","Feneketlen-to",1.07760071057152
+941,1363,"rem","Bozi Saudino",1.371218674053
+942,578,"rem","Lago Terenzoni",1.03147371538138
+943,1125,"rem","Lago di Bastia",0.835417118617093
+944,1204,"rem","Valloni",1.14314217682373
+945,1341,"rem","Lago Azzurro",0.970727731774125
+946,1966,"rem","Lago Terenzoni",0.913533258072133
+947,714,"rem","Stagno di Salea",1.04723426191058
+948,1135,"rem","Lago Azzurro",0.840343763446706
+949,265,"sp","Ullal de l'Estany del Duc",0.938825894179315
+950,1022,"rem","Feneketlen-to",1.05331789609574
+951,1427,"rem","Lago di Bastia",1.03302988298999
+952,1570,"rem","Stagno di Beverino",1.13088096453125
+953,1569,"rem","Laghi Gallinaria",1.00359225670208
+954,1599,"rem","Lago Azzurro",1.02817689517118
+955,638,"sp","Ullal de l'Estany del Duc",0.902880677004082
+956,980,"rem","Stagno di Salea",0.978284347786078
+957,311,"sp","La Safor",2.26275914001148
+958,1545,"rem","Bozi Saudino",1.35111204808519
+959,255,"rem","Stagno di Salea",0.971130948361549
+960,1770,"rem","Bozi Saudino",1.43694379060925
+961,559,"rem","Lago Azzurro",1.00718217301457
+962,636,"rem","Bozi Saudino",1.26488533373204
+963,703,"rem","Stagno di Salea",0.928690298620409
+964,666,"rem","Bozi Saudino",1.63576131428413
+965,1348,"rem","Valloni",1.07667573951583
+966,250,"rem","Lago Terenzoni",1.06788035714681
+967,815,"rem","Bozi Saudino",1.61759636456891
+968,662,"rem","Laghi Gallinaria",0.912441742259611
+969,1838,"rem","Feneketlen-to",1.02423257631852
+970,904,"rem","Feneketlen-to",1.13118836865661
+971,181,"rem","Lago di Bastia",0.923492308734813
+972,568,"rem","Naplas-to",1.01508437029481
+973,1469,"sp","Ullal de l'Estany del Duc",1.07218268869431
+974,1419,"rem","Naplas-to",1.03320019589276
+975,1016,"rem","Feneketlen-to",1.06100223192933
+976,761,"rem","Stagno di Beverino",0.972048961465467
+977,1727,"rem","Naplas-to",0.984194867531046
+978,1731,"rem","Laghi Gallinaria",0.844527129526734
+979,975,"rem","Naplas-to",0.964520971673947
+980,1470,"rem","Lago di Bastia",0.84547518237713
+981,1240,"rem","Lago Terenzoni",1.00956486179132
+982,772,"rem","Valloni",0.86779508751265
+983,1961,"rem","Stagno di Salea",1.07484261864224
+984,651,"rem","Feneketlen-to",1.09862586866674
+985,478,"rem","Laghi Gallinaria",0.926258273564005
+986,974,"rem","Stagno di Beverino",1.07496233398797
+987,857,"rem","Feneketlen-to",1.07882543918628
+988,1823,"rem","Feneketlen-to",1.11263334700651
+989,197,"rem","Valloni",1.00734761474871
+990,1789,"rem","Lago di Bastia",0.949470032769912
+991,310,"rem","Lago Terenzoni",0.87699071053168
+992,1611,"rem","Stagno di Beverino",1.12881098410714
+993,111,"rem","Feneketlen-to",1.18992670477754
+994,1422,"rem","Lago di Bastia",1.16613859541994
+995,1805,"rem","Stagno di Beverino",1.06825350827102
+996,1690,"rem","Bozi Saudino",1.28788734953508
+997,213,"rem","Lago Terenzoni",1.30388927822527
+998,294,"sp","La Safor",2.39452529915288
+999,1653,"rem","Lago Azzurro",0.986991975238013
+1000,940,"sp","La Safor",2.32953464619383
